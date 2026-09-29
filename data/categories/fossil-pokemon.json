@@ -1,0 +1,36 @@
+{
+  "id": "fossil-pokemon",
+  "name": "Fossil Pokémon",
+  "finalEligible": false,
+  "questions": [
+    { "id": "fossil-001", "difficulty": 1, "prompt": "Which Pokémon does the Helix Fossil revive?", "choices": ["Omanyte", "Kabuto", "Aerodactyl", "Lileep"], "answer": "Omanyte" },
+    { "id": "fossil-002", "difficulty": 1, "prompt": "Which Pokémon does the Dome Fossil revive?", "choices": ["Kabuto", "Omanyte", "Anorith", "Shieldon"], "answer": "Kabuto" },
+    { "id": "fossil-003", "difficulty": 1, "prompt": "Which Pokémon does Old Amber revive?", "choices": ["Aerodactyl", "Archen", "Tyrunt", "Amaura"], "answer": "Aerodactyl" },
+    { "id": "fossil-004", "difficulty": 1, "prompt": "What are Aerodactyl's types?", "choices": ["Rock/Flying", "Rock/Dragon", "Flying/Dragon", "Rock/Ground"], "answer": "Rock/Flying" },
+    { "id": "fossil-005", "difficulty": 1, "prompt": "What are Kabutops's types?", "choices": ["Rock/Water", "Rock/Bug", "Water/Steel", "Rock/Ground"], "answer": "Rock/Water" },
+
+    { "id": "fossil-006", "difficulty": 2, "prompt": "Which Pokémon does the Root Fossil revive?", "choices": ["Lileep", "Anorith", "Cranidos", "Tirtouga"], "answer": "Lileep" },
+    { "id": "fossil-007", "difficulty": 2, "prompt": "Which Pokémon does the Claw Fossil revive?", "choices": ["Anorith", "Lileep", "Shieldon", "Archen"], "answer": "Anorith" },
+    { "id": "fossil-008", "difficulty": 2, "prompt": "What are Cradily's types?", "choices": ["Rock/Grass", "Rock/Bug", "Grass/Water", "Rock/Poison"], "answer": "Rock/Grass" },
+    { "id": "fossil-009", "difficulty": 2, "prompt": "What are Armaldo's types?", "choices": ["Rock/Bug", "Rock/Steel", "Bug/Fighting", "Rock/Ground"], "answer": "Rock/Bug" },
+    { "id": "fossil-010", "difficulty": 2, "prompt": "Which region introduced Lileep and Anorith?", "choices": ["Hoenn", "Kanto", "Sinnoh", "Unova"], "answer": "Hoenn" },
+
+    { "id": "fossil-011", "difficulty": 3, "prompt": "Which Pokémon does the Skull Fossil revive?", "choices": ["Cranidos", "Shieldon", "Tirtouga", "Tyrunt"], "answer": "Cranidos" },
+    { "id": "fossil-012", "difficulty": 3, "prompt": "Which Pokémon does the Armor Fossil revive?", "choices": ["Shieldon", "Cranidos", "Amaura", "Archen"], "answer": "Shieldon" },
+    { "id": "fossil-013", "difficulty": 3, "prompt": "What type is Rampardos?", "choices": ["Rock", "Rock/Fighting", "Rock/Steel", "Rock/Ground"], "answer": "Rock" },
+    { "id": "fossil-014", "difficulty": 3, "prompt": "What are Bastiodon's types?", "choices": ["Rock/Steel", "Rock", "Steel", "Rock/Ground"], "answer": "Rock/Steel" },
+    { "id": "fossil-015", "difficulty": 3, "prompt": "What are Tyrantrum's types?", "choices": ["Rock/Dragon", "Rock/Fighting", "Dragon/Dark", "Rock/Ground"], "answer": "Rock/Dragon" },
+
+    { "id": "fossil-016", "difficulty": 4, "prompt": "Which Pokémon does the Cover Fossil revive?", "choices": ["Tirtouga", "Archen", "Amaura", "Omanyte"], "answer": "Tirtouga" },
+    { "id": "fossil-017", "difficulty": 4, "prompt": "Which Pokémon does the Plume Fossil revive?", "choices": ["Archen", "Tirtouga", "Aerodactyl", "Tyrunt"], "answer": "Archen" },
+    { "id": "fossil-018", "difficulty": 4, "prompt": "Which Pokémon does the Jaw Fossil revive?", "choices": ["Tyrunt", "Amaura", "Cranidos", "Anorith"], "answer": "Tyrunt" },
+    { "id": "fossil-019", "difficulty": 4, "prompt": "Which Pokémon does the Sail Fossil revive?", "choices": ["Amaura", "Tyrunt", "Shieldon", "Lileep"], "answer": "Amaura" },
+    { "id": "fossil-020", "difficulty": 4, "prompt": "What are Carracosta's types?", "choices": ["Water/Rock", "Water/Steel", "Rock/Ground", "Water/Ground"], "answer": "Water/Rock" },
+
+    { "id": "fossil-021", "difficulty": 5, "prompt": "Dracozolt is revived from which two fossils?", "choices": ["Fossilized Bird and Fossilized Drake", "Fossilized Bird and Fossilized Dino", "Fossilized Fish and Fossilized Drake", "Fossilized Fish and Fossilized Dino"], "answer": "Fossilized Bird and Fossilized Drake" },
+    { "id": "fossil-022", "difficulty": 5, "prompt": "Arctozolt is revived from which two fossils?", "choices": ["Fossilized Bird and Fossilized Dino", "Fossilized Bird and Fossilized Drake", "Fossilized Fish and Fossilized Drake", "Fossilized Fish and Fossilized Dino"], "answer": "Fossilized Bird and Fossilized Dino" },
+    { "id": "fossil-023", "difficulty": 5, "prompt": "Dracovish is revived from which two fossils?", "choices": ["Fossilized Fish and Fossilized Drake", "Fossilized Fish and Fossilized Dino", "Fossilized Bird and Fossilized Drake", "Fossilized Bird and Fossilized Dino"], "answer": "Fossilized Fish and Fossilized Drake" },
+    { "id": "fossil-024", "difficulty": 5, "prompt": "What are Arctovish's types?", "choices": ["Water/Ice", "Water/Dragon", "Electric/Ice", "Rock/Ice"], "answer": "Water/Ice" },
+    { "id": "fossil-025", "difficulty": 5, "prompt": "What are Dracozolt's types?", "choices": ["Electric/Dragon", "Electric/Rock", "Dragon/Flying", "Electric/Steel"], "answer": "Electric/Dragon" }
+  ]
+}

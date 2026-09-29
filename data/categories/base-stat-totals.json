@@ -1,0 +1,357 @@
+{
+  "id": "base-stat-totals",
+  "name": "Base Stat Totals",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "bst-001",
+      "difficulty": 1,
+      "prompt": "What is Vileplume's base stat total?",
+      "choices": [
+        "650",
+        "490",
+        "250",
+        "570"
+      ],
+      "answer": "490",
+      "explanation": "hp 75, attack 80, defense 85, spAtk 110, spDef 90, speed 50.",
+      "media": null
+    },
+    {
+      "id": "bst-002",
+      "difficulty": 1,
+      "prompt": "What is Flareon's base stat total?",
+      "choices": [
+        "765",
+        "605",
+        "685",
+        "525"
+      ],
+      "answer": "525",
+      "explanation": "hp 65, attack 130, defense 60, spAtk 95, spDef 110, speed 65.",
+      "media": null
+    },
+    {
+      "id": "bst-003",
+      "difficulty": 1,
+      "prompt": "What is Hypno's base stat total?",
+      "choices": [
+        "563",
+        "243",
+        "483",
+        "403"
+      ],
+      "answer": "483",
+      "explanation": "hp 85, attack 73, defense 70, spAtk 73, spDef 115, speed 67.",
+      "media": null
+    },
+    {
+      "id": "bst-004",
+      "difficulty": 1,
+      "prompt": "What is Sableye's base stat total?",
+      "choices": [
+        "140",
+        "540",
+        "620",
+        "380"
+      ],
+      "answer": "380",
+      "explanation": "hp 50, attack 75, defense 75, spAtk 65, spDef 65, speed 50.",
+      "media": null
+    },
+    {
+      "id": "bst-005",
+      "difficulty": 1,
+      "prompt": "What is Hitmontop's base stat total?",
+      "choices": [
+        "615",
+        "535",
+        "455",
+        "215"
+      ],
+      "answer": "455",
+      "explanation": "hp 50, attack 95, defense 95, spAtk 35, spDef 110, speed 70.",
+      "media": null
+    },
+    {
+      "id": "bst-006",
+      "difficulty": 2,
+      "prompt": "What is Clefable's base stat total?",
+      "choices": [
+        "333",
+        "483",
+        "433",
+        "633"
+      ],
+      "answer": "483",
+      "explanation": "hp 95, attack 70, defense 73, spAtk 95, spDef 90, speed 60.",
+      "media": null
+    },
+    {
+      "id": "bst-007",
+      "difficulty": 2,
+      "prompt": "What is Gyarados's base stat total?",
+      "choices": [
+        "490",
+        "640",
+        "390",
+        "540"
+      ],
+      "answer": "540",
+      "explanation": "hp 95, attack 125, defense 79, spAtk 60, spDef 100, speed 81.",
+      "media": null
+    },
+    {
+      "id": "bst-008",
+      "difficulty": 2,
+      "prompt": "What is Muk's base stat total?",
+      "choices": [
+        "500",
+        "600",
+        "650",
+        "400"
+      ],
+      "answer": "500",
+      "explanation": "hp 105, attack 105, defense 75, spAtk 65, spDef 100, speed 50.",
+      "media": null
+    },
+    {
+      "id": "bst-009",
+      "difficulty": 2,
+      "prompt": "What is Exploud's base stat total?",
+      "choices": [
+        "590",
+        "440",
+        "490",
+        "340"
+      ],
+      "answer": "490",
+      "explanation": "hp 104, attack 91, defense 63, spAtk 91, spDef 73, speed 68.",
+      "media": null
+    },
+    {
+      "id": "bst-010",
+      "difficulty": 2,
+      "prompt": "What is Kangaskhan's base stat total?",
+      "choices": [
+        "590",
+        "490",
+        "390",
+        "440"
+      ],
+      "answer": "490",
+      "explanation": "hp 105, attack 95, defense 80, spAtk 40, spDef 80, speed 90.",
+      "media": null
+    },
+    {
+      "id": "bst-011",
+      "difficulty": 3,
+      "prompt": "What is Camerupt's base stat total?",
+      "choices": [
+        "550",
+        "490",
+        "460",
+        "370"
+      ],
+      "answer": "460",
+      "explanation": "hp 70, attack 100, defense 70, spAtk 105, spDef 75, speed 40.",
+      "media": null
+    },
+    {
+      "id": "bst-012",
+      "difficulty": 3,
+      "prompt": "What is Victreebel's base stat total?",
+      "choices": [
+        "550",
+        "400",
+        "460",
+        "490"
+      ],
+      "answer": "490",
+      "explanation": "hp 80, attack 105, defense 65, spAtk 100, spDef 70, speed 70.",
+      "media": null
+    },
+    {
+      "id": "bst-013",
+      "difficulty": 3,
+      "prompt": "What is Venusaur's base stat total?",
+      "choices": [
+        "495",
+        "525",
+        "585",
+        "435"
+      ],
+      "answer": "525",
+      "explanation": "hp 80, attack 82, defense 83, spAtk 100, spDef 100, speed 80.",
+      "media": null
+    },
+    {
+      "id": "bst-014",
+      "difficulty": 3,
+      "prompt": "What is Entei's base stat total?",
+      "choices": [
+        "520",
+        "580",
+        "610",
+        "550"
+      ],
+      "answer": "580",
+      "explanation": "hp 115, attack 115, defense 85, spAtk 90, spDef 75, speed 100.",
+      "media": null
+    },
+    {
+      "id": "bst-015",
+      "difficulty": 3,
+      "prompt": "What is Rapidash's base stat total?",
+      "choices": [
+        "500",
+        "440",
+        "530",
+        "410"
+      ],
+      "answer": "500",
+      "explanation": "hp 65, attack 100, defense 70, spAtk 80, spDef 80, speed 105.",
+      "media": null
+    },
+    {
+      "id": "bst-016",
+      "difficulty": 4,
+      "prompt": "What is Medicham's base stat total?",
+      "choices": [
+        "410",
+        "455",
+        "440",
+        "380"
+      ],
+      "answer": "410",
+      "explanation": "hp 60, attack 60, defense 75, spAtk 60, spDef 75, speed 80.",
+      "media": null
+    },
+    {
+      "id": "bst-017",
+      "difficulty": 4,
+      "prompt": "What is Probopass's base stat total?",
+      "choices": [
+        "495",
+        "525",
+        "510",
+        "555"
+      ],
+      "answer": "525",
+      "explanation": "hp 60, attack 55, defense 145, spAtk 75, spDef 150, speed 40.",
+      "media": null
+    },
+    {
+      "id": "bst-018",
+      "difficulty": 4,
+      "prompt": "What is Garganacl's base stat total?",
+      "choices": [
+        "500",
+        "455",
+        "545",
+        "530"
+      ],
+      "answer": "500",
+      "explanation": "hp 100, attack 100, defense 130, spAtk 45, spDef 90, speed 35.",
+      "media": null
+    },
+    {
+      "id": "bst-019",
+      "difficulty": 4,
+      "prompt": "What is Golisopod's base stat total?",
+      "choices": [
+        "530",
+        "485",
+        "560",
+        "545"
+      ],
+      "answer": "530",
+      "explanation": "hp 75, attack 125, defense 140, spAtk 60, spDef 90, speed 40.",
+      "media": null
+    },
+    {
+      "id": "bst-020",
+      "difficulty": 4,
+      "prompt": "What is Miraidon's base stat total?",
+      "choices": [
+        "640",
+        "670",
+        "685",
+        "700"
+      ],
+      "answer": "670",
+      "explanation": "hp 100, attack 85, defense 100, spAtk 135, spDef 115, speed 135.",
+      "media": null
+    },
+    {
+      "id": "bst-021",
+      "difficulty": 5,
+      "prompt": "What is Bouffalant's base stat total?",
+      "choices": [
+        "500",
+        "490",
+        "485",
+        "475"
+      ],
+      "answer": "490",
+      "explanation": "hp 95, attack 110, defense 95, spAtk 40, spDef 95, speed 55.",
+      "media": null
+    },
+    {
+      "id": "bst-022",
+      "difficulty": 5,
+      "prompt": "What is Skuntank's base stat total?",
+      "choices": [
+        "464",
+        "479",
+        "474",
+        "494"
+      ],
+      "answer": "479",
+      "explanation": "hp 103, attack 93, defense 67, spAtk 71, spDef 61, speed 84.",
+      "media": null
+    },
+    {
+      "id": "bst-023",
+      "difficulty": 5,
+      "prompt": "What is Beedrill's base stat total?",
+      "choices": [
+        "410",
+        "385",
+        "380",
+        "395"
+      ],
+      "answer": "395",
+      "explanation": "hp 65, attack 90, defense 40, spAtk 45, spDef 80, speed 75.",
+      "media": null
+    },
+    {
+      "id": "bst-024",
+      "difficulty": 5,
+      "prompt": "What is Kyurem's base stat total?",
+      "choices": [
+        "675",
+        "660",
+        "655",
+        "650"
+      ],
+      "answer": "660",
+      "explanation": "hp 125, attack 130, defense 90, spAtk 130, spDef 90, speed 95.",
+      "media": null
+    },
+    {
+      "id": "bst-025",
+      "difficulty": 5,
+      "prompt": "What is Moltres's base stat total?",
+      "choices": [
+        "570",
+        "590",
+        "565",
+        "580"
+      ],
+      "answer": "580",
+      "explanation": "hp 90, attack 100, defense 90, spAtk 125, spDef 85, speed 90.",
+      "media": null
+    }
+  ]
+}

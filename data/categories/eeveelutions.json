@@ -1,0 +1,36 @@
+{
+  "id": "eeveelutions",
+  "name": "Eeveelutions",
+  "finalEligible": false,
+  "questions": [
+    { "id": "eevee-001", "difficulty": 1, "prompt": "What type is Glaceon?", "choices": ["Ice", "Water", "Fairy", "Psychic"], "answer": "Ice", "explanation": "Glaceon evolves when Eevee levels up near an Ice Rock or with an Ice Stone.", "media": null },
+    { "id": "eevee-002", "difficulty": 1, "prompt": "Which Eeveelution is a Fire type?", "choices": ["Flareon", "Vaporeon", "Jolteon", "Espeon"], "answer": "Flareon", "media": null },
+    { "id": "eevee-003", "difficulty": 1, "prompt": "Which Eeveelution is an Electric type?", "choices": ["Jolteon", "Leafeon", "Umbreon", "Sylveon"], "answer": "Jolteon", "media": null },
+    { "id": "eevee-004", "difficulty": 1, "prompt": "What type is Sylveon?", "choices": ["Fairy", "Psychic", "Normal", "Ice"], "answer": "Fairy", "media": null },
+    { "id": "eevee-005", "difficulty": 1, "prompt": "What type is Eevee itself?", "choices": ["Normal", "Fairy", "Psychic", "Fighting"], "answer": "Normal", "media": null },
+
+    { "id": "eevee-006", "difficulty": 2, "prompt": "Which of these Eeveelutions was NOT in Generation 1?", "choices": ["Espeon", "Vaporeon", "Jolteon", "Flareon"], "answer": "Espeon", "explanation": "Espeon and Umbreon debuted in Generation 2.", "media": null },
+    { "id": "eevee-007", "difficulty": 2, "prompt": "At what time of day does Eevee evolve into Umbreon with high friendship?", "choices": ["Night", "Day", "Dusk", "Dawn"], "answer": "Night", "media": null },
+    { "id": "eevee-008", "difficulty": 2, "prompt": "Which Eeveelution debuted in Generation 6?", "choices": ["Sylveon", "Glaceon", "Leafeon", "Umbreon"], "answer": "Sylveon", "explanation": "Glaceon and Leafeon came in Generation 4.", "media": null },
+    { "id": "eevee-009", "difficulty": 2, "prompt": "Which evolution stone turns Eevee into Vaporeon?", "choices": ["Water Stone", "Ice Stone", "Dusk Stone", "Moon Stone"], "answer": "Water Stone", "media": null },
+    { "id": "eevee-010", "difficulty": 2, "prompt": "What type is Umbreon?", "choices": ["Dark", "Ghost", "Psychic", "Poison"], "answer": "Dark", "media": null },
+
+    { "id": "eevee-011", "difficulty": 3, "prompt": "What is Sylveon's Hidden Ability?", "choices": ["Pixilate", "Fluffy", "Cute Charm", "Misty Surge"], "answer": "Pixilate", "explanation": "Pixilate turns Normal-type moves into Fairy-type moves and boosts them.", "media": null },
+    { "id": "eevee-012", "difficulty": 3, "prompt": "What is Espeon's Hidden Ability?", "choices": ["Magic Bounce", "Magic Guard", "Synchronize", "Telepathy"], "answer": "Magic Bounce", "media": null },
+    { "id": "eevee-013", "difficulty": 3, "prompt": "Which Eeveelution evolves by leveling up while knowing a Fairy-type move and having enough affection?", "choices": ["Sylveon", "Espeon", "Umbreon", "Glaceon"], "answer": "Sylveon", "media": null },
+    { "id": "eevee-014", "difficulty": 3, "prompt": "What is Jolteon's National Pokédex number?", "choices": ["135", "133", "134", "136"], "answer": "135", "explanation": "Eevee is #133, Vaporeon #134, Jolteon #135, Flareon #136.", "media": null },
+    { "id": "eevee-015", "difficulty": 3, "prompt": "Which Eeveelution has the highest base Speed?", "choices": ["Jolteon", "Espeon", "Glaceon", "Umbreon"], "answer": "Jolteon", "explanation": "Jolteon has a base Speed of 130.", "media": null },
+
+    { "id": "eevee-016", "difficulty": 4, "prompt": "Which Eeveelution has the highest base HP?", "choices": ["Vaporeon", "Umbreon", "Sylveon", "Jolteon"], "answer": "Vaporeon", "explanation": "Vaporeon has 130 base HP.", "media": null },
+    { "id": "eevee-017", "difficulty": 4, "prompt": "Which Eeveelution has the highest base Attack?", "choices": ["Flareon", "Leafeon", "Umbreon", "Espeon"], "answer": "Flareon", "explanation": "Flareon has 130 base Attack. Leafeon is next at 110.", "media": null },
+    { "id": "eevee-018", "difficulty": 4, "prompt": "Which Eeveelution has the highest base Defense?", "choices": ["Leafeon", "Umbreon", "Glaceon", "Vaporeon"], "answer": "Leafeon", "explanation": "Leafeon has 130 base Defense.", "media": null },
+    { "id": "eevee-019", "difficulty": 4, "prompt": "Which Eeveelution has the lowest base Attack?", "choices": ["Glaceon", "Vaporeon", "Espeon", "Sylveon"], "answer": "Glaceon", "explanation": "Glaceon has 60 base Attack. Most others have 65.", "media": null },
+    { "id": "eevee-020", "difficulty": 4, "prompt": "What is the base stat total of every Eevee evolution?", "choices": ["525", "500", "480", "550"], "answer": "525", "explanation": "Eevee is 325, and each of its evolutions is 525.", "media": null },
+
+    { "id": "eevee-021", "difficulty": 5, "prompt": "Which Eeveelution has the Hidden Ability Guts?", "choices": ["Flareon", "Jolteon", "Vaporeon", "Umbreon"], "answer": "Flareon", "media": null },
+    { "id": "eevee-022", "difficulty": 5, "prompt": "Which Eeveelution has the Hidden Ability Inner Focus?", "choices": ["Umbreon", "Espeon", "Sylveon", "Leafeon"], "answer": "Umbreon", "explanation": "Umbreon and Espeon share Synchronize as their regular ability.", "media": null },
+    { "id": "eevee-023", "difficulty": 5, "prompt": "What is Sylveon's base Speed?", "choices": ["60", "65", "75", "85"], "answer": "60", "media": null },
+    { "id": "eevee-024", "difficulty": 5, "prompt": "What is Leafeon's base Speed?", "choices": ["95", "65", "110", "85"], "answer": "95", "media": null },
+    { "id": "eevee-025", "difficulty": 5, "prompt": "Which Eeveelution has the Hidden Ability Hydration?", "choices": ["Vaporeon", "Glaceon", "Espeon", "Flareon"], "answer": "Vaporeon", "media": null }
+  ]
+}

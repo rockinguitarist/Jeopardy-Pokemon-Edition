@@ -1,0 +1,36 @@
+{
+  "id": "gym-leaders-and-elite-four",
+  "name": "Gym Leaders and Elite Four",
+  "finalEligible": false,
+  "questions": [
+    { "id": "gym-001", "difficulty": 1, "prompt": "What type of Pokémon does Brock use?", "choices": ["Rock", "Ground", "Fighting", "Steel"], "answer": "Rock" },
+    { "id": "gym-002", "difficulty": 1, "prompt": "What type does Misty specialise in?", "choices": ["Water", "Ice", "Grass", "Electric"], "answer": "Water" },
+    { "id": "gym-003", "difficulty": 1, "prompt": "What type does Lt. Surge use?", "choices": ["Electric", "Fire", "Steel", "Flying"], "answer": "Electric" },
+    { "id": "gym-004", "difficulty": 1, "prompt": "Who is the eighth and final Gym Leader of Kanto?", "choices": ["Giovanni", "Blaine", "Sabrina", "Koga"], "answer": "Giovanni" },
+    { "id": "gym-005", "difficulty": 1, "prompt": "Which of these is a member of the Kanto Elite Four?", "choices": ["Lorelei", "Erika", "Misty", "Sabrina"], "answer": "Lorelei" },
+
+    { "id": "gym-006", "difficulty": 2, "prompt": "What type does Sabrina use?", "choices": ["Psychic", "Ghost", "Dark", "Fairy"], "answer": "Psychic" },
+    { "id": "gym-007", "difficulty": 2, "prompt": "Who leads the Cinnabar Island Gym in the Kanto games?", "choices": ["Blaine", "Koga", "Erika", "Lance"], "answer": "Blaine" },
+    { "id": "gym-008", "difficulty": 2, "prompt": "Who is the Champion of the Sinnoh region?", "choices": ["Cynthia", "Cyrus", "Candice", "Fantina"], "answer": "Cynthia" },
+    { "id": "gym-009", "difficulty": 2, "prompt": "What type does Whitney of Goldenrod City use?", "choices": ["Normal", "Fairy", "Fighting", "Psychic"], "answer": "Normal" },
+    { "id": "gym-010", "difficulty": 2, "prompt": "What type does Lance specialise in?", "choices": ["Dragon", "Flying", "Fire", "Dark"], "answer": "Dragon" },
+
+    { "id": "gym-011", "difficulty": 3, "prompt": "Who is the Champion of Hoenn in Ruby, Sapphire, Omega Ruby and Alpha Sapphire?", "choices": ["Steven Stone", "Wallace", "Drake", "Cynthia"], "answer": "Steven Stone" },
+    { "id": "gym-012", "difficulty": 3, "prompt": "Roxanne, the first Gym Leader of Hoenn, uses which type?", "choices": ["Rock", "Ground", "Steel", "Normal"], "answer": "Rock" },
+    { "id": "gym-013", "difficulty": 3, "prompt": "Who leads the Opelucid City Gym in Pokémon Black and White?", "choices": ["Drayden", "Iris", "Clay", "Brycen"], "answer": "Drayden" },
+    { "id": "gym-014", "difficulty": 3, "prompt": "Skyla of Mistralton City uses which type?", "choices": ["Flying", "Dragon", "Electric", "Ice"], "answer": "Flying" },
+    { "id": "gym-015", "difficulty": 3, "prompt": "Valerie of Laverre City uses which type?", "choices": ["Fairy", "Grass", "Psychic", "Bug"], "answer": "Fairy" },
+
+    { "id": "gym-016", "difficulty": 4, "prompt": "Jasmine of Olivine City uses which type?", "choices": ["Steel", "Rock", "Ice", "Electric"], "answer": "Steel" },
+    { "id": "gym-017", "difficulty": 4, "prompt": "Who is the Champion of the Galar region?", "choices": ["Leon", "Raihan", "Piers", "Hop"], "answer": "Leon" },
+    { "id": "gym-018", "difficulty": 4, "prompt": "Who is the Champion of the Paldea Pokémon League?", "choices": ["Geeta", "Nemona", "Rika", "Hassel"], "answer": "Geeta" },
+    { "id": "gym-019", "difficulty": 4, "prompt": "Which member of the Kalos Elite Four uses Steel types?", "choices": ["Wikstrom", "Siebold", "Drasna", "Malva"], "answer": "Wikstrom" },
+    { "id": "gym-020", "difficulty": 4, "prompt": "Which duo leads the Mossdeep City Gym in Ruby and Sapphire?", "choices": ["Tate and Liza", "Roxanne and Brawly", "Wattson and Flannery", "Norman and Winona"], "answer": "Tate and Liza" },
+
+    { "id": "gym-021", "difficulty": 5, "prompt": "In Ruby and Sapphire, which Gym Leader is the player's father?", "choices": ["Norman", "Wattson", "Steven Stone", "Brawly"], "answer": "Norman" },
+    { "id": "gym-022", "difficulty": 5, "prompt": "Who leads the Anistar City Gym in Pokémon X and Y?", "choices": ["Olympia", "Valerie", "Ramos", "Korrina"], "answer": "Olympia" },
+    { "id": "gym-023", "difficulty": 5, "prompt": "Who leads the Stow-on-Side Gym in Pokémon Shield?", "choices": ["Allister", "Bea", "Gordie", "Piers"], "answer": "Allister", "explanation": "In Pokémon Sword the Stow-on-Side Gym Leader is Bea." },
+    { "id": "gym-024", "difficulty": 5, "prompt": "Which Paldea Elite Four member specialises in Ground types?", "choices": ["Rika", "Poppy", "Larry", "Hassel"], "answer": "Rika" },
+    { "id": "gym-025", "difficulty": 5, "prompt": "Which member of the Alola Elite Four uses Ghost types?", "choices": ["Acerola", "Kahili", "Olivia", "Hala"], "answer": "Acerola" }
+  ]
+}

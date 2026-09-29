@@ -1,0 +1,357 @@
+{
+  "id": "before-and-after",
+  "name": "Before and After",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "ba-001",
+      "difficulty": 1,
+      "prompt": "Which two Pokémon overlap to make \"Nidokingdra\"?",
+      "choices": [
+        "Nidoking + Kingdra",
+        "Nidoking + Rattata",
+        "Gastly + Kingdra",
+        "Magnemite + Noctowl"
+      ],
+      "answer": "Nidoking + Kingdra",
+      "explanation": "Nidoking and Kingdra share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-002",
+      "difficulty": 1,
+      "prompt": "Which two Pokémon overlap to make \"Weepinbellossom\"?",
+      "choices": [
+        "Weepinbell + Bellossom",
+        "Weepinbell + Slowking",
+        "Houndour + Bellossom",
+        "Unown + Murkrow"
+      ],
+      "answer": "Weepinbell + Bellossom",
+      "explanation": "Weepinbell and Bellossom share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-003",
+      "difficulty": 1,
+      "prompt": "Which two Pokémon overlap to make \"Kingdratini\"?",
+      "choices": [
+        "Kingdra + Dratini",
+        "Kingdra + Graveler",
+        "Machoke + Dratini",
+        "Noctowl + Espeon"
+      ],
+      "answer": "Kingdra + Dratini",
+      "explanation": "Kingdra and Dratini share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-004",
+      "difficulty": 1,
+      "prompt": "Which two Pokémon overlap to make \"Slowkingdra\"?",
+      "choices": [
+        "Slowking + Kingdra",
+        "Slowking + Sandslash",
+        "Hypno + Kingdra",
+        "Arbok + Butterfree"
+      ],
+      "answer": "Slowking + Kingdra",
+      "explanation": "Slowking and Kingdra share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-005",
+      "difficulty": 1,
+      "prompt": "Which two Pokémon overlap to make \"Seakingdra\"?",
+      "choices": [
+        "Seaking + Kingdra",
+        "Seaking + Ledyba",
+        "Flareon + Kingdra",
+        "Gastly + Slowking"
+      ],
+      "answer": "Seaking + Kingdra",
+      "explanation": "Seaking and Kingdra share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-006",
+      "difficulty": 2,
+      "prompt": "Which two Pokémon overlap to make \"Gligarchomp\"?",
+      "choices": [
+        "Gligar + Garchomp",
+        "Gligar + Pachirisu",
+        "Magikarp + Garchomp",
+        "Mothim + Espeon"
+      ],
+      "answer": "Gligar + Garchomp",
+      "explanation": "Gligar and Garchomp share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-007",
+      "difficulty": 2,
+      "prompt": "Which two Pokémon overlap to make \"Chimcharmander\"?",
+      "choices": [
+        "Chimchar + Charmander",
+        "Chimchar + Gastrodon",
+        "Chinchou + Charmander",
+        "Lairon + Palkia"
+      ],
+      "answer": "Chimchar + Charmander",
+      "explanation": "Chimchar and Charmander share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-008",
+      "difficulty": 2,
+      "prompt": "Which two Pokémon overlap to make \"Exeggutorterra\"?",
+      "choices": [
+        "Exeggutor + Torterra",
+        "Exeggutor + Tyrogue",
+        "Luvdisc + Torterra",
+        "Bidoof + Vulpix"
+      ],
+      "answer": "Exeggutor + Torterra",
+      "explanation": "Exeggutor and Torterra share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-009",
+      "difficulty": 2,
+      "prompt": "Which two Pokémon overlap to make \"Exeggutorchic\"?",
+      "choices": [
+        "Exeggutor + Torchic",
+        "Exeggutor + Exeggcute",
+        "Seadra + Torchic",
+        "Electivire + Tropius"
+      ],
+      "answer": "Exeggutor + Torchic",
+      "explanation": "Exeggutor and Torchic share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-010",
+      "difficulty": 2,
+      "prompt": "Which two Pokémon overlap to make \"Azumarillumise\"?",
+      "choices": [
+        "Azumarill + Illumise",
+        "Azumarill + Giratina",
+        "Linoone + Illumise",
+        "Dustox + Treecko"
+      ],
+      "answer": "Azumarill + Illumise",
+      "explanation": "Azumarill and Illumise share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-011",
+      "difficulty": 3,
+      "prompt": "Which two Pokémon overlap to make \"Fennekingler\"?",
+      "choices": [
+        "Fennekin + Kingler",
+        "Fennekin + Yanma",
+        "Scolipede + Kingler",
+        "Ducklett + Drifloon"
+      ],
+      "answer": "Fennekin + Kingler",
+      "explanation": "Fennekin and Kingler share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-012",
+      "difficulty": 3,
+      "prompt": "Which two Pokémon overlap to make \"Darmanitangrowth\"?",
+      "choices": [
+        "Darmanitan + Tangrowth",
+        "Darmanitan + Servine",
+        "Greninja + Tangrowth",
+        "Blaziken + Krabby"
+      ],
+      "answer": "Darmanitan + Tangrowth",
+      "explanation": "Darmanitan and Tangrowth share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-013",
+      "difficulty": 3,
+      "prompt": "Which two Pokémon overlap to make \"Hawlucharmander\"?",
+      "choices": [
+        "Hawlucha + Charmander",
+        "Hawlucha + Lillipup",
+        "Landorus + Charmander",
+        "Cranidos + Swadloon"
+      ],
+      "answer": "Hawlucha + Charmander",
+      "explanation": "Hawlucha and Charmander share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-014",
+      "difficulty": 3,
+      "prompt": "Which two Pokémon overlap to make \"Torterrakion\"?",
+      "choices": [
+        "Torterra + Terrakion",
+        "Torterra + Lillipup",
+        "Ludicolo + Terrakion",
+        "Pansear + Chinchou"
+      ],
+      "answer": "Torterra + Terrakion",
+      "explanation": "Torterra and Terrakion share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-015",
+      "difficulty": 3,
+      "prompt": "Which two Pokémon overlap to make \"Hawluchansey\"?",
+      "choices": [
+        "Hawlucha + Chansey",
+        "Hawlucha + Kingler",
+        "Lillipup + Chansey",
+        "Escavalier + Golem"
+      ],
+      "answer": "Hawlucha + Chansey",
+      "explanation": "Hawlucha and Chansey share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-016",
+      "difficulty": 4,
+      "prompt": "Which two Pokémon overlap to make \"Oricoriolu\"?",
+      "choices": [
+        "Oricorio + Riolu",
+        "Oricorio + Meloetta",
+        "Beautifly + Riolu",
+        "Zamazenta + Hatenna"
+      ],
+      "answer": "Oricorio + Riolu",
+      "explanation": "Oricorio and Riolu share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-017",
+      "difficulty": 4,
+      "prompt": "Which two Pokémon overlap to make \"Grapploctillery\"?",
+      "choices": [
+        "Grapploct + Octillery",
+        "Grapploct + Gallade",
+        "Urshifu + Octillery",
+        "Eldegoss + Tranquill"
+      ],
+      "answer": "Grapploct + Octillery",
+      "explanation": "Grapploct and Octillery share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-018",
+      "difficulty": 4,
+      "prompt": "Which two Pokémon overlap to make \"Melmetalonflame\"?",
+      "choices": [
+        "Melmetal + Talonflame",
+        "Melmetal + Smeargle",
+        "Venomoth + Talonflame",
+        "Raboot + Bouffalant"
+      ],
+      "answer": "Melmetal + Talonflame",
+      "explanation": "Melmetal and Talonflame share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-019",
+      "difficulty": 4,
+      "prompt": "Which two Pokémon overlap to make \"Eldegossifleur\"?",
+      "choices": [
+        "Eldegoss + Gossifleur",
+        "Eldegoss + Qwilfish",
+        "Xatu + Gossifleur",
+        "Magearna + Swanna"
+      ],
+      "answer": "Eldegoss + Gossifleur",
+      "explanation": "Eldegoss and Gossifleur share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-020",
+      "difficulty": 4,
+      "prompt": "Which two Pokémon overlap to make \"Mightyenamorus\"?",
+      "choices": [
+        "Mightyena + Enamorus",
+        "Mightyena + Dracovish",
+        "Honchkrow + Enamorus",
+        "Pansage + Roselia"
+      ],
+      "answer": "Mightyena + Enamorus",
+      "explanation": "Mightyena and Enamorus share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-021",
+      "difficulty": 5,
+      "prompt": "Which two Pokémon overlap to make \"Nidokingambit\"?",
+      "choices": [
+        "Nidoking + Kingambit",
+        "Nidoking + Cherrim",
+        "Pupitar + Kingambit",
+        "Decidueye + Sunflora"
+      ],
+      "answer": "Nidoking + Kingambit",
+      "explanation": "Nidoking and Kingambit share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-022",
+      "difficulty": 5,
+      "prompt": "Which two Pokémon overlap to make \"Miraidonphan\"?",
+      "choices": [
+        "Miraidon + Donphan",
+        "Miraidon + Magmar",
+        "Aerodactyl + Donphan",
+        "Scatterbug + Kyogre"
+      ],
+      "answer": "Miraidon + Donphan",
+      "explanation": "Miraidon and Donphan share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-023",
+      "difficulty": 5,
+      "prompt": "Which two Pokémon overlap to make \"Groudondozo\"?",
+      "choices": [
+        "Groudon + Dondozo",
+        "Groudon + Masquerain",
+        "Reshiram + Dondozo",
+        "Chimecho + Simisage"
+      ],
+      "answer": "Groudon + Dondozo",
+      "explanation": "Groudon and Dondozo share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-024",
+      "difficulty": 5,
+      "prompt": "Which two Pokémon overlap to make \"Arctibaxcalibur\"?",
+      "choices": [
+        "Arctibax + Baxcalibur",
+        "Arctibax + Staravia",
+        "Geodude + Baxcalibur",
+        "Huntail + Munchlax"
+      ],
+      "answer": "Arctibax + Baxcalibur",
+      "explanation": "Arctibax and Baxcalibur share the letters where one ends and the other begins.",
+      "media": null
+    },
+    {
+      "id": "ba-025",
+      "difficulty": 5,
+      "prompt": "Which two Pokémon overlap to make \"Omastarountula\"?",
+      "choices": [
+        "Omastar + Tarountula",
+        "Omastar + Tyrantrum",
+        "Gabite + Tarountula",
+        "Roselia + Revavroom"
+      ],
+      "answer": "Omastar + Tarountula",
+      "explanation": "Omastar and Tarountula share the letters where one ends and the other begins.",
+      "media": null
+    }
+  ]
+}

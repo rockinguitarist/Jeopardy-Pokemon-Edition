@@ -1,0 +1,332 @@
+{
+  "id": "starters",
+  "name": "Starters",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "start-001",
+      "difficulty": 1,
+      "prompt": "Which of these is the Grass-type starter of Generation 1?",
+      "choices": [
+        "Bulbasaur",
+        "Charmander",
+        "Squirtle",
+        "Oshawott"
+      ],
+      "answer": "Bulbasaur",
+      "media": null
+    },
+    {
+      "id": "start-002",
+      "difficulty": 1,
+      "prompt": "Which Generation 1 starter fully evolves into Charizard?",
+      "choices": [
+        "Charmander",
+        "Bulbasaur",
+        "Squirtle",
+        "Cyndaquil"
+      ],
+      "answer": "Charmander",
+      "media": null
+    },
+    {
+      "id": "start-003",
+      "difficulty": 1,
+      "prompt": "What does Charmander, the Generation 1 Fire starter, fully evolve into?",
+      "choices": [
+        "Charizard",
+        "Venusaur",
+        "Blastoise",
+        "Feraligatr"
+      ],
+      "answer": "Charizard",
+      "media": null
+    },
+    {
+      "id": "start-004",
+      "difficulty": 1,
+      "prompt": "Which Generation 1 starter fully evolves into Venusaur?",
+      "choices": [
+        "Bulbasaur",
+        "Charmander",
+        "Squirtle",
+        "Torchic"
+      ],
+      "answer": "Bulbasaur",
+      "media": null
+    },
+    {
+      "id": "start-005",
+      "difficulty": 1,
+      "prompt": "What does Bulbasaur, the Generation 1 Grass starter, fully evolve into?",
+      "choices": [
+        "Venusaur",
+        "Charizard",
+        "Blastoise",
+        "Samurott"
+      ],
+      "answer": "Venusaur",
+      "media": null
+    },
+    {
+      "id": "start-006",
+      "difficulty": 2,
+      "prompt": "What does Totodile, the Generation 2 Water starter, fully evolve into?",
+      "choices": [
+        "Feraligatr",
+        "Meganium",
+        "Typhlosion",
+        "Greninja"
+      ],
+      "answer": "Feraligatr",
+      "media": null
+    },
+    {
+      "id": "start-007",
+      "difficulty": 2,
+      "prompt": "What does Mudkip, the Generation 3 Water starter, fully evolve into?",
+      "choices": [
+        "Swampert",
+        "Sceptile",
+        "Blaziken",
+        "Inteleon"
+      ],
+      "answer": "Swampert",
+      "media": null
+    },
+    {
+      "id": "start-008",
+      "difficulty": 2,
+      "prompt": "Which Generation 2 starter fully evolves into Typhlosion?",
+      "choices": [
+        "Cyndaquil",
+        "Chikorita",
+        "Totodile",
+        "Scorbunny"
+      ],
+      "answer": "Cyndaquil",
+      "media": null
+    },
+    {
+      "id": "start-009",
+      "difficulty": 2,
+      "prompt": "Which Generation 3 starter fully evolves into Sceptile?",
+      "choices": [
+        "Treecko",
+        "Torchic",
+        "Mudkip",
+        "Oshawott"
+      ],
+      "answer": "Treecko",
+      "media": null
+    },
+    {
+      "id": "start-010",
+      "difficulty": 2,
+      "prompt": "Which of these is the Grass-type starter of Generation 2?",
+      "choices": [
+        "Chikorita",
+        "Cyndaquil",
+        "Totodile",
+        "Piplup"
+      ],
+      "answer": "Chikorita",
+      "media": null
+    },
+    {
+      "id": "start-011",
+      "difficulty": 3,
+      "prompt": "Which of these is the Water-type starter of Generation 5?",
+      "choices": [
+        "Oshawott",
+        "Snivy",
+        "Tepig",
+        "Chespin"
+      ],
+      "answer": "Oshawott",
+      "media": null
+    },
+    {
+      "id": "start-012",
+      "difficulty": 3,
+      "prompt": "Which Generation 4 starter fully evolves into Infernape?",
+      "choices": [
+        "Chimchar",
+        "Turtwig",
+        "Piplup",
+        "Litten"
+      ],
+      "answer": "Chimchar",
+      "media": null
+    },
+    {
+      "id": "start-013",
+      "difficulty": 3,
+      "prompt": "What does Turtwig, the Generation 4 Grass starter, fully evolve into?",
+      "choices": [
+        "Torterra",
+        "Infernape",
+        "Empoleon",
+        "Delphox"
+      ],
+      "answer": "Torterra",
+      "media": null
+    },
+    {
+      "id": "start-014",
+      "difficulty": 3,
+      "prompt": "Which of these is the Grass-type starter of Generation 4?",
+      "choices": [
+        "Turtwig",
+        "Chimchar",
+        "Piplup",
+        "Oshawott"
+      ],
+      "answer": "Turtwig",
+      "media": null
+    },
+    {
+      "id": "start-015",
+      "difficulty": 3,
+      "prompt": "Which of these is the Water-type starter of Generation 4?",
+      "choices": [
+        "Piplup",
+        "Turtwig",
+        "Chimchar",
+        "Bulbasaur"
+      ],
+      "answer": "Piplup",
+      "media": null
+    },
+    {
+      "id": "start-016",
+      "difficulty": 4,
+      "prompt": "What does Froakie, the Generation 6 Water starter, fully evolve into?",
+      "choices": [
+        "Greninja",
+        "Chesnaught",
+        "Delphox",
+        "Typhlosion"
+      ],
+      "answer": "Greninja",
+      "media": null
+    },
+    {
+      "id": "start-017",
+      "difficulty": 4,
+      "prompt": "Which of these is the Grass-type starter of Generation 7?",
+      "choices": [
+        "Rowlet",
+        "Litten",
+        "Popplio",
+        "Chimchar"
+      ],
+      "answer": "Rowlet",
+      "media": null
+    },
+    {
+      "id": "start-018",
+      "difficulty": 4,
+      "prompt": "What does Popplio, the Generation 7 Water starter, fully evolve into?",
+      "choices": [
+        "Primarina",
+        "Decidueye",
+        "Incineroar",
+        "Samurott"
+      ],
+      "answer": "Primarina",
+      "media": null
+    },
+    {
+      "id": "start-019",
+      "difficulty": 4,
+      "prompt": "Which of these is the Water-type starter of Generation 6?",
+      "choices": [
+        "Froakie",
+        "Chespin",
+        "Fennekin",
+        "Tepig"
+      ],
+      "answer": "Froakie",
+      "media": null
+    },
+    {
+      "id": "start-020",
+      "difficulty": 4,
+      "prompt": "Which Generation 6 starter fully evolves into Greninja?",
+      "choices": [
+        "Froakie",
+        "Chespin",
+        "Fennekin",
+        "Popplio"
+      ],
+      "answer": "Froakie",
+      "media": null
+    },
+    {
+      "id": "start-021",
+      "difficulty": 5,
+      "prompt": "What does Sobble, the Generation 8 Water starter, fully evolve into?",
+      "choices": [
+        "Inteleon",
+        "Rillaboom",
+        "Cinderace",
+        "Blaziken"
+      ],
+      "answer": "Inteleon",
+      "media": null
+    },
+    {
+      "id": "start-022",
+      "difficulty": 5,
+      "prompt": "Which of these is the Fire-type starter of Generation 9?",
+      "choices": [
+        "Fuecoco",
+        "Sprigatito",
+        "Quaxly",
+        "Torchic"
+      ],
+      "answer": "Fuecoco",
+      "media": null
+    },
+    {
+      "id": "start-023",
+      "difficulty": 5,
+      "prompt": "What does Sprigatito, the Generation 9 Grass starter, fully evolve into?",
+      "choices": [
+        "Meowscarada",
+        "Skeledirge",
+        "Quaquaval",
+        "Typhlosion"
+      ],
+      "answer": "Meowscarada",
+      "media": null
+    },
+    {
+      "id": "start-024",
+      "difficulty": 5,
+      "prompt": "Which Generation 9 starter fully evolves into Skeledirge?",
+      "choices": [
+        "Fuecoco",
+        "Sprigatito",
+        "Quaxly",
+        "Snivy"
+      ],
+      "answer": "Fuecoco",
+      "media": null
+    },
+    {
+      "id": "start-025",
+      "difficulty": 5,
+      "prompt": "Which Generation 9 starter fully evolves into Quaquaval?",
+      "choices": [
+        "Quaxly",
+        "Sprigatito",
+        "Fuecoco",
+        "Rowlet"
+      ],
+      "answer": "Quaxly",
+      "media": null
+    }
+  ]
+}

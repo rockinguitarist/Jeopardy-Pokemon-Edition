@@ -1,0 +1,332 @@
+{
+  "id": "whats-that-type",
+  "name": "What's That Type?",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "typing-001",
+      "difficulty": 1,
+      "prompt": "What is Ariados's type?",
+      "choices": [
+        "Bug/Poison",
+        "Normal/Flying",
+        "Ice",
+        "Bug/Flying"
+      ],
+      "answer": "Bug/Poison",
+      "media": null
+    },
+    {
+      "id": "typing-002",
+      "difficulty": 1,
+      "prompt": "What is Volbeat's type?",
+      "choices": [
+        "Bug",
+        "Fire",
+        "Water/Flying",
+        "Grass/Poison"
+      ],
+      "answer": "Bug",
+      "media": null
+    },
+    {
+      "id": "typing-003",
+      "difficulty": 1,
+      "prompt": "What is Luvdisc's type?",
+      "choices": [
+        "Water",
+        "Electric",
+        "Fire/Flying",
+        "Water/Ground"
+      ],
+      "answer": "Water",
+      "media": null
+    },
+    {
+      "id": "typing-004",
+      "difficulty": 1,
+      "prompt": "What is Hariyama's type?",
+      "choices": [
+        "Fighting",
+        "Bug/Flying",
+        "Ground",
+        "Water/Psychic"
+      ],
+      "answer": "Fighting",
+      "media": null
+    },
+    {
+      "id": "typing-005",
+      "difficulty": 1,
+      "prompt": "What is Noctowl's type?",
+      "choices": [
+        "Normal/Flying",
+        "Normal",
+        "Fighting",
+        "Psychic"
+      ],
+      "answer": "Normal/Flying",
+      "media": null
+    },
+    {
+      "id": "typing-006",
+      "difficulty": 2,
+      "prompt": "What is Feraligatr's type?",
+      "choices": [
+        "Water",
+        "Water/Fairy",
+        "Water/Dragon",
+        "Water/Flying"
+      ],
+      "answer": "Water",
+      "media": null
+    },
+    {
+      "id": "typing-007",
+      "difficulty": 2,
+      "prompt": "What is Rayquaza's type?",
+      "choices": [
+        "Dragon/Flying",
+        "Dragon/Psychic",
+        "Dragon/Fire",
+        "Dragon"
+      ],
+      "answer": "Dragon/Flying",
+      "media": null
+    },
+    {
+      "id": "typing-008",
+      "difficulty": 2,
+      "prompt": "What is Slowking's type?",
+      "choices": [
+        "Water/Psychic",
+        "Water/Dragon",
+        "Water/Electric",
+        "Water/Ground"
+      ],
+      "answer": "Water/Psychic",
+      "media": null
+    },
+    {
+      "id": "typing-009",
+      "difficulty": 2,
+      "prompt": "What is Raikou's type?",
+      "choices": [
+        "Electric",
+        "Electric/Flying",
+        "Ghost",
+        "Steel"
+      ],
+      "answer": "Electric",
+      "media": null
+    },
+    {
+      "id": "typing-010",
+      "difficulty": 2,
+      "prompt": "What is Tropius's type?",
+      "choices": [
+        "Grass/Flying",
+        "Grass/Fighting",
+        "Grass",
+        "Grass/Dark"
+      ],
+      "answer": "Grass/Flying",
+      "media": null
+    },
+    {
+      "id": "typing-011",
+      "difficulty": 3,
+      "prompt": "What is Magmortar's type?",
+      "choices": [
+        "Fire",
+        "Fire/Steel",
+        "Fire/Fighting",
+        "Fire/Flying"
+      ],
+      "answer": "Fire",
+      "media": null
+    },
+    {
+      "id": "typing-012",
+      "difficulty": 3,
+      "prompt": "What is Scolipede's type?",
+      "choices": [
+        "Bug/Poison",
+        "Bug/Electric",
+        "Bug/Rock",
+        "Bug/Steel"
+      ],
+      "answer": "Bug/Poison",
+      "media": null
+    },
+    {
+      "id": "typing-013",
+      "difficulty": 3,
+      "prompt": "What is Virizion's type?",
+      "choices": [
+        "Grass/Fighting",
+        "Grass",
+        "Grass/Steel",
+        "Grass/Poison"
+      ],
+      "answer": "Grass/Fighting",
+      "media": null
+    },
+    {
+      "id": "typing-014",
+      "difficulty": 3,
+      "prompt": "What is Shaymin's type?",
+      "choices": [
+        "Grass",
+        "Grass/Poison",
+        "Grass/Ice",
+        "Grass/Ground"
+      ],
+      "answer": "Grass",
+      "media": null
+    },
+    {
+      "id": "typing-015",
+      "difficulty": 3,
+      "prompt": "What is Arceus's type?",
+      "choices": [
+        "Normal",
+        "Normal/Water",
+        "Fairy",
+        "Normal/Flying"
+      ],
+      "answer": "Normal",
+      "media": null
+    },
+    {
+      "id": "typing-016",
+      "difficulty": 4,
+      "prompt": "What is Turtonator's type?",
+      "choices": [
+        "Fire/Dragon",
+        "Fire/Normal",
+        "Fire/Ghost",
+        "Fire/Flying"
+      ],
+      "answer": "Fire/Dragon",
+      "media": null
+    },
+    {
+      "id": "typing-017",
+      "difficulty": 4,
+      "prompt": "What is Pheromosa's type?",
+      "choices": [
+        "Bug/Fighting",
+        "Bug/Water",
+        "Bug/Flying",
+        "Bug/Electric"
+      ],
+      "answer": "Bug/Fighting",
+      "media": null
+    },
+    {
+      "id": "typing-018",
+      "difficulty": 4,
+      "prompt": "What is Marshadow's type?",
+      "choices": [
+        "Fighting/Ghost",
+        "Fighting/Electric",
+        "Fighting/Ice",
+        "Fighting"
+      ],
+      "answer": "Fighting/Ghost",
+      "media": null
+    },
+    {
+      "id": "typing-019",
+      "difficulty": 4,
+      "prompt": "What is Volcanion's type?",
+      "choices": [
+        "Fire/Water",
+        "Fire/Flying",
+        "Fire/Psychic",
+        "Fire/Normal"
+      ],
+      "answer": "Fire/Water",
+      "media": null
+    },
+    {
+      "id": "typing-020",
+      "difficulty": 4,
+      "prompt": "What is Tyrantrum's type?",
+      "choices": [
+        "Rock/Dragon",
+        "Rock/Fairy",
+        "Rock/Steel",
+        "Rock/Fighting"
+      ],
+      "answer": "Rock/Dragon",
+      "media": null
+    },
+    {
+      "id": "typing-021",
+      "difficulty": 5,
+      "prompt": "What is Arctibax's type?",
+      "choices": [
+        "Dragon/Ice",
+        "Dragon/Water",
+        "Dragon/Normal",
+        "Dragon/Fighting"
+      ],
+      "answer": "Dragon/Ice",
+      "media": null
+    },
+    {
+      "id": "typing-022",
+      "difficulty": 5,
+      "prompt": "What is Cufant's type?",
+      "choices": [
+        "Steel",
+        "Steel/Psychic",
+        "Steel/Dragon",
+        "Steel/Rock"
+      ],
+      "answer": "Steel",
+      "media": null
+    },
+    {
+      "id": "typing-023",
+      "difficulty": 5,
+      "prompt": "What is Ting-Lu's type?",
+      "choices": [
+        "Dark/Ground",
+        "Dark/Flying",
+        "Dark/Steel",
+        "Dark/Grass"
+      ],
+      "answer": "Dark/Ground",
+      "media": null
+    },
+    {
+      "id": "typing-024",
+      "difficulty": 5,
+      "prompt": "What is Arctozolt's type?",
+      "choices": [
+        "Electric/Ice",
+        "Electric",
+        "Electric/Normal",
+        "Electric/Poison"
+      ],
+      "answer": "Electric/Ice",
+      "media": null
+    },
+    {
+      "id": "typing-025",
+      "difficulty": 5,
+      "prompt": "What is Archaludon's type?",
+      "choices": [
+        "Steel/Dragon",
+        "Steel/Poison",
+        "Steel/Ghost",
+        "Steel/Fighting"
+      ],
+      "answer": "Steel/Dragon",
+      "media": null
+    }
+  ]
+}

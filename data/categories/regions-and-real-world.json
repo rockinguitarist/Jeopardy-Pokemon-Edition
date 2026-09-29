@@ -1,0 +1,36 @@
+{
+  "id": "regions-and-real-world",
+  "name": "Regions and Real World Inspirations",
+  "finalEligible": true,
+  "questions": [
+    { "id": "region-001", "difficulty": 1, "prompt": "Which country inspired the Kalos region?", "choices": ["France", "Italy", "Spain", "Germany"], "answer": "France" },
+    { "id": "region-002", "difficulty": 1, "prompt": "Which real-world place inspired the Alola region?", "choices": ["Hawaii", "Florida", "Tahiti", "Okinawa"], "answer": "Hawaii" },
+    { "id": "region-003", "difficulty": 1, "prompt": "Which country inspired the Galar region?", "choices": ["Great Britain", "Ireland", "Australia", "Canada"], "answer": "Great Britain" },
+    { "id": "region-004", "difficulty": 1, "prompt": "Which American city inspired the Unova region?", "choices": ["New York City", "Chicago", "San Francisco", "Los Angeles"], "answer": "New York City" },
+    { "id": "region-005", "difficulty": 1, "prompt": "Which region introduced Dynamax?", "choices": ["Galar", "Kalos", "Alola", "Paldea"], "answer": "Galar" },
+
+    { "id": "region-006", "difficulty": 2, "prompt": "Which part of Japan inspired the Hoenn region?", "choices": ["Kyushu", "Hokkaido", "Kansai", "Shikoku"], "answer": "Kyushu" },
+    { "id": "region-007", "difficulty": 2, "prompt": "Which part of Japan inspired the Sinnoh region?", "choices": ["Hokkaido", "Kyushu", "Tohoku", "Okinawa"], "answer": "Hokkaido" },
+    { "id": "region-008", "difficulty": 2, "prompt": "Which real-world peninsula inspired the Paldea region?", "choices": ["The Iberian Peninsula", "The Italian Peninsula", "The Balkan Peninsula", "The Scandinavian Peninsula"], "answer": "The Iberian Peninsula" },
+    { "id": "region-009", "difficulty": 2, "prompt": "Lumiose City in Kalos is inspired by which real-world city?", "choices": ["Paris", "Lyon", "Marseille", "London"], "answer": "Paris" },
+    { "id": "region-010", "difficulty": 2, "prompt": "Which region introduced the Terastal phenomenon?", "choices": ["Paldea", "Galar", "Kalos", "Hisui"], "answer": "Paldea" },
+
+    { "id": "region-011", "difficulty": 3, "prompt": "Which part of Japan inspired the Johto region?", "choices": ["Kansai", "Kanto", "Kyushu", "Hokkaido"], "answer": "Kansai" },
+    { "id": "region-012", "difficulty": 3, "prompt": "Which region is the setting of Pokémon Legends: Arceus?", "choices": ["Hisui", "Sinnoh", "Hoenn", "Unova"], "answer": "Hisui" },
+    { "id": "region-013", "difficulty": 3, "prompt": "Which region introduced Double Battles?", "choices": ["Hoenn", "Johto", "Sinnoh", "Unova"], "answer": "Hoenn" },
+    { "id": "region-014", "difficulty": 3, "prompt": "Wyndon, the Galar capital, is inspired by which city?", "choices": ["London", "Edinburgh", "Manchester", "Liverpool"], "answer": "London" },
+    { "id": "region-015", "difficulty": 3, "prompt": "How many main islands make up the Alola region?", "choices": ["Four", "Three", "Five", "Six"], "answer": "Four", "explanation": "Melemele, Akala, Ula'ula and Poni." },
+
+    { "id": "region-016", "difficulty": 4, "prompt": "The name Kalos comes from a Greek word meaning what?", "choices": ["Beauty", "Strength", "Light", "Sea"], "answer": "Beauty" },
+    { "id": "region-017", "difficulty": 4, "prompt": "Hisui is inspired by the history of which Japanese island?", "choices": ["Hokkaido", "Kyushu", "Shikoku", "Okinawa"], "answer": "Hokkaido" },
+    { "id": "region-018", "difficulty": 4, "prompt": "Which region introduced Pokémon Contests?", "choices": ["Hoenn", "Johto", "Kalos", "Sinnoh"], "answer": "Hoenn" },
+    { "id": "region-019", "difficulty": 4, "prompt": "Kitakami is the setting of which Scarlet and Violet DLC?", "choices": ["The Teal Mask", "The Indigo Disk", "The Crown Tundra", "The Isle of Armor"], "answer": "The Teal Mask" },
+    { "id": "region-020", "difficulty": 4, "prompt": "Which snowy Galar DLC area lets you catch many Legendary Pokémon?", "choices": ["The Crown Tundra", "The Isle of Armor", "The Indigo Disk", "The Teal Mask"], "answer": "The Crown Tundra" },
+
+    { "id": "region-021", "difficulty": 5, "prompt": "Which part of the world inspired the Orre region?", "choices": ["The American Southwest", "The Sahara", "The Australian outback", "Northern Mexico"], "answer": "The American Southwest" },
+    { "id": "region-022", "difficulty": 5, "prompt": "Castelia City is inspired by which New York borough?", "choices": ["Manhattan", "Brooklyn", "Queens", "The Bronx"], "answer": "Manhattan" },
+    { "id": "region-023", "difficulty": 5, "prompt": "Mount Lanakila, home of the Alola Pokémon League, is on which island?", "choices": ["Ula'ula Island", "Melemele Island", "Akala Island", "Poni Island"], "answer": "Ula'ula Island" },
+    { "id": "region-024", "difficulty": 5, "prompt": "What is the mysterious area at the bottom of Paldea's Great Crater called?", "choices": ["Area Zero", "Area One", "Zero Gate", "The Terarium"], "answer": "Area Zero" },
+    { "id": "region-025", "difficulty": 5, "prompt": "In which region is Ever Grande City, home of the Pokémon League?", "choices": ["Hoenn", "Johto", "Sinnoh", "Kalos"], "answer": "Hoenn" }
+  ]
+}

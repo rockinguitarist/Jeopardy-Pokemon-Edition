@@ -1,0 +1,357 @@
+{
+  "id": "hidden-abilities",
+  "name": "Hidden Abilities",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "hab-001",
+      "difficulty": 1,
+      "prompt": "What is Zapdos's Hidden Ability?",
+      "choices": [
+        "Static",
+        "Volt Absorb",
+        "Quick Feet",
+        "Soundproof"
+      ],
+      "answer": "Static",
+      "explanation": "Zapdos's regular abilities: Pressure.",
+      "media": null
+    },
+    {
+      "id": "hab-002",
+      "difficulty": 1,
+      "prompt": "What is Butterfree's Hidden Ability?",
+      "choices": [
+        "Tinted Lens",
+        "Damp",
+        "Effect Spore",
+        "Dry Skin"
+      ],
+      "answer": "Tinted Lens",
+      "explanation": "Butterfree's regular abilities: Compound Eyes.",
+      "media": null
+    },
+    {
+      "id": "hab-003",
+      "difficulty": 1,
+      "prompt": "What is Snorlax's Hidden Ability?",
+      "choices": [
+        "Gluttony",
+        "Sheer Force",
+        "Intimidate",
+        "Anger Point"
+      ],
+      "answer": "Gluttony",
+      "explanation": "Snorlax's regular abilities: Immunity, Thick Fat.",
+      "media": null
+    },
+    {
+      "id": "hab-004",
+      "difficulty": 1,
+      "prompt": "What is Lapras's Hidden Ability?",
+      "choices": [
+        "Hydration",
+        "Analytic",
+        "Illuminate",
+        "Natural Cure"
+      ],
+      "answer": "Hydration",
+      "explanation": "Lapras's regular abilities: Water Absorb, Shell Armor.",
+      "media": null
+    },
+    {
+      "id": "hab-005",
+      "difficulty": 1,
+      "prompt": "What is Beedrill's Hidden Ability?",
+      "choices": [
+        "Sniper",
+        "Compound Eyes",
+        "Tinted Lens",
+        "Shield Dust"
+      ],
+      "answer": "Sniper",
+      "explanation": "Beedrill's regular abilities: Swarm.",
+      "media": null
+    },
+    {
+      "id": "hab-006",
+      "difficulty": 2,
+      "prompt": "What is Xatu's Hidden Ability?",
+      "choices": [
+        "Magic Bounce",
+        "Levitate",
+        "Shadow Tag",
+        "Telepathy"
+      ],
+      "answer": "Magic Bounce",
+      "explanation": "Xatu's regular abilities: Synchronize, Early Bird.",
+      "media": null
+    },
+    {
+      "id": "hab-007",
+      "difficulty": 2,
+      "prompt": "What is Ledian's Hidden Ability?",
+      "choices": [
+        "Iron Fist",
+        "Sniper",
+        "Insomnia",
+        "Guts"
+      ],
+      "answer": "Iron Fist",
+      "explanation": "Ledian's regular abilities: Early Bird, Swarm.",
+      "media": null
+    },
+    {
+      "id": "hab-008",
+      "difficulty": 2,
+      "prompt": "What is Delibird's Hidden Ability?",
+      "choices": [
+        "Insomnia",
+        "Oblivious",
+        "Snow Cloak",
+        "Thick Fat"
+      ],
+      "answer": "Insomnia",
+      "explanation": "Delibird's regular abilities: Hustle, Vital Spirit.",
+      "media": null
+    },
+    {
+      "id": "hab-009",
+      "difficulty": 2,
+      "prompt": "What is Minun's Hidden Ability?",
+      "choices": [
+        "Volt Absorb",
+        "Lightning Rod",
+        "Plus",
+        "Static"
+      ],
+      "answer": "Volt Absorb",
+      "explanation": "Minun's regular abilities: Minus.",
+      "media": null
+    },
+    {
+      "id": "hab-010",
+      "difficulty": 2,
+      "prompt": "What is Mantine's Hidden Ability?",
+      "choices": [
+        "Water Veil",
+        "Sniper",
+        "Suction Cups",
+        "Moody"
+      ],
+      "answer": "Water Veil",
+      "explanation": "Mantine's regular abilities: Water Absorb, Swift Swim.",
+      "media": null
+    },
+    {
+      "id": "hab-011",
+      "difficulty": 3,
+      "prompt": "What is Cinccino's Hidden Ability?",
+      "choices": [
+        "Skill Link",
+        "Cute Charm",
+        "Healer",
+        "Regenerator"
+      ],
+      "answer": "Skill Link",
+      "explanation": "Cinccino's regular abilities: Cute Charm, Technician.",
+      "media": null
+    },
+    {
+      "id": "hab-012",
+      "difficulty": 3,
+      "prompt": "What is Tornadus's Hidden Ability?",
+      "choices": [
+        "Defiant",
+        "Prankster",
+        "Telepathy",
+        "Infiltrator"
+      ],
+      "answer": "Defiant",
+      "explanation": "Tornadus's regular abilities: Prankster.",
+      "media": null
+    },
+    {
+      "id": "hab-013",
+      "difficulty": 3,
+      "prompt": "What is Mandibuzz's Hidden Ability?",
+      "choices": [
+        "Weak Armor",
+        "Big Pecks",
+        "Illusion",
+        "Shed Skin"
+      ],
+      "answer": "Weak Armor",
+      "explanation": "Mandibuzz's regular abilities: Overcoat, Big Pecks.",
+      "media": null
+    },
+    {
+      "id": "hab-014",
+      "difficulty": 3,
+      "prompt": "What is Drifblim's Hidden Ability?",
+      "choices": [
+        "Flare Boost",
+        "Unburden",
+        "Levitate",
+        "Frisk"
+      ],
+      "answer": "Flare Boost",
+      "explanation": "Drifblim's regular abilities: Unburden, Aftermath.",
+      "media": null
+    },
+    {
+      "id": "hab-015",
+      "difficulty": 3,
+      "prompt": "What is Tangrowth's Hidden Ability?",
+      "choices": [
+        "Regenerator",
+        "Leaf Guard",
+        "Overgrow",
+        "Shell Armor"
+      ],
+      "answer": "Regenerator",
+      "explanation": "Tangrowth's regular abilities: Chlorophyll, Leaf Guard.",
+      "media": null
+    },
+    {
+      "id": "hab-016",
+      "difficulty": 4,
+      "prompt": "What is Heliolisk's Hidden Ability?",
+      "choices": [
+        "Solar Power",
+        "Sand Veil",
+        "Dry Skin",
+        "Plus"
+      ],
+      "answer": "Solar Power",
+      "explanation": "Heliolisk's regular abilities: Sand Veil, Dry Skin.",
+      "media": null
+    },
+    {
+      "id": "hab-017",
+      "difficulty": 4,
+      "prompt": "What is Gogoat's Hidden Ability?",
+      "choices": [
+        "Grass Pelt",
+        "Sap Sipper",
+        "Bulletproof",
+        "Overgrow"
+      ],
+      "answer": "Grass Pelt",
+      "explanation": "Gogoat's regular abilities: Sap Sipper.",
+      "media": null
+    },
+    {
+      "id": "hab-018",
+      "difficulty": 4,
+      "prompt": "What is Tapu Koko's Hidden Ability?",
+      "choices": [
+        "Telepathy",
+        "Electric Surge",
+        "Volt Absorb",
+        "Beast Boost"
+      ],
+      "answer": "Telepathy",
+      "explanation": "Tapu Koko's regular abilities: Electric Surge.",
+      "media": null
+    },
+    {
+      "id": "hab-019",
+      "difficulty": 4,
+      "prompt": "What is Aromatisse's Hidden Ability?",
+      "choices": [
+        "Aroma Veil",
+        "Healer",
+        "Unburden",
+        "Sweet Veil"
+      ],
+      "answer": "Aroma Veil",
+      "explanation": "Aromatisse's regular abilities: Healer.",
+      "media": null
+    },
+    {
+      "id": "hab-020",
+      "difficulty": 4,
+      "prompt": "What is Bruxish's Hidden Ability?",
+      "choices": [
+        "Wonder Skin",
+        "Dazzling",
+        "Strong Jaw",
+        "Liquid Voice"
+      ],
+      "answer": "Wonder Skin",
+      "explanation": "Bruxish's regular abilities: Strong Jaw, Dazzling.",
+      "media": null
+    },
+    {
+      "id": "hab-021",
+      "difficulty": 5,
+      "prompt": "What is Slowking's Hidden Ability?",
+      "choices": [
+        "Regenerator",
+        "Own Tempo",
+        "Oblivious",
+        "Water Absorb"
+      ],
+      "answer": "Regenerator",
+      "explanation": "Slowking's regular abilities: Oblivious, Own Tempo.",
+      "media": null
+    },
+    {
+      "id": "hab-022",
+      "difficulty": 5,
+      "prompt": "What is Bonsly's Hidden Ability?",
+      "choices": [
+        "Rattled",
+        "Rock Head",
+        "Sturdy",
+        "Mold Breaker"
+      ],
+      "answer": "Rattled",
+      "explanation": "Bonsly's regular abilities: Sturdy, Rock Head.",
+      "media": null
+    },
+    {
+      "id": "hab-023",
+      "difficulty": 5,
+      "prompt": "What is Magby's Hidden Ability?",
+      "choices": [
+        "Vital Spirit",
+        "Flame Body",
+        "Flash Fire",
+        "Blaze"
+      ],
+      "answer": "Vital Spirit",
+      "explanation": "Magby's regular abilities: Flame Body.",
+      "media": null
+    },
+    {
+      "id": "hab-024",
+      "difficulty": 5,
+      "prompt": "What is Steelix's Hidden Ability?",
+      "choices": [
+        "Sheer Force",
+        "Sturdy",
+        "Rock Head",
+        "Keen Eye"
+      ],
+      "answer": "Sheer Force",
+      "explanation": "Steelix's regular abilities: Sturdy, Rock Head.",
+      "media": null
+    },
+    {
+      "id": "hab-025",
+      "difficulty": 5,
+      "prompt": "What is Riolu's Hidden Ability?",
+      "choices": [
+        "Prankster",
+        "Inner Focus",
+        "Steadfast",
+        "Iron Fist"
+      ],
+      "answer": "Prankster",
+      "explanation": "Riolu's regular abilities: Inner Focus, Steadfast.",
+      "media": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ultra-beasts",
+  "name": "Ultra Beasts",
+  "finalEligible": false,
+  "questions": [
+    { "id": "ub-001", "difficulty": 1, "prompt": "Ultra Beasts first appeared in which region's games?", "choices": ["Alola", "Kalos", "Galar", "Paldea"], "answer": "Alola" },
+    { "id": "ub-002", "difficulty": 1, "prompt": "Which Ability do the Ultra Beasts share?", "choices": ["Beast Boost", "Moxie", "Intimidate", "Prism Armor"], "answer": "Beast Boost" },
+    { "id": "ub-003", "difficulty": 1, "prompt": "Which Poké Ball has a 5× catch rate on Ultra Beasts?", "choices": ["Beast Ball", "Ultra Ball", "Dusk Ball", "Quick Ball"], "answer": "Beast Ball" },
+    { "id": "ub-004", "difficulty": 1, "prompt": "What are Kartana's types?", "choices": ["Grass/Steel", "Grass/Fighting", "Steel/Bug", "Grass/Flying"], "answer": "Grass/Steel" },
+    { "id": "ub-005", "difficulty": 1, "prompt": "What are Celesteela's types?", "choices": ["Steel/Flying", "Steel/Grass", "Flying/Dragon", "Steel/Fire"], "answer": "Steel/Flying" },
+
+    { "id": "ub-006", "difficulty": 2, "prompt": "Which two Ultra Beasts are both Bug/Fighting types?", "choices": ["Buzzwole and Pheromosa", "Kartana and Celesteela", "Nihilego and Guzzlord", "Stakataka and Blacephalon"], "answer": "Buzzwole and Pheromosa" },
+    { "id": "ub-007", "difficulty": 2, "prompt": "What type is Xurkitree?", "choices": ["Electric", "Electric/Steel", "Electric/Ghost", "Electric/Dragon"], "answer": "Electric" },
+    { "id": "ub-008", "difficulty": 2, "prompt": "What are Guzzlord's types?", "choices": ["Dark/Dragon", "Dark/Poison", "Dragon/Fighting", "Dark/Steel"], "answer": "Dark/Dragon" },
+    { "id": "ub-009", "difficulty": 2, "prompt": "How many Ultra Beasts are there?", "choices": ["Eleven", "Nine", "Ten", "Twelve"], "answer": "Eleven", "explanation": "Counting the Poipole line, Stakataka and Blacephalon." },
+    { "id": "ub-010", "difficulty": 2, "prompt": "Which Ultra Beast takes over Lusamine in Sun and Moon?", "choices": ["Nihilego", "Pheromosa", "Guzzlord", "Xurkitree"], "answer": "Nihilego" },
+
+    { "id": "ub-011", "difficulty": 3, "prompt": "What are Stakataka's types?", "choices": ["Rock/Steel", "Rock/Bug", "Steel/Ground", "Rock/Ghost"], "answer": "Rock/Steel" },
+    { "id": "ub-012", "difficulty": 3, "prompt": "What are Blacephalon's types?", "choices": ["Fire/Ghost", "Fire/Dark", "Fire/Fairy", "Ghost/Fighting"], "answer": "Fire/Ghost" },
+    { "id": "ub-013", "difficulty": 3, "prompt": "What type is Poipole?", "choices": ["Poison", "Poison/Dragon", "Poison/Bug", "Dragon"], "answer": "Poison" },
+    { "id": "ub-014", "difficulty": 3, "prompt": "What are Naganadel's types?", "choices": ["Poison/Dragon", "Poison", "Dragon/Flying", "Poison/Bug"], "answer": "Poison/Dragon" },
+    { "id": "ub-015", "difficulty": 3, "prompt": "What are Nihilego's types?", "choices": ["Rock/Poison", "Rock/Bug", "Poison/Dark", "Rock/Ground"], "answer": "Rock/Poison" },
+
+    { "id": "ub-016", "difficulty": 4, "prompt": "Which Ultra Beast is codenamed UB-01 Symbiont?", "choices": ["Nihilego", "Buzzwole", "Pheromosa", "Xurkitree"], "answer": "Nihilego" },
+    { "id": "ub-017", "difficulty": 4, "prompt": "Which Ultra Beast is codenamed UB-03 Lighting?", "choices": ["Xurkitree", "Celesteela", "Kartana", "Guzzlord"], "answer": "Xurkitree" },
+    { "id": "ub-018", "difficulty": 4, "prompt": "Which Ultra Beast is codenamed UB-05 Glutton?", "choices": ["Guzzlord", "Nihilego", "Stakataka", "Blacephalon"], "answer": "Guzzlord" },
+    { "id": "ub-019", "difficulty": 4, "prompt": "Which Ultra Beast is codenamed UB Assembly?", "choices": ["Stakataka", "Blacephalon", "Naganadel", "Poipole"], "answer": "Stakataka" },
+    { "id": "ub-020", "difficulty": 4, "prompt": "Which Ultra Beast is codenamed UB Burst?", "choices": ["Blacephalon", "Stakataka", "Poipole", "Kartana"], "answer": "Blacephalon" },
+
+    { "id": "ub-021", "difficulty": 5, "prompt": "Which Ultra Beast is known as the Parasite Pokémon?", "choices": ["Nihilego", "Guzzlord", "Xurkitree", "Pheromosa"], "answer": "Nihilego" },
+    { "id": "ub-022", "difficulty": 5, "prompt": "Which Ultra Beast is known as the Junkivore Pokémon?", "choices": ["Guzzlord", "Stakataka", "Buzzwole", "Celesteela"], "answer": "Guzzlord" },
+    { "id": "ub-023", "difficulty": 5, "prompt": "Which Ultra Beast is known as the Fireworks Pokémon?", "choices": ["Blacephalon", "Xurkitree", "Naganadel", "Kartana"], "answer": "Blacephalon" },
+    { "id": "ub-024", "difficulty": 5, "prompt": "Which Ultra Beast is known as the Rampart Pokémon?", "choices": ["Stakataka", "Celesteela", "Guzzlord", "Poipole"], "answer": "Stakataka" },
+    { "id": "ub-025", "difficulty": 5, "prompt": "Which Ultra Beast is known as the Drawn Sword Pokémon?", "choices": ["Kartana", "Celesteela", "Pheromosa", "Stakataka"], "answer": "Kartana" }
+  ]
+}

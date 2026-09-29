@@ -1,0 +1,332 @@
+{
+  "id": "pokedex-entries",
+  "name": "Pokédex Entries",
+  "finalEligible": true,
+  "questions": [
+    {
+      "id": "entry-001",
+      "difficulty": 1,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"Possesses potential victims' shadows in an effort to steal away the victims' lives. If your shadow begins to laugh, you must take hold of a protective charm posthaste!\"",
+      "choices": [
+        "Gengar",
+        "Gyarados",
+        "Raticate",
+        "Venomoth"
+      ],
+      "answer": "Gengar",
+      "media": null
+    },
+    {
+      "id": "entry-002",
+      "difficulty": 1,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"Its entire body is a snowy white. Unharmed by even intense cold, it swims powerfully in icy waters.\"",
+      "choices": [
+        "Dewgong",
+        "Rapidash",
+        "Golem",
+        "Charizard"
+      ],
+      "answer": "Dewgong",
+      "media": null
+    },
+    {
+      "id": "entry-003",
+      "difficulty": 1,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"It climbs trees by hooking on with its sharp claws. this Pokémon shares the berries it gathers, dropping them down to Sandshrew waiting below the tree.\"",
+      "choices": [
+        "Sandslash",
+        "Articuno",
+        "Dewgong",
+        "Fearow"
+      ],
+      "answer": "Sandslash",
+      "media": null
+    },
+    {
+      "id": "entry-004",
+      "difficulty": 1,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"this Pokémon swims by spinning its body at high speed. As this Pokémon cruises through the ocean, it absorbs tiny plankton.\"",
+      "choices": [
+        "Starmie",
+        "Arcanine",
+        "Golem",
+        "Wigglytuff"
+      ],
+      "answer": "Starmie",
+      "media": null
+    },
+    {
+      "id": "entry-005",
+      "difficulty": 1,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"Its hind feet are webbed. They act as flippers, so it can swim in rivers and hunt for prey.\"",
+      "choices": [
+        "Raticate",
+        "Nidoking",
+        "Mewtwo",
+        "Persian"
+      ],
+      "answer": "Raticate",
+      "media": null
+    },
+    {
+      "id": "entry-006",
+      "difficulty": 2,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"Skimming the water’s surface, it dips its large bill in the sea, scoops up food and water, and carries it.\"",
+      "choices": [
+        "Pelipper",
+        "Ludicolo",
+        "Crawdaunt",
+        "Gorebyss"
+      ],
+      "answer": "Pelipper",
+      "media": null
+    },
+    {
+      "id": "entry-007",
+      "difficulty": 2,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"this Pokémon is said to be the personification of the sea itself. Legends tell of its many clashes against Groudon, as each sought to gain the power of nature.\"",
+      "choices": [
+        "Kyogre",
+        "Pelipper",
+        "Sharpedo",
+        "Relicanth"
+      ],
+      "answer": "Kyogre",
+      "media": null
+    },
+    {
+      "id": "entry-008",
+      "difficulty": 2,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"this Pokémon leads a flight of illuminated Volbeat to draw signs in the night sky. This Pokémon is said to earn greater respect from its peers by composing more complex designs in the sky.\"",
+      "choices": [
+        "Illumise",
+        "Dustox",
+        "Beautifly",
+        "Masquerain"
+      ],
+      "answer": "Illumise",
+      "media": null
+    },
+    {
+      "id": "entry-009",
+      "difficulty": 2,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"It flies through the night sky, sprinkling sparkly dust. According to some, if that dust sticks to you, good things will happen to you.\"",
+      "choices": [
+        "Ledian",
+        "Ariados",
+        "Scizor",
+        "Yanma"
+      ],
+      "answer": "Ledian",
+      "media": null
+    },
+    {
+      "id": "entry-010",
+      "difficulty": 2,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"It chomps with its gaping mouth. Its huge jaws are actually steel horns that have been transformed.\"",
+      "choices": [
+        "Mawile",
+        "Aggron",
+        "Registeel",
+        "Jirachi"
+      ],
+      "answer": "Mawile",
+      "media": null
+    },
+    {
+      "id": "entry-011",
+      "difficulty": 3,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"Very little is known about its biology. Can knock down massive trees by smashing its beautiful, pearl-like crown against them.\"",
+      "choices": [
+        "Rampardos",
+        "Probopass",
+        "Bastiodon",
+        "Glimmora"
+      ],
+      "answer": "Rampardos",
+      "media": null
+    },
+    {
+      "id": "entry-012",
+      "difficulty": 3,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"A species related to the Pikachu line. Though this Pokémon is a calm Pokémon, it still presents a danger should one touch its electrified tail or cheeks.\"",
+      "choices": [
+        "Pachirisu",
+        "Rotom",
+        "Luxray",
+        "Magnezone"
+      ],
+      "answer": "Pachirisu",
+      "media": null
+    },
+    {
+      "id": "entry-013",
+      "difficulty": 3,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"When the weather gets hot, these Pokémon turn into water vapor. this Pokémon are almost never seen during summer.\"",
+      "choices": [
+        "Cryogonal",
+        "Beartic",
+        "Vanilluxe",
+        "Cubchoo"
+      ],
+      "answer": "Cryogonal",
+      "media": null
+    },
+    {
+      "id": "entry-014",
+      "difficulty": 3,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"The auspicious shape of this Pokémon’s nose apparently led some regions to consider this Pokémon a symbol of good luck.\"",
+      "choices": [
+        "Swoobat",
+        "Gothitelle",
+        "Musharna",
+        "Victini"
+      ],
+      "answer": "Swoobat",
+      "media": null
+    },
+    {
+      "id": "entry-015",
+      "difficulty": 3,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"It can stop its opponents’ movements with just a glare. It takes in solar energy and boosts it internally.\"",
+      "choices": [
+        "Serperior",
+        "Ferrothorn",
+        "Lilligant",
+        "Simisage"
+      ],
+      "answer": "Serperior",
+      "media": null
+    },
+    {
+      "id": "entry-016",
+      "difficulty": 4,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"Although its outer shell is uncommonly durable, the shock of falling to the ground smashes the shell to smithereens.\"",
+      "choices": [
+        "Minior",
+        "Lycanroc",
+        "Nihilego",
+        "Stakataka"
+      ],
+      "answer": "Minior",
+      "media": null
+    },
+    {
+      "id": "entry-017",
+      "difficulty": 4,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"It expels its internal steam from the arms on its back. It has enough power to blow away a mountain.\"",
+      "choices": [
+        "Volcanion",
+        "Talonflame",
+        "Blacephalon",
+        "Delphox"
+      ],
+      "answer": "Volcanion",
+      "media": null
+    },
+    {
+      "id": "entry-018",
+      "difficulty": 4,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"It needs light to survive, and it goes on a rampage seeking it out. Its laser beams will cut anything to pieces.\"",
+      "choices": [
+        "Necrozma",
+        "Tapu Lele",
+        "Lunala",
+        "Solgaleo"
+      ],
+      "answer": "Necrozma",
+      "media": null
+    },
+    {
+      "id": "entry-019",
+      "difficulty": 4,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"When it’s in trouble, it curls up into a ball, makes its fur spikes stand on end, and then discharges electricity indiscriminately.\"",
+      "choices": [
+        "Togedemaru",
+        "Tapu Koko",
+        "Electrode",
+        "Manectric"
+      ],
+      "answer": "Togedemaru",
+      "media": null
+    },
+    {
+      "id": "entry-020",
+      "difficulty": 4,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"this Pokémon goes around showing off its abnormally swollen muscles. It is one kind of Ultra Beast.\"",
+      "choices": [
+        "Buzzwole",
+        "Golisopod",
+        "Pheromosa",
+        "Ribombee"
+      ],
+      "answer": "Buzzwole",
+      "media": null
+    },
+    {
+      "id": "entry-021",
+      "difficulty": 5,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"It basks in the sun to its heart’s content until the fruits on its head ripen. After that, this Pokémon departs from human settlements and goes on a journey.\"",
+      "choices": [
+        "Dolliv",
+        "Poltchageist",
+        "Sprigatito",
+        "Capsakid"
+      ],
+      "answer": "Dolliv",
+      "media": null
+    },
+    {
+      "id": "entry-022",
+      "difficulty": 5,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"To keep enemies away from its territory, it paints markings around its nest using a poisonous liquid that has an acrid odor.\"",
+      "choices": [
+        "Shroodle",
+        "Grimer",
+        "Munkidori",
+        "Gulpin"
+      ],
+      "answer": "Shroodle",
+      "media": null
+    },
+    {
+      "id": "entry-023",
+      "difficulty": 5,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"These Pokémon make their homes in piles of scrap metal. They test the strength of each other’s hammers by smashing them together.\"",
+      "choices": [
+        "Tinkatuff",
+        "Tinkatink",
+        "Clefairy",
+        "Swirlix"
+      ],
+      "answer": "Tinkatuff",
+      "media": null
+    },
+    {
+      "id": "entry-024",
+      "difficulty": 5,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"According to an article in a dubious magazine, this Pokémon has some connection to a phenomenon that occurs in a certain region.\"",
+      "choices": [
+        "Roaring Moon",
+        "Baxcalibur",
+        "Tatsugiri",
+        "Latias"
+      ],
+      "answer": "Roaring Moon",
+      "media": null
+    },
+    {
+      "id": "entry-025",
+      "difficulty": 5,
+      "prompt": "Which Pokémon's Pokédex entry reads: \"this Pokémon’s toxic mineral crystals look just like flower petals. This Pokémon scatters poisonous powder like pollen to protect itself.\"",
+      "choices": [
+        "Glimmet",
+        "Naclstack",
+        "Nacli",
+        "Shieldon"
+      ],
+      "answer": "Glimmet",
+      "media": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "paradox-pokemon",
+  "name": "Paradox Pokémon",
+  "finalEligible": false,
+  "questions": [
+    { "id": "para-001", "difficulty": 1, "prompt": "Which Paradox Pokémon is on the cover of Pokémon Scarlet?", "choices": ["Koraidon", "Miraidon", "Terapagos", "Ogerpon"], "answer": "Koraidon" },
+    { "id": "para-002", "difficulty": 1, "prompt": "Which Paradox Pokémon is on the cover of Pokémon Violet?", "choices": ["Miraidon", "Koraidon", "Terapagos", "Ogerpon"], "answer": "Miraidon" },
+    { "id": "para-003", "difficulty": 1, "prompt": "Flutter Mane resembles which older Pokémon?", "choices": ["Misdreavus", "Gastly", "Sableye", "Duskull"], "answer": "Misdreavus" },
+    { "id": "para-004", "difficulty": 1, "prompt": "Great Tusk resembles which older Pokémon?", "choices": ["Donphan", "Phanpy", "Rhydon", "Mamoswine"], "answer": "Donphan" },
+    { "id": "para-005", "difficulty": 1, "prompt": "Iron Bundle resembles which older Pokémon?", "choices": ["Delibird", "Glalie", "Avalugg", "Cryogonal"], "answer": "Delibird" },
+
+    { "id": "para-006", "difficulty": 2, "prompt": "Which Ability do the Ancient Paradox Pokémon have?", "choices": ["Protosynthesis", "Quark Drive", "Beast Boost", "Orichalcum Pulse"], "answer": "Protosynthesis" },
+    { "id": "para-007", "difficulty": 2, "prompt": "Which Ability do the Future Paradox Pokémon have?", "choices": ["Quark Drive", "Protosynthesis", "Beast Boost", "Hadron Engine"], "answer": "Quark Drive" },
+    { "id": "para-008", "difficulty": 2, "prompt": "Which item can activate both Protosynthesis and Quark Drive?", "choices": ["Booster Energy", "Focus Sash", "Life Orb", "Choice Scarf"], "answer": "Booster Energy" },
+    { "id": "para-009", "difficulty": 2, "prompt": "Roaring Moon resembles which Pokémon?", "choices": ["Salamence", "Dragonite", "Garchomp", "Flygon"], "answer": "Salamence" },
+    { "id": "para-010", "difficulty": 2, "prompt": "Iron Hands resembles which Pokémon?", "choices": ["Hariyama", "Machamp", "Conkeldurr", "Makuhita"], "answer": "Hariyama" },
+
+    { "id": "para-011", "difficulty": 3, "prompt": "What are Great Tusk's types?", "choices": ["Ground/Fighting", "Ground/Steel", "Ground/Rock", "Fighting/Rock"], "answer": "Ground/Fighting" },
+    { "id": "para-012", "difficulty": 3, "prompt": "What are Flutter Mane's types?", "choices": ["Ghost/Fairy", "Ghost/Dark", "Fairy/Psychic", "Ghost/Psychic"], "answer": "Ghost/Fairy" },
+    { "id": "para-013", "difficulty": 3, "prompt": "What are Iron Valiant's types?", "choices": ["Fairy/Fighting", "Fairy/Psychic", "Fighting/Steel", "Psychic/Fighting"], "answer": "Fairy/Fighting" },
+    { "id": "para-014", "difficulty": 3, "prompt": "What are Iron Crown's types?", "choices": ["Steel/Psychic", "Steel/Fighting", "Psychic/Fairy", "Steel/Dark"], "answer": "Steel/Psychic" },
+    { "id": "para-015", "difficulty": 3, "prompt": "Which Professor studies the Ancient Paradox Pokémon and built the Time Machine in Pokémon Scarlet?", "choices": ["Professor Sada", "Professor Turo", "Professor Oak", "Professor Sycamore"], "answer": "Professor Sada", "explanation": "In Pokémon Violet the researcher is Professor Turo." },
+
+    { "id": "para-016", "difficulty": 4, "prompt": "Which Ancient Paradox Pokémon resembles Volcarona?", "choices": ["Slither Wing", "Flutter Mane", "Roaring Moon", "Scream Tail"], "answer": "Slither Wing" },
+    { "id": "para-017", "difficulty": 4, "prompt": "Which Future Paradox Pokémon is a Fire/Poison type resembling Volcarona?", "choices": ["Iron Moth", "Iron Jugulis", "Iron Thorns", "Iron Bundle"], "answer": "Iron Moth" },
+    { "id": "para-018", "difficulty": 4, "prompt": "Walking Wake resembles which Legendary beast?", "choices": ["Suicune", "Entei", "Raikou", "Kyogre"], "answer": "Suicune" },
+    { "id": "para-019", "difficulty": 4, "prompt": "Gouging Fire resembles which Legendary beast?", "choices": ["Entei", "Raikou", "Suicune", "Ho-Oh"], "answer": "Entei" },
+    { "id": "para-020", "difficulty": 4, "prompt": "What are Iron Treads' types?", "choices": ["Ground/Steel", "Ground/Rock", "Steel/Rock", "Ground/Electric"], "answer": "Ground/Steel" },
+
+    { "id": "para-021", "difficulty": 5, "prompt": "Iron Jugulis resembles which Pokémon?", "choices": ["Hydreigon", "Zweilous", "Salamence", "Noivern"], "answer": "Hydreigon" },
+    { "id": "para-022", "difficulty": 5, "prompt": "Iron Leaves resembles which Legendary Pokémon?", "choices": ["Virizion", "Terrakion", "Cobalion", "Keldeo"], "answer": "Virizion" },
+    { "id": "para-023", "difficulty": 5, "prompt": "Sandy Shocks resembles which Pokémon?", "choices": ["Magneton", "Magnezone", "Rotom", "Klang"], "answer": "Magneton" },
+    { "id": "para-024", "difficulty": 5, "prompt": "What are Brute Bonnet's types?", "choices": ["Grass/Dark", "Grass/Poison", "Grass/Fairy", "Dark/Poison"], "answer": "Grass/Dark" },
+    { "id": "para-025", "difficulty": 5, "prompt": "What are Scream Tail's types?", "choices": ["Fairy/Psychic", "Fairy/Normal", "Normal/Psychic", "Fairy/Ghost"], "answer": "Fairy/Psychic" }
+  ]
+}

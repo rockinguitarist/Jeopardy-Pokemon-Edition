@@ -1,0 +1,36 @@
+{
+  "id": "villain-teams",
+  "name": "Villain Teams",
+  "finalEligible": false,
+  "questions": [
+    { "id": "team-001", "difficulty": 1, "prompt": "Who leads Team Rocket in the Kanto games?", "choices": ["Giovanni", "Archer", "Proton", "Petrel"], "answer": "Giovanni" },
+    { "id": "team-002", "difficulty": 1, "prompt": "Which Legendary does Team Aqua try to awaken?", "choices": ["Kyogre", "Groudon", "Rayquaza", "Dialga"], "answer": "Kyogre" },
+    { "id": "team-003", "difficulty": 1, "prompt": "Which Legendary does Team Magma try to awaken?", "choices": ["Groudon", "Kyogre", "Rayquaza", "Palkia"], "answer": "Groudon" },
+    { "id": "team-004", "difficulty": 1, "prompt": "Who leads Team Galactic?", "choices": ["Cyrus", "Ghetsis", "Lysandre", "Maxie"], "answer": "Cyrus" },
+    { "id": "team-005", "difficulty": 1, "prompt": "Which team do Jessie and James belong to in the anime?", "choices": ["Team Rocket", "Team Skull", "Team Flare", "Team Galactic"], "answer": "Team Rocket" },
+
+    { "id": "team-006", "difficulty": 2, "prompt": "Who leads Team Magma?", "choices": ["Maxie", "Archie", "Courtney", "Tabitha"], "answer": "Maxie" },
+    { "id": "team-007", "difficulty": 2, "prompt": "Who leads Team Aqua?", "choices": ["Archie", "Maxie", "Matt", "Shelly"], "answer": "Archie" },
+    { "id": "team-008", "difficulty": 2, "prompt": "Who is the mastermind behind Team Plasma?", "choices": ["Ghetsis", "N", "Colress", "Zinzolin"], "answer": "Ghetsis" },
+    { "id": "team-009", "difficulty": 2, "prompt": "Who leads Team Flare?", "choices": ["Lysandre", "Xerosic", "Aliana", "Diantha"], "answer": "Lysandre" },
+    { "id": "team-010", "difficulty": 2, "prompt": "Who is the boss of Team Skull?", "choices": ["Guzma", "Plumeria", "Lusamine", "Gladion"], "answer": "Guzma" },
+
+    { "id": "team-011", "difficulty": 3, "prompt": "Team Galactic captures which trio of Legendary Pokémon to power its Red Chain?", "choices": ["Uxie, Mesprit and Azelf", "Articuno, Zapdos and Moltres", "Raikou, Entei and Suicune", "Regirock, Regice and Registeel"], "answer": "Uxie, Mesprit and Azelf" },
+    { "id": "team-012", "difficulty": 3, "prompt": "What does Team Plasma publicly claim it wants to do?", "choices": ["Liberate Pokémon from Trainers", "Collect every Legendary Pokémon", "Sell Pokémon for profit", "Flood the world with seas"], "answer": "Liberate Pokémon from Trainers" },
+    { "id": "team-013", "difficulty": 3, "prompt": "Team Galactic's headquarters is in which city?", "choices": ["Veilstone City", "Jubilife City", "Eterna City", "Canalave City"], "answer": "Veilstone City" },
+    { "id": "team-014", "difficulty": 3, "prompt": "Team Skull's base is in which town?", "choices": ["Po Town", "Malie City", "Hau'oli City", "Konikoni City"], "answer": "Po Town" },
+    { "id": "team-015", "difficulty": 3, "prompt": "Whose building does Team Rocket take over in Saffron City?", "choices": ["Silph Co.", "Devon Corporation", "The Aether Foundation", "Macro Cosmos"], "answer": "Silph Co." },
+
+    { "id": "team-016", "difficulty": 4, "prompt": "Who is the president of the Aether Foundation?", "choices": ["Lusamine", "Faba", "Wicke", "Lillie"], "answer": "Lusamine" },
+    { "id": "team-017", "difficulty": 4, "prompt": "Which Galar Chairman awakens Eternatus?", "choices": ["Rose", "Oleana", "Leon", "Opal"], "answer": "Rose" },
+    { "id": "team-018", "difficulty": 4, "prompt": "Which of these is a Team Magma Admin?", "choices": ["Tabitha", "Matt", "Shelly", "Mars"], "answer": "Tabitha" },
+    { "id": "team-019", "difficulty": 4, "prompt": "Which of these is a Team Galactic Commander?", "choices": ["Saturn", "Proton", "Tabitha", "Xerosic"], "answer": "Saturn" },
+    { "id": "team-020", "difficulty": 4, "prompt": "Which of these is a Team Rocket Executive in Johto?", "choices": ["Ariana", "Courtney", "Mars", "Zinzolin"], "answer": "Ariana" },
+
+    { "id": "team-021", "difficulty": 5, "prompt": "Who is secretly Cassiopeia, boss of Team Star?", "choices": ["Penny", "Nemona", "Clavell", "Geeta"], "answer": "Penny" },
+    { "id": "team-022", "difficulty": 5, "prompt": "Which Team Star boss leads the Poison Crew?", "choices": ["Atticus", "Giacomo", "Mela", "Ortega"], "answer": "Atticus" },
+    { "id": "team-023", "difficulty": 5, "prompt": "Who raised N to be the King of Team Plasma?", "choices": ["Ghetsis", "Colress", "Zinzolin", "Rood"], "answer": "Ghetsis" },
+    { "id": "team-024", "difficulty": 5, "prompt": "Which Mega Evolution does Lysandre use in his final battle in Pokémon X and Y?", "choices": ["Mega Gyarados", "Mega Charizard X", "Mega Houndoom", "Mega Tyranitar"], "answer": "Mega Gyarados" },
+    { "id": "team-025", "difficulty": 5, "prompt": "Which Bug-type Pokémon is Guzma's ace in Sun and Moon?", "choices": ["Golisopod", "Scizor", "Ariados", "Vikavolt"], "answer": "Golisopod" }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "id": "status-conditions",
+  "name": "Status Conditions",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "status-001",
+      "difficulty": 1,
+      "prompt": "Which status condition can Ember cause?",
+      "choices": [
+        "Burn",
+        "Sleep",
+        "Freeze",
+        "Paralysis"
+      ],
+      "answer": "Burn",
+      "explanation": "Has a chance to burn the target.",
+      "media": null
+    },
+    {
+      "id": "status-002",
+      "difficulty": 1,
+      "prompt": "Which of these moves can cause Paralysis?",
+      "choices": [
+        "Thunderbolt",
+        "Rising Voltage",
+        "Overdrive",
+        "Volt Switch"
+      ],
+      "answer": "Thunderbolt",
+      "media": null
+    },
+    {
+      "id": "status-003",
+      "difficulty": 1,
+      "prompt": "Which status condition can Blizzard cause?",
+      "choices": [
+        "Freeze",
+        "Paralysis",
+        "Sleep",
+        "Poison"
+      ],
+      "answer": "Freeze",
+      "explanation": "Has a chance to freeze the target.",
+      "media": null
+    },
+    {
+      "id": "status-004",
+      "difficulty": 1,
+      "prompt": "Which of these moves can cause Paralysis?",
+      "choices": [
+        "Thunder Punch",
+        "Fusion Bolt",
+        "Bolt Beak",
+        "Wild Charge"
+      ],
+      "answer": "Thunder Punch",
+      "media": null
+    },
+    {
+      "id": "status-005",
+      "difficulty": 1,
+      "prompt": "Which of these moves can cause Confusion?",
+      "choices": [
+        "Confuse Ray",
+        "Poltergeist",
+        "Shadow Bone",
+        "Ominous Wind"
+      ],
+      "answer": "Confuse Ray",
+      "media": null
+    },
+    {
+      "id": "status-006",
+      "difficulty": 2,
+      "prompt": "Which of these moves can cause Burn?",
+      "choices": [
+        "Will-O-Wisp",
+        "Eruption",
+        "Flame Burst",
+        "V-create"
+      ],
+      "answer": "Will-O-Wisp",
+      "media": null
+    },
+    {
+      "id": "status-007",
+      "difficulty": 2,
+      "prompt": "Which of these moves can cause Burn?",
+      "choices": [
+        "Sacred Fire",
+        "Max Flare",
+        "Fire Lash",
+        "Fusion Flare"
+      ],
+      "answer": "Sacred Fire",
+      "media": null
+    },
+    {
+      "id": "status-008",
+      "difficulty": 2,
+      "prompt": "Which status condition can Zap Cannon cause?",
+      "choices": [
+        "Paralysis",
+        "Confusion",
+        "Poison",
+        "Sleep"
+      ],
+      "answer": "Paralysis",
+      "explanation": "Has a chance to paralyze the target.",
+      "media": null
+    },
+    {
+      "id": "status-009",
+      "difficulty": 2,
+      "prompt": "Which status condition can Grass Whistle cause?",
+      "choices": [
+        "Sleep",
+        "Paralysis",
+        "Burn",
+        "Confusion"
+      ],
+      "answer": "Sleep",
+      "explanation": "Puts the target to sleep.",
+      "media": null
+    },
+    {
+      "id": "status-010",
+      "difficulty": 2,
+      "prompt": "Which status condition can Water Pulse cause?",
+      "choices": [
+        "Confusion",
+        "Burn",
+        "Freeze",
+        "Paralysis"
+      ],
+      "answer": "Confusion",
+      "explanation": "Has a chance to confuse the target.",
+      "media": null
+    },
+    {
+      "id": "status-011",
+      "difficulty": 3,
+      "prompt": "Which of these moves can cause Poison?",
+      "choices": [
+        "Gunk Shot",
+        "Last Resort",
+        "Max Ooze",
+        "Shadow Force"
+      ],
+      "answer": "Gunk Shot",
+      "media": null
+    },
+    {
+      "id": "status-012",
+      "difficulty": 3,
+      "prompt": "Which status condition can Force Palm cause?",
+      "choices": [
+        "Paralysis",
+        "Poison",
+        "Burn",
+        "Confusion"
+      ],
+      "answer": "Paralysis",
+      "explanation": "Has a chance to paralyze the target.",
+      "media": null
+    },
+    {
+      "id": "status-013",
+      "difficulty": 3,
+      "prompt": "Which status condition can Flare Blitz cause?",
+      "choices": [
+        "Burn",
+        "Freeze",
+        "Confusion",
+        "Poison"
+      ],
+      "answer": "Burn",
+      "explanation": "User takes 1/3 the damage inflicted in recoil. Has a chance to burn the target.",
+      "media": null
+    },
+    {
+      "id": "status-014",
+      "difficulty": 3,
+      "prompt": "Which status condition can Fire Fang cause?",
+      "choices": [
+        "Burn",
+        "Freeze",
+        "Paralysis",
+        "Poison"
+      ],
+      "answer": "Burn",
+      "explanation": "Has a chance to burn the target and a chance to make the target flinch.",
+      "media": null
+    },
+    {
+      "id": "status-015",
+      "difficulty": 3,
+      "prompt": "Which of these moves can cause Confusion?",
+      "choices": [
+        "Rock Climb",
+        "Headbutt",
+        "Horn Attack",
+        "Secret Power"
+      ],
+      "answer": "Rock Climb",
+      "media": null
+    },
+    {
+      "id": "status-016",
+      "difficulty": 4,
+      "prompt": "Which of these moves can cause Confusion?",
+      "choices": [
+        "Hurricane",
+        "Aeroblast",
+        "Gust",
+        "Synchronoise"
+      ],
+      "answer": "Hurricane",
+      "media": null
+    },
+    {
+      "id": "status-017",
+      "difficulty": 4,
+      "prompt": "Which of these moves can cause Paralysis?",
+      "choices": [
+        "Nuzzle",
+        "Max Lightning",
+        "Power-Up Punch",
+        "Aura Wheel"
+      ],
+      "answer": "Nuzzle",
+      "media": null
+    },
+    {
+      "id": "status-018",
+      "difficulty": 4,
+      "prompt": "Which status condition can Relic Song cause?",
+      "choices": [
+        "Sleep",
+        "Confusion",
+        "Poison",
+        "Paralysis"
+      ],
+      "answer": "Sleep",
+      "explanation": "Has a chance to put the target to sleep.",
+      "media": null
+    },
+    {
+      "id": "status-019",
+      "difficulty": 4,
+      "prompt": "Which of these moves can cause Sleep?",
+      "choices": [
+        "Relic Song",
+        "Round",
+        "Hidden Power",
+        "Revelation Dance"
+      ],
+      "answer": "Relic Song",
+      "media": null
+    },
+    {
+      "id": "status-020",
+      "difficulty": 4,
+      "prompt": "Which status condition can Nuzzle cause?",
+      "choices": [
+        "Paralysis",
+        "Freeze",
+        "Confusion",
+        "Burn"
+      ],
+      "answer": "Paralysis",
+      "explanation": "Has a chance to paralyze the target.",
+      "media": null
+    },
+    {
+      "id": "status-021",
+      "difficulty": 5,
+      "prompt": "Which of these moves can cause Paralysis?",
+      "choices": [
+        "Stoked Sparksurfer",
+        "10,000,000 Volt Thunderbolt",
+        "Menacing Moonraze Maelstrom",
+        "Prismatic Laser"
+      ],
+      "answer": "Stoked Sparksurfer",
+      "media": null
+    },
+    {
+      "id": "status-022",
+      "difficulty": 5,
+      "prompt": "Which status condition can Strange Steam cause?",
+      "choices": [
+        "Confusion",
+        "Freeze",
+        "Paralysis",
+        "Burn"
+      ],
+      "answer": "Confusion",
+      "explanation": "Has a chance to confuse the target.",
+      "media": null
+    },
+    {
+      "id": "status-023",
+      "difficulty": 5,
+      "prompt": "Which of these moves can cause Confusion?",
+      "choices": [
+        "Strange Steam",
+        "Misty Explosion",
+        "Moonblast",
+        "Dazzling Gleam"
+      ],
+      "answer": "Strange Steam",
+      "media": null
+    },
+    {
+      "id": "status-024",
+      "difficulty": 5,
+      "prompt": "Which status condition can Scorching Sands cause?",
+      "choices": [
+        "Burn",
+        "Poison",
+        "Confusion",
+        "Freeze"
+      ],
+      "answer": "Burn",
+      "explanation": "Has a chance to burn the target.",
+      "media": null
+    },
+    {
+      "id": "status-025",
+      "difficulty": 5,
+      "prompt": "Which status condition can Buzzy Buzz cause?",
+      "choices": [
+        "Paralysis",
+        "Burn",
+        "Poison",
+        "Freeze"
+      ],
+      "answer": "Paralysis",
+      "explanation": "Inflicts regular damage with no additional effect.",
+      "media": null
+    }
+  ]
+}

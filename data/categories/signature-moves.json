@@ -1,0 +1,350 @@
+{
+  "id": "signature-moves",
+  "name": "Signature Moves",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "sig-001",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is the only one that can learn Origin Pulse?",
+      "choices": [
+        "Kyogre",
+        "Swampert",
+        "Wailord",
+        "Sharpedo"
+      ],
+      "answer": "Kyogre",
+      "explanation": "Inflicts regular damage with no additional effect.",
+      "media": null
+    },
+    {
+      "id": "sig-002",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is the only one that can learn Sketch?",
+      "choices": [
+        "Smeargle",
+        "Miltank",
+        "Hoothoot",
+        "Blissey"
+      ],
+      "answer": "Smeargle",
+      "explanation": "Permanently becomes the target’s last used move.",
+      "media": null
+    },
+    {
+      "id": "sig-003",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is the only one that can learn Luster Purge?",
+      "choices": [
+        "Latios",
+        "Latias",
+        "Salamence",
+        "Dragonite"
+      ],
+      "answer": "Latios",
+      "explanation": "Has a chance to lower the target’s Special Defense by one stage.",
+      "media": null
+    },
+    {
+      "id": "sig-004",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is the only one that can learn Dragon Ascent?",
+      "choices": [
+        "Rayquaza",
+        "Latias",
+        "Salamence",
+        "Altaria"
+      ],
+      "answer": "Rayquaza",
+      "explanation": "Lowers the user’s Defense and Special Defense by one stage after inflicting damage.",
+      "media": null
+    },
+    {
+      "id": "sig-005",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is the only one that can learn Mist Ball?",
+      "choices": [
+        "Latias",
+        "Salamence",
+        "Altaria",
+        "Latios"
+      ],
+      "answer": "Latias",
+      "explanation": "Has a chance to lower the target’s Special Attack by one stage.",
+      "media": null
+    },
+    {
+      "id": "sig-006",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is the only one that can learn Shadow Force?",
+      "choices": [
+        "Giratina",
+        "Drifblim",
+        "Spiritomb",
+        "Mismagius"
+      ],
+      "answer": "Giratina",
+      "explanation": "User vanishes, dodging all attacks, and hits next turn. Hits through Protect and Detect.",
+      "media": null
+    },
+    {
+      "id": "sig-007",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is the only one that can learn Judgment?",
+      "choices": [
+        "Arceus",
+        "Regigigas",
+        "Staraptor",
+        "Purugly"
+      ],
+      "answer": "Arceus",
+      "explanation": "If the user is holding a appropriate plate or drive, the damage inflicted will match it.",
+      "media": null
+    },
+    {
+      "id": "sig-008",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is the only one that can learn Dark Void?",
+      "choices": [
+        "Darkrai",
+        "Honchkrow",
+        "Iron Jugulis",
+        "Ting-Lu"
+      ],
+      "answer": "Darkrai",
+      "explanation": "Puts the target to sleep.",
+      "media": null
+    },
+    {
+      "id": "sig-009",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is the only one that can learn Magma Storm?",
+      "choices": [
+        "Heatran",
+        "Magmortar",
+        "Infernape",
+        "Moltres"
+      ],
+      "answer": "Heatran",
+      "explanation": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
+      "media": null
+    },
+    {
+      "id": "sig-010",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is the only one that can learn Lunar Blessing?",
+      "choices": [
+        "Cresselia",
+        "Mesprit",
+        "Uxie",
+        "Azelf"
+      ],
+      "answer": "Cresselia",
+      "media": null
+    },
+    {
+      "id": "sig-011",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is the only one that can learn Relic Song?",
+      "choices": [
+        "Meloetta",
+        "Sawsbuck",
+        "Unfezant",
+        "Audino"
+      ],
+      "answer": "Meloetta",
+      "explanation": "Has a chance to put the target to sleep.",
+      "media": null
+    },
+    {
+      "id": "sig-012",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is the only one that can learn Sandsear Storm?",
+      "choices": [
+        "Landorus",
+        "Excadrill",
+        "Drilbur",
+        "Krookodile"
+      ],
+      "answer": "Landorus",
+      "media": null
+    },
+    {
+      "id": "sig-013",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is the only one that can learn Fusion Flare?",
+      "choices": [
+        "Reshiram",
+        "Zekrom",
+        "Kyurem",
+        "Druddigon"
+      ],
+      "answer": "Reshiram",
+      "explanation": "With Fusion Bolt, inflicts double damage.",
+      "media": null
+    },
+    {
+      "id": "sig-014",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is the only one that can learn Glaciate?",
+      "choices": [
+        "Kyurem",
+        "Zekrom",
+        "Reshiram",
+        "Haxorus"
+      ],
+      "answer": "Kyurem",
+      "explanation": "Lowers the target’s Speed by one stage.",
+      "media": null
+    },
+    {
+      "id": "sig-015",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is the only one that can learn Steam Eruption?",
+      "choices": [
+        "Volcanion",
+        "Talonflame",
+        "Fletchinder",
+        "Pyroar"
+      ],
+      "answer": "Volcanion",
+      "explanation": "Has a chance to burn the target.",
+      "media": null
+    },
+    {
+      "id": "sig-016",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is the only one that can learn Thunder Cage?",
+      "choices": [
+        "Regieleki",
+        "Dracozolt",
+        "Arctozolt",
+        "Morpeko"
+      ],
+      "answer": "Regieleki",
+      "explanation": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
+      "media": null
+    },
+    {
+      "id": "sig-017",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is the only one that can learn Teatime?",
+      "choices": [
+        "Polteageist",
+        "Cursola",
+        "Spectrier",
+        "Mimikyu"
+      ],
+      "answer": "Polteageist",
+      "explanation": "All Pokemon on the field consume their held berries.",
+      "media": null
+    },
+    {
+      "id": "sig-018",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is the only one that can learn Sunsteel Strike?",
+      "choices": [
+        "Solgaleo",
+        "Lunala",
+        "Tapu Lele",
+        "Necrozma"
+      ],
+      "answer": "Solgaleo",
+      "explanation": "Cannot be disrupted by abilities.",
+      "media": null
+    },
+    {
+      "id": "sig-019",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is the only one that can learn Spirit Shackle?",
+      "choices": [
+        "Decidueye",
+        "Kartana",
+        "Tapu Bulu",
+        "Lurantis"
+      ],
+      "answer": "Decidueye",
+      "explanation": "Traps the target.",
+      "media": null
+    },
+    {
+      "id": "sig-020",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is the only one that can learn Moongeist Beam?",
+      "choices": [
+        "Lunala",
+        "Solgaleo",
+        "Necrozma",
+        "Tapu Lele"
+      ],
+      "answer": "Lunala",
+      "explanation": "Cannot be disrupted by abilities.",
+      "media": null
+    },
+    {
+      "id": "sig-021",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is the only one that can learn Fickle Beam?",
+      "choices": [
+        "Hydrapple",
+        "Ogerpon",
+        "Arboliva",
+        "Iron Leaves"
+      ],
+      "answer": "Hydrapple",
+      "media": null
+    },
+    {
+      "id": "sig-022",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is the only one that can learn Doodle?",
+      "choices": [
+        "Grafaiai",
+        "Clodsire",
+        "Fezandipiti",
+        "Nidoking"
+      ],
+      "answer": "Grafaiai",
+      "media": null
+    },
+    {
+      "id": "sig-023",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is the only one that can learn Mighty Cleave?",
+      "choices": [
+        "Iron Boulder",
+        "Iron Thorns",
+        "Glimmora",
+        "Klawf"
+      ],
+      "answer": "Iron Boulder",
+      "media": null
+    },
+    {
+      "id": "sig-024",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is the only one that can learn Hydro Steam?",
+      "choices": [
+        "Walking Wake",
+        "Dondozo",
+        "Quaquaval",
+        "Wugtrio"
+      ],
+      "answer": "Walking Wake",
+      "media": null
+    },
+    {
+      "id": "sig-025",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is the only one that can learn Mortal Spin?",
+      "choices": [
+        "Glimmora",
+        "Garganacl",
+        "Iron Thorns",
+        "Klawf"
+      ],
+      "answer": "Glimmora",
+      "media": null
+    }
+  ]
+}

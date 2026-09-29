@@ -1,0 +1,36 @@
+{
+  "id": "regional-forms",
+  "name": "Regional Forms",
+  "finalEligible": false,
+  "questions": [
+    { "id": "regional-001", "difficulty": 1, "prompt": "Which region introduced Regional Forms?", "choices": ["Alola", "Galar", "Hisui", "Paldea"], "answer": "Alola" },
+    { "id": "regional-002", "difficulty": 1, "prompt": "What type is Alolan Vulpix?", "choices": ["Ice", "Fire", "Water", "Fairy"], "answer": "Ice" },
+    { "id": "regional-003", "difficulty": 1, "prompt": "What are Alolan Raichu's types?", "choices": ["Electric/Psychic", "Electric/Fairy", "Electric/Flying", "Electric/Normal"], "answer": "Electric/Psychic" },
+    { "id": "regional-004", "difficulty": 1, "prompt": "What type is Alolan Meowth?", "choices": ["Dark", "Normal", "Steel", "Ghost"], "answer": "Dark" },
+    { "id": "regional-005", "difficulty": 1, "prompt": "What type is Galarian Ponyta?", "choices": ["Psychic", "Fire", "Fairy", "Normal"], "answer": "Psychic" },
+
+    { "id": "regional-006", "difficulty": 2, "prompt": "What are Alolan Ninetales's types?", "choices": ["Ice/Fairy", "Ice", "Fire/Ice", "Ice/Psychic"], "answer": "Ice/Fairy" },
+    { "id": "regional-007", "difficulty": 2, "prompt": "What are Alolan Exeggutor's types?", "choices": ["Grass/Dragon", "Grass/Psychic", "Grass/Flying", "Grass/Fire"], "answer": "Grass/Dragon" },
+    { "id": "regional-008", "difficulty": 2, "prompt": "What are Alolan Marowak's types?", "choices": ["Fire/Ghost", "Fire", "Ghost/Ground", "Fire/Ground"], "answer": "Fire/Ghost" },
+    { "id": "regional-009", "difficulty": 2, "prompt": "What type is Galarian Meowth?", "choices": ["Steel", "Dark", "Normal", "Fighting"], "answer": "Steel" },
+    { "id": "regional-010", "difficulty": 2, "prompt": "What type is Galarian Farfetch'd?", "choices": ["Fighting", "Flying", "Normal", "Steel"], "answer": "Fighting" },
+
+    { "id": "regional-011", "difficulty": 3, "prompt": "What are Alolan Diglett's types?", "choices": ["Ground/Steel", "Ground", "Ground/Rock", "Steel"], "answer": "Ground/Steel" },
+    { "id": "regional-012", "difficulty": 3, "prompt": "What are Alolan Geodude's types?", "choices": ["Rock/Electric", "Rock/Ground", "Rock/Steel", "Electric/Ground"], "answer": "Rock/Electric" },
+    { "id": "regional-013", "difficulty": 3, "prompt": "What are Alolan Grimer's types?", "choices": ["Poison/Dark", "Poison", "Poison/Ghost", "Dark"], "answer": "Poison/Dark" },
+    { "id": "regional-014", "difficulty": 3, "prompt": "What are Galarian Mr. Mime's types?", "choices": ["Ice/Psychic", "Psychic/Fairy", "Ice/Fairy", "Ice/Ghost"], "answer": "Ice/Psychic" },
+    { "id": "regional-015", "difficulty": 3, "prompt": "What type is Galarian Corsola?", "choices": ["Ghost", "Water/Rock", "Ghost/Water", "Rock"], "answer": "Ghost" },
+
+    { "id": "regional-016", "difficulty": 4, "prompt": "What does Galarian Farfetch'd evolve into?", "choices": ["Sirfetch'd", "Farfetch'd Prime", "Obstagoon", "Falinks"], "answer": "Sirfetch'd" },
+    { "id": "regional-017", "difficulty": 4, "prompt": "What does Galarian Meowth evolve into?", "choices": ["Perrserker", "Persian", "Obstagoon", "Meowstic"], "answer": "Perrserker" },
+    { "id": "regional-018", "difficulty": 4, "prompt": "What does Galarian Mr. Mime evolve into?", "choices": ["Mr. Rime", "Mime Jr.", "Jynx", "Alakazam"], "answer": "Mr. Rime" },
+    { "id": "regional-019", "difficulty": 4, "prompt": "What does Galarian Corsola evolve into?", "choices": ["Cursola", "Corsolaire", "Mismagius", "Frillish"], "answer": "Cursola" },
+    { "id": "regional-020", "difficulty": 4, "prompt": "What does Galarian Linoone evolve into?", "choices": ["Obstagoon", "Sirfetch'd", "Perrserker", "Morpeko"], "answer": "Obstagoon" },
+
+    { "id": "regional-021", "difficulty": 5, "prompt": "What are Hisuian Growlithe's types?", "choices": ["Fire/Rock", "Fire", "Rock", "Fire/Ground"], "answer": "Fire/Rock" },
+    { "id": "regional-022", "difficulty": 5, "prompt": "What are Hisuian Typhlosion's types?", "choices": ["Fire/Ghost", "Fire", "Fire/Dark", "Ghost/Fighting"], "answer": "Fire/Ghost" },
+    { "id": "regional-023", "difficulty": 5, "prompt": "What are Hisuian Samurott's types?", "choices": ["Water/Dark", "Water/Fighting", "Water", "Dark"], "answer": "Water/Dark" },
+    { "id": "regional-024", "difficulty": 5, "prompt": "What are Hisuian Decidueye's types?", "choices": ["Grass/Fighting", "Grass/Ghost", "Grass/Flying", "Fighting/Flying"], "answer": "Grass/Fighting" },
+    { "id": "regional-025", "difficulty": 5, "prompt": "What are Hisuian Zorua's types?", "choices": ["Normal/Ghost", "Dark", "Ghost", "Dark/Ghost"], "answer": "Normal/Ghost" }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "id": "baby-pokemon",
+  "name": "Baby Pokémon",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "baby-001",
+      "difficulty": 1,
+      "prompt": "What does Smoochum evolve into?",
+      "choices": [
+        "Jynx",
+        "Articuno",
+        "Froslass",
+        "Frosmoth"
+      ],
+      "answer": "Jynx",
+      "media": null
+    },
+    {
+      "id": "baby-002",
+      "difficulty": 1,
+      "prompt": "What does Togepi evolve into?",
+      "choices": [
+        "Togetic",
+        "Snubbull",
+        "Granbull",
+        "Flabébé"
+      ],
+      "answer": "Togetic",
+      "media": null
+    },
+    {
+      "id": "baby-003",
+      "difficulty": 1,
+      "prompt": "What does Cleffa evolve into?",
+      "choices": [
+        "Clefairy",
+        "Snubbull",
+        "Milcery",
+        "Fidough"
+      ],
+      "answer": "Clefairy",
+      "media": null
+    },
+    {
+      "id": "baby-004",
+      "difficulty": 1,
+      "prompt": "What does Elekid evolve into?",
+      "choices": [
+        "Electabuzz",
+        "Magneton",
+        "Raichu",
+        "Jolteon"
+      ],
+      "answer": "Electabuzz",
+      "media": null
+    },
+    {
+      "id": "baby-005",
+      "difficulty": 1,
+      "prompt": "What does Pichu evolve into?",
+      "choices": [
+        "Pikachu",
+        "Voltorb",
+        "Magnemite",
+        "Magneton"
+      ],
+      "answer": "Pikachu",
+      "media": null
+    },
+    {
+      "id": "baby-006",
+      "difficulty": 2,
+      "prompt": "What does Azurill evolve into?",
+      "choices": [
+        "Marill",
+        "Remoraid",
+        "Wooper",
+        "Chinchou"
+      ],
+      "answer": "Marill",
+      "media": null
+    },
+    {
+      "id": "baby-007",
+      "difficulty": 2,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Elekid",
+        "Flaaffy",
+        "Voltorb",
+        "Mareep"
+      ],
+      "answer": "Elekid",
+      "explanation": "Elekid was introduced in Generation 2.",
+      "media": null
+    },
+    {
+      "id": "baby-008",
+      "difficulty": 2,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Pichu",
+        "Flaaffy",
+        "Mareep",
+        "Raikou"
+      ],
+      "answer": "Pichu",
+      "explanation": "Pichu was introduced in Generation 2.",
+      "media": null
+    },
+    {
+      "id": "baby-009",
+      "difficulty": 2,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Cleffa",
+        "Snubbull",
+        "Togetic",
+        "Granbull"
+      ],
+      "answer": "Cleffa",
+      "explanation": "Cleffa was introduced in Generation 2.",
+      "media": null
+    },
+    {
+      "id": "baby-010",
+      "difficulty": 2,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Tyrogue",
+        "Machop",
+        "Gurdurr",
+        "Meditite"
+      ],
+      "answer": "Tyrogue",
+      "explanation": "Tyrogue was introduced in Generation 2.",
+      "media": null
+    },
+    {
+      "id": "baby-011",
+      "difficulty": 3,
+      "prompt": "What is Tyrogue's type?",
+      "choices": [
+        "Fighting",
+        "Electric",
+        "Ground",
+        "Dark"
+      ],
+      "answer": "Fighting",
+      "media": null
+    },
+    {
+      "id": "baby-012",
+      "difficulty": 3,
+      "prompt": "What is Magby's type?",
+      "choices": [
+        "Fire",
+        "Fire/Rock",
+        "Electric",
+        "Normal"
+      ],
+      "answer": "Fire",
+      "media": null
+    },
+    {
+      "id": "baby-013",
+      "difficulty": 3,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Azurill",
+        "Whismur",
+        "Linoone",
+        "Swablu"
+      ],
+      "answer": "Azurill",
+      "explanation": "Azurill was introduced in Generation 3.",
+      "media": null
+    },
+    {
+      "id": "baby-014",
+      "difficulty": 3,
+      "prompt": "What is Pichu's type?",
+      "choices": [
+        "Electric",
+        "Electric/Poison",
+        "Electric/Fighting",
+        "Fighting"
+      ],
+      "answer": "Electric",
+      "media": null
+    },
+    {
+      "id": "baby-015",
+      "difficulty": 3,
+      "prompt": "What does Budew evolve into?",
+      "choices": [
+        "Roselia",
+        "Grovyle",
+        "Cacnea",
+        "Seedot"
+      ],
+      "answer": "Roselia",
+      "media": null
+    },
+    {
+      "id": "baby-016",
+      "difficulty": 4,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Toxel",
+        "Yamper",
+        "Blitzle",
+        "Arctozolt"
+      ],
+      "answer": "Toxel",
+      "explanation": "Toxel was introduced in Generation 8.",
+      "media": null
+    },
+    {
+      "id": "baby-017",
+      "difficulty": 4,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Budew",
+        "Turtwig",
+        "Cherubi",
+        "Snover"
+      ],
+      "answer": "Budew",
+      "explanation": "Budew was introduced in Generation 4.",
+      "media": null
+    },
+    {
+      "id": "baby-018",
+      "difficulty": 4,
+      "prompt": "What is Wynaut's type?",
+      "choices": [
+        "Psychic",
+        "Psychic/Fairy",
+        "Ghost",
+        "Electric"
+      ],
+      "answer": "Psychic",
+      "media": null
+    },
+    {
+      "id": "baby-019",
+      "difficulty": 4,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Chingling",
+        "Gallade",
+        "Flittle",
+        "Natu"
+      ],
+      "answer": "Chingling",
+      "explanation": "Chingling was introduced in Generation 4.",
+      "media": null
+    },
+    {
+      "id": "baby-020",
+      "difficulty": 4,
+      "prompt": "Which of these is a Baby Pokémon?",
+      "choices": [
+        "Happiny",
+        "Bidoof",
+        "Starly",
+        "Staravia"
+      ],
+      "answer": "Happiny",
+      "explanation": "Happiny was introduced in Generation 4.",
+      "media": null
+    },
+    {
+      "id": "baby-021",
+      "difficulty": 5,
+      "prompt": "What is Mime Jr.'s type?",
+      "choices": [
+        "Psychic/Fairy",
+        "Psychic",
+        "Psychic/Flying",
+        "Dark/Fairy"
+      ],
+      "answer": "Psychic/Fairy",
+      "media": null
+    },
+    {
+      "id": "baby-022",
+      "difficulty": 5,
+      "prompt": "What is Chingling's type?",
+      "choices": [
+        "Psychic",
+        "Psychic/Fairy",
+        "Psychic/Flying",
+        "Psychic/Fighting"
+      ],
+      "answer": "Psychic",
+      "media": null
+    },
+    {
+      "id": "baby-023",
+      "difficulty": 5,
+      "prompt": "What is Happiny's type?",
+      "choices": [
+        "Normal",
+        "Normal/Flying",
+        "Normal/Water",
+        "Fighting"
+      ],
+      "answer": "Normal",
+      "media": null
+    },
+    {
+      "id": "baby-024",
+      "difficulty": 5,
+      "prompt": "What is Toxel's type?",
+      "choices": [
+        "Electric/Poison",
+        "Electric",
+        "Electric/Ice",
+        "Electric/Dark"
+      ],
+      "answer": "Electric/Poison",
+      "media": null
+    },
+    {
+      "id": "baby-025",
+      "difficulty": 5,
+      "prompt": "What is Budew's type?",
+      "choices": [
+        "Grass/Poison",
+        "Grass",
+        "Grass/Ice",
+        "Grass/Fairy"
+      ],
+      "answer": "Grass/Poison",
+      "media": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "z-moves-and-max-moves",
+  "name": "Z-Moves and Max Moves",
+  "finalEligible": false,
+  "questions": [
+    { "id": "zmove-001", "difficulty": 1, "prompt": "Which region introduced Z-Moves?", "choices": ["Alola", "Kalos", "Galar", "Hoenn"], "answer": "Alola" },
+    { "id": "zmove-002", "difficulty": 1, "prompt": "Which item lets a Trainer use Z-Moves?", "choices": ["The Z-Ring", "The Key Stone", "The Dynamax Band", "The Tera Orb"], "answer": "The Z-Ring" },
+    { "id": "zmove-003", "difficulty": 1, "prompt": "Which of these is Pikachu's exclusive Z-Move?", "choices": ["Catastropika", "Stoked Sparksurfer", "Extreme Evoboost", "Guardian of Alola"], "answer": "Catastropika" },
+    { "id": "zmove-004", "difficulty": 1, "prompt": "How many turns does a Pokémon stay Dynamaxed?", "choices": ["Three", "Two", "Five", "Until it faints"], "answer": "Three" },
+    { "id": "zmove-005", "difficulty": 1, "prompt": "Which Max Move protects the user from most attacks?", "choices": ["Max Guard", "Max Strike", "Max Airstream", "Max Steelspike"], "answer": "Max Guard" },
+
+    { "id": "zmove-006", "difficulty": 2, "prompt": "What type is the Z-Move Inferno Overdrive?", "choices": ["Fire", "Dragon", "Fighting", "Rock"], "answer": "Fire" },
+    { "id": "zmove-007", "difficulty": 2, "prompt": "What type is the Z-Move Hydro Vortex?", "choices": ["Water", "Ice", "Poison", "Steel"], "answer": "Water" },
+    { "id": "zmove-008", "difficulty": 2, "prompt": "What type is the Z-Move Bloom Doom?", "choices": ["Grass", "Bug", "Poison", "Fairy"], "answer": "Grass" },
+    { "id": "zmove-009", "difficulty": 2, "prompt": "Which Pokémon has the exclusive Z-Move Extreme Evoboost?", "choices": ["Eevee", "Pikachu", "Mew", "Snorlax"], "answer": "Eevee" },
+    { "id": "zmove-010", "difficulty": 2, "prompt": "Which Pokémon has the exclusive Z-Move Pulverizing Pancake?", "choices": ["Snorlax", "Eevee", "Mimikyu", "Kommo-o"], "answer": "Snorlax" },
+
+    { "id": "zmove-011", "difficulty": 3, "prompt": "What type is the Z-Move Gigavolt Havoc?", "choices": ["Electric", "Steel", "Psychic", "Flying"], "answer": "Electric" },
+    { "id": "zmove-012", "difficulty": 3, "prompt": "What type is the Z-Move Subzero Slammer?", "choices": ["Ice", "Water", "Dragon", "Rock"], "answer": "Ice" },
+    { "id": "zmove-013", "difficulty": 3, "prompt": "What type is the Z-Move Black Hole Eclipse?", "choices": ["Dark", "Ghost", "Psychic", "Fairy"], "answer": "Dark" },
+    { "id": "zmove-014", "difficulty": 3, "prompt": "Which Mythical Pokémon has the exclusive Z-Move Genesis Supernova?", "choices": ["Mew", "Celebi", "Jirachi", "Marshadow"], "answer": "Mew" },
+    { "id": "zmove-015", "difficulty": 3, "prompt": "Which Pokémon has the exclusive Z-Move Let's Snuggle Forever?", "choices": ["Mimikyu", "Togedemaru", "Wishiwashi", "Kommo-o"], "answer": "Mimikyu" },
+
+    { "id": "zmove-016", "difficulty": 4, "prompt": "What type is the Max Move Max Geyser?", "choices": ["Water", "Ice", "Ground", "Rock"], "answer": "Water" },
+    { "id": "zmove-017", "difficulty": 4, "prompt": "What type is the Max Move Max Overgrowth?", "choices": ["Grass", "Bug", "Poison", "Ground"], "answer": "Grass" },
+    { "id": "zmove-018", "difficulty": 4, "prompt": "What type is the Max Move Max Lightning?", "choices": ["Electric", "Steel", "Flying", "Psychic"], "answer": "Electric" },
+    { "id": "zmove-019", "difficulty": 4, "prompt": "What type is the Max Move Max Flutterby?", "choices": ["Bug", "Flying", "Fairy", "Grass"], "answer": "Bug" },
+    { "id": "zmove-020", "difficulty": 4, "prompt": "What type is the Max Move Max Steelspike?", "choices": ["Steel", "Rock", "Ground", "Fighting"], "answer": "Steel" },
+
+    { "id": "zmove-021", "difficulty": 5, "prompt": "What type is the Max Move Max Knuckle?", "choices": ["Fighting", "Rock", "Normal", "Steel"], "answer": "Fighting" },
+    { "id": "zmove-022", "difficulty": 5, "prompt": "What type is the Max Move Max Ooze?", "choices": ["Poison", "Bug", "Grass", "Ground"], "answer": "Poison" },
+    { "id": "zmove-023", "difficulty": 5, "prompt": "What type is the Max Move Max Wyrmwind?", "choices": ["Dragon", "Flying", "Fire", "Dark"], "answer": "Dragon" },
+    { "id": "zmove-024", "difficulty": 5, "prompt": "What type is the Max Move Max Phantasm?", "choices": ["Ghost", "Dark", "Psychic", "Fairy"], "answer": "Ghost" },
+    { "id": "zmove-025", "difficulty": 5, "prompt": "Which Pokémon has the exclusive Z-Move Soul-Stealing 7-Star Strike?", "choices": ["Marshadow", "Mimikyu", "Necrozma", "Decidueye"], "answer": "Marshadow" }
+  ]
+}

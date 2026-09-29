@@ -1,0 +1,357 @@
+{
+  "id": "stat-comparisons",
+  "name": "Stat Comparisons",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "stat-001",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has the highest base Special Defense?",
+      "choices": [
+        "Tropius",
+        "Ho-Oh",
+        "Muk",
+        "Mightyena"
+      ],
+      "answer": "Ho-Oh",
+      "explanation": "Ho-Oh has 154 base Special Defense. Muk is next with 100.",
+      "media": null
+    },
+    {
+      "id": "stat-002",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has the highest base Defense?",
+      "choices": [
+        "Blissey",
+        "Crawdaunt",
+        "Skarmory",
+        "Lanturn"
+      ],
+      "answer": "Skarmory",
+      "explanation": "Skarmory has 140 base Defense. Crawdaunt is next with 85.",
+      "media": null
+    },
+    {
+      "id": "stat-003",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has the highest base Defense?",
+      "choices": [
+        "Relicanth",
+        "Sableye",
+        "Castform",
+        "Shuckle"
+      ],
+      "answer": "Shuckle",
+      "explanation": "Shuckle has 230 base Defense. Relicanth is next with 130.",
+      "media": null
+    },
+    {
+      "id": "stat-004",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has the highest base Attack?",
+      "choices": [
+        "Slaking",
+        "Rapidash",
+        "Arbok",
+        "Blissey"
+      ],
+      "answer": "Slaking",
+      "explanation": "Slaking has 160 base Attack. Rapidash is next with 100.",
+      "media": null
+    },
+    {
+      "id": "stat-005",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Mewtwo",
+        "Absol",
+        "Jirachi",
+        "Mightyena"
+      ],
+      "answer": "Mewtwo",
+      "explanation": "Mewtwo has 154 base Special Attack. Jirachi is next with 100.",
+      "media": null
+    },
+    {
+      "id": "stat-006",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Grumpig",
+        "Nidoqueen",
+        "Wailord",
+        "Gengar"
+      ],
+      "answer": "Gengar",
+      "explanation": "Gengar has 130 base Special Attack. Grumpig is next with 90.",
+      "media": null
+    },
+    {
+      "id": "stat-007",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon has the highest base Speed?",
+      "choices": [
+        "Delcatty",
+        "Shuckle",
+        "Whiscash",
+        "Clefable"
+      ],
+      "answer": "Delcatty",
+      "explanation": "Delcatty has 90 base Speed. Whiscash is next with 60.",
+      "media": null
+    },
+    {
+      "id": "stat-008",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon has the highest base Special Defense?",
+      "choices": [
+        "Pelipper",
+        "Articuno",
+        "Mewtwo",
+        "Poliwrath"
+      ],
+      "answer": "Articuno",
+      "explanation": "Articuno has 125 base Special Defense. Mewtwo is next with 90.",
+      "media": null
+    },
+    {
+      "id": "stat-009",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Venusaur",
+        "Torkoal",
+        "Latios",
+        "Hitmonlee"
+      ],
+      "answer": "Latios",
+      "explanation": "Latios has 130 base Special Attack. Venusaur is next with 100.",
+      "media": null
+    },
+    {
+      "id": "stat-010",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Solrock",
+        "Hitmonchan",
+        "Lunatone",
+        "Regirock"
+      ],
+      "answer": "Lunatone",
+      "explanation": "Lunatone has 95 base Special Attack. Solrock is next with 55.",
+      "media": null
+    },
+    {
+      "id": "stat-011",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Thievul",
+        "Aegislash",
+        "Hydreigon",
+        "Samurott"
+      ],
+      "answer": "Hydreigon",
+      "explanation": "Hydreigon has 125 base Special Attack. Samurott is next with 108.",
+      "media": null
+    },
+    {
+      "id": "stat-012",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has the highest base Speed?",
+      "choices": [
+        "Purugly",
+        "Flutter Mane",
+        "Blissey",
+        "Venusaur"
+      ],
+      "answer": "Flutter Mane",
+      "explanation": "Flutter Mane has 135 base Speed. Purugly is next with 112.",
+      "media": null
+    },
+    {
+      "id": "stat-013",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has the highest base Special Defense?",
+      "choices": [
+        "Mew",
+        "Tapu Lele",
+        "Garchomp",
+        "Chesnaught"
+      ],
+      "answer": "Tapu Lele",
+      "explanation": "Tapu Lele has 115 base Special Defense. Mew is next with 100.",
+      "media": null
+    },
+    {
+      "id": "stat-014",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Iron Thorns",
+        "Alakazam",
+        "Salamence",
+        "Incineroar"
+      ],
+      "answer": "Alakazam",
+      "explanation": "Alakazam has 135 base Special Attack. Salamence is next with 110.",
+      "media": null
+    },
+    {
+      "id": "stat-015",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Sawsbuck",
+        "Tatsugiri",
+        "Whiscash",
+        "Venusaur"
+      ],
+      "answer": "Tatsugiri",
+      "explanation": "Tatsugiri has 120 base Special Attack. Venusaur is next with 100.",
+      "media": null
+    },
+    {
+      "id": "stat-016",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has the highest base HP?",
+      "choices": [
+        "Sawsbuck",
+        "Zapdos",
+        "Jirachi",
+        "Barraskewda"
+      ],
+      "answer": "Jirachi",
+      "explanation": "Jirachi has 100 base HP. Zapdos is next with 90.",
+      "media": null
+    },
+    {
+      "id": "stat-017",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has the highest base Special Defense?",
+      "choices": [
+        "Sirfetch’d",
+        "Gallade",
+        "Hatterene",
+        "Komala"
+      ],
+      "answer": "Gallade",
+      "explanation": "Gallade has 115 base Special Defense. Hatterene is next with 103.",
+      "media": null
+    },
+    {
+      "id": "stat-018",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has the highest base Special Defense?",
+      "choices": [
+        "Iron Leaves",
+        "Miraidon",
+        "Dewgong",
+        "Mr. Rime"
+      ],
+      "answer": "Miraidon",
+      "explanation": "Miraidon has 115 base Special Defense. Iron Leaves is next with 108.",
+      "media": null
+    },
+    {
+      "id": "stat-019",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has the highest base Special Defense?",
+      "choices": [
+        "Sceptile",
+        "Feraligatr",
+        "Iron Treads",
+        "Tapu Bulu"
+      ],
+      "answer": "Tapu Bulu",
+      "explanation": "Tapu Bulu has 95 base Special Defense. Sceptile is next with 85.",
+      "media": null
+    },
+    {
+      "id": "stat-020",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has the highest base Special Attack?",
+      "choices": [
+        "Mothim",
+        "Kabutops",
+        "Maushold",
+        "Zebstrika"
+      ],
+      "answer": "Mothim",
+      "explanation": "Mothim has 94 base Special Attack. Zebstrika is next with 80.",
+      "media": null
+    },
+    {
+      "id": "stat-021",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has the highest base Special Defense?",
+      "choices": [
+        "Obstagoon",
+        "Braviary",
+        "Pheromosa",
+        "Klinklang"
+      ],
+      "answer": "Klinklang",
+      "explanation": "Klinklang has 85 base Special Defense. Obstagoon is next with 81.",
+      "media": null
+    },
+    {
+      "id": "stat-022",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has the highest base Speed?",
+      "choices": [
+        "Spiritomb",
+        "Bewear",
+        "Tentacruel",
+        "Dedenne"
+      ],
+      "answer": "Dedenne",
+      "explanation": "Dedenne has 101 base Speed. Tentacruel is next with 100.",
+      "media": null
+    },
+    {
+      "id": "stat-023",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has the highest base Defense?",
+      "choices": [
+        "Wyrdeer",
+        "Xurkitree",
+        "Rapidash",
+        "Cinccino"
+      ],
+      "answer": "Wyrdeer",
+      "explanation": "Wyrdeer has 72 base Defense. Xurkitree is next with 71.",
+      "media": null
+    },
+    {
+      "id": "stat-024",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has the highest base Attack?",
+      "choices": [
+        "Miltank",
+        "Nidoqueen",
+        "Fezandipiti",
+        "Typhlosion"
+      ],
+      "answer": "Nidoqueen",
+      "explanation": "Nidoqueen has 92 base Attack. Fezandipiti is next with 91.",
+      "media": null
+    },
+    {
+      "id": "stat-025",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has the highest base HP?",
+      "choices": [
+        "Sawsbuck",
+        "Sandy Shocks",
+        "Ferrothorn",
+        "Jynx"
+      ],
+      "answer": "Sandy Shocks",
+      "explanation": "Sandy Shocks has 85 base HP. Sawsbuck is next with 80.",
+      "media": null
+    }
+  ]
+}

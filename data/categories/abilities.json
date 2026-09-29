@@ -1,0 +1,341 @@
+{
+  "id": "abilities",
+  "name": "Abilities",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "abil-001",
+      "difficulty": 1,
+      "prompt": "Which ability does this describe? \"Reveals an opponent's held item upon entering battle.\"",
+      "choices": [
+        "Frisk",
+        "Beast Boost",
+        "Hydration",
+        "Sand Rush"
+      ],
+      "answer": "Frisk",
+      "media": null
+    },
+    {
+      "id": "abil-002",
+      "difficulty": 1,
+      "prompt": "Which ability does this describe? \"Absorbs Water moves, healing for 1/4 max HP.\"",
+      "choices": [
+        "Water Absorb",
+        "Soundproof",
+        "Rock Head",
+        "Sweet Veil"
+      ],
+      "answer": "Water Absorb",
+      "media": null
+    },
+    {
+      "id": "abil-003",
+      "difficulty": 1,
+      "prompt": "Which ability does this describe? \"Has a 30% chance of paralyzing attacking Pokémon on contact.\"",
+      "choices": [
+        "Static",
+        "No Guard",
+        "Storm Drain",
+        "Scrappy"
+      ],
+      "answer": "Static",
+      "media": null
+    },
+    {
+      "id": "abil-004",
+      "difficulty": 1,
+      "prompt": "Which ability does this describe? \"Absorbs Grass moves, raising Attack one stage.\"",
+      "choices": [
+        "Sap Sipper",
+        "Storm Drain",
+        "Klutz",
+        "Iron Fist"
+      ],
+      "answer": "Sap Sipper",
+      "media": null
+    },
+    {
+      "id": "abil-005",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon can have the ability Oblivious?",
+      "choices": [
+        "Smoochum",
+        "Delibird",
+        "Cubchoo",
+        "Vanillite"
+      ],
+      "answer": "Smoochum",
+      "explanation": "Oblivious: Prevents infatuation and protects against Captivate.",
+      "media": null
+    },
+    {
+      "id": "abil-006",
+      "difficulty": 2,
+      "prompt": "Which ability does this describe? \"Raises Attack one stage upon taking damage from a Dark move.\"",
+      "choices": [
+        "Justified",
+        "Corrosion",
+        "Tangled Feet",
+        "Quark Drive"
+      ],
+      "answer": "Justified",
+      "media": null
+    },
+    {
+      "id": "abil-007",
+      "difficulty": 2,
+      "prompt": "Which ability does this describe? \"Raises Speed one stage upon flinching.\"",
+      "choices": [
+        "Steadfast",
+        "Strong Jaw",
+        "Heatproof",
+        "Arena Trap"
+      ],
+      "answer": "Steadfast",
+      "media": null
+    },
+    {
+      "id": "abil-008",
+      "difficulty": 2,
+      "prompt": "Which ability does this describe? \"Heals for 1/16 max HP after each turn during rain.\"",
+      "choices": [
+        "Rain Dish",
+        "Guts",
+        "Contrary",
+        "Reckless"
+      ],
+      "answer": "Rain Dish",
+      "media": null
+    },
+    {
+      "id": "abil-009",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon can have the ability Effect Spore?",
+      "choices": [
+        "Breloom",
+        "Tropius",
+        "Shiftry",
+        "Cacturne"
+      ],
+      "answer": "Breloom",
+      "explanation": "Effect Spore: Has a 30% chance of inflcting either paralysis, poison, or sleep on attacking Pokémon on contact.",
+      "media": null
+    },
+    {
+      "id": "abil-010",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon can have the ability Reckless?",
+      "choices": [
+        "Staraptor",
+        "Ambipom",
+        "Purugly",
+        "Porygon-Z"
+      ],
+      "answer": "Staraptor",
+      "explanation": "Reckless: Strengthens recoil moves to 1.2× their power.",
+      "media": null
+    },
+    {
+      "id": "abil-011",
+      "difficulty": 3,
+      "prompt": "Which ability does this describe? \"Summons a sandstorm that lasts indefinitely upon entering battle.\"",
+      "choices": [
+        "Sand Stream",
+        "Suction Cups",
+        "Scrappy",
+        "Toxic Debris"
+      ],
+      "answer": "Sand Stream",
+      "media": null
+    },
+    {
+      "id": "abil-012",
+      "difficulty": 3,
+      "prompt": "Which ability does this describe? \"Skips every second turn.\"",
+      "choices": [
+        "Truant",
+        "Grassy Surge",
+        "Refrigerate",
+        "Ripen"
+      ],
+      "answer": "Truant",
+      "media": null
+    },
+    {
+      "id": "abil-013",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon can have the ability Magician?",
+      "choices": [
+        "Fennekin",
+        "Litleo",
+        "Fletchinder",
+        "Volcanion"
+      ],
+      "answer": "Fennekin",
+      "explanation": "Magician: Steals the target's held item when the bearer uses a damaging move.",
+      "media": null
+    },
+    {
+      "id": "abil-014",
+      "difficulty": 3,
+      "prompt": "Which ability does this describe? \"Prevents poison.\"",
+      "choices": [
+        "Immunity",
+        "Anger Point",
+        "Water Bubble",
+        "Poison Heal"
+      ],
+      "answer": "Immunity",
+      "media": null
+    },
+    {
+      "id": "abil-015",
+      "difficulty": 3,
+      "prompt": "Which ability does this describe? \"Heals for 1/8 max HP after each turn when poisoned in place of damage.\"",
+      "choices": [
+        "Poison Heal",
+        "Cotton Down",
+        "Psychic Surge",
+        "Fur Coat"
+      ],
+      "answer": "Poison Heal",
+      "media": null
+    },
+    {
+      "id": "abil-016",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon can have the ability Ice Scales?",
+      "choices": [
+        "Frosmoth",
+        "Eiscue",
+        "Mr. Rime",
+        "Cryogonal"
+      ],
+      "answer": "Frosmoth",
+      "explanation": "Ice Scales: Halves damage from Special moves.",
+      "media": null
+    },
+    {
+      "id": "abil-017",
+      "difficulty": 4,
+      "prompt": "Which ability does this describe? \"Halves damage from Fire moves, doubles damage of Water moves, and prevents burns.\"",
+      "choices": [
+        "Water Bubble",
+        "Hospitality",
+        "Guard Dog",
+        "Beads of Ruin"
+      ],
+      "answer": "Water Bubble",
+      "media": null
+    },
+    {
+      "id": "abil-018",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon can have the ability Triage?",
+      "choices": [
+        "Comfey",
+        "Slurpuff",
+        "Dachsbun",
+        "Tinkaton"
+      ],
+      "answer": "Comfey",
+      "explanation": "Triage: This Pokémon's healing moves have their priority increased by 3.",
+      "media": null
+    },
+    {
+      "id": "abil-019",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon can have the ability Pure Power?",
+      "choices": [
+        "Medicham",
+        "Hariyama",
+        "Hitmonchan",
+        "Hitmontop"
+      ],
+      "answer": "Medicham",
+      "explanation": "Pure Power: Doubles Attack in battle.",
+      "media": null
+    },
+    {
+      "id": "abil-020",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon can have the ability Water Bubble?",
+      "choices": [
+        "Dewpider",
+        "Popplio",
+        "Arrokuda",
+        "Brionne"
+      ],
+      "answer": "Dewpider",
+      "explanation": "Water Bubble: Halves damage from Fire moves, doubles damage of Water moves, and prevents burns.",
+      "media": null
+    },
+    {
+      "id": "abil-021",
+      "difficulty": 5,
+      "prompt": "Which ability does this describe? \"Restores HP when hit by a Ground-type move.\"",
+      "choices": [
+        "Earth Eater",
+        "Mummy",
+        "Berserk",
+        "Ice Face"
+      ],
+      "answer": "Earth Eater",
+      "media": null
+    },
+    {
+      "id": "abil-022",
+      "difficulty": 5,
+      "prompt": "Which ability does this describe? \"Just being next to the Pokémon powers up moves.\"",
+      "choices": [
+        "Power Spot",
+        "RKS System",
+        "Vessel of Ruin",
+        "Orichalcum Pulse"
+      ],
+      "answer": "Power Spot",
+      "media": null
+    },
+    {
+      "id": "abil-023",
+      "difficulty": 5,
+      "prompt": "Which ability does this describe? \"Ally Pokémon's moves have their power increased to 1.3×.\"",
+      "choices": [
+        "Battery",
+        "Queenly Majesty",
+        "Armor Tail",
+        "Dark Aura"
+      ],
+      "answer": "Battery",
+      "media": null
+    },
+    {
+      "id": "abil-024",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon can have the ability Chilling Neigh?",
+      "choices": [
+        "Glastrier",
+        "Eiscue",
+        "Frosmoth",
+        "Walrein"
+      ],
+      "answer": "Glastrier",
+      "explanation": "Chilling Neigh: Boosts Attack after knocking out a Pokémon.",
+      "media": null
+    },
+    {
+      "id": "abil-025",
+      "difficulty": 5,
+      "prompt": "Which ability does this describe? \"Turns the ground into Grassy Terrain when the Pokémon is hit by an attack.\"",
+      "choices": [
+        "Seed Sower",
+        "Battery",
+        "Punk Rock",
+        "Lingering Aroma"
+      ],
+      "answer": "Seed Sower",
+      "media": null
+    }
+  ]
+}

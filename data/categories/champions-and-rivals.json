@@ -1,0 +1,36 @@
+{
+  "id": "champions-and-rivals",
+  "name": "Champions and Rivals",
+  "finalEligible": false,
+  "questions": [
+    { "id": "champ-001", "difficulty": 1, "prompt": "In Pokémon Red and Blue, the rival is the grandson of which Professor?", "choices": ["Oak", "Elm", "Birch", "Rowan"], "answer": "Oak" },
+    { "id": "champ-002", "difficulty": 1, "prompt": "Which Pokémon is the Galar Champion Leon's ace?", "choices": ["Charizard", "Dragonite", "Blaziken", "Garchomp"], "answer": "Charizard" },
+    { "id": "champ-003", "difficulty": 1, "prompt": "Which Pokémon is Lance's signature partner?", "choices": ["Dragonite", "Charizard", "Salamence", "Gyarados"], "answer": "Dragonite" },
+    { "id": "champ-004", "difficulty": 1, "prompt": "What is the rival called in Pokémon Gold and Silver?", "choices": ["Silver", "Blue", "Barry", "Hugh"], "answer": "Silver" },
+    { "id": "champ-005", "difficulty": 1, "prompt": "Which Sword and Shield rival is Leon's younger brother?", "choices": ["Hop", "Marnie", "Bede", "Gloria"], "answer": "Hop" },
+
+    { "id": "champ-006", "difficulty": 2, "prompt": "Which Pokémon is Cynthia's ace?", "choices": ["Garchomp", "Milotic", "Lucario", "Togekiss"], "answer": "Garchomp" },
+    { "id": "champ-007", "difficulty": 2, "prompt": "In Red and Blue, who becomes Champion just before the player reaches them?", "choices": ["Blue", "Lance", "Oak", "Silver"], "answer": "Blue" },
+    { "id": "champ-008", "difficulty": 2, "prompt": "Marnie is the younger sister of which Gym Leader?", "choices": ["Piers", "Raihan", "Kabu", "Milo"], "answer": "Piers" },
+    { "id": "champ-009", "difficulty": 2, "prompt": "Which Pokémon is Steven Stone's ace?", "choices": ["Metagross", "Aggron", "Skarmory", "Armaldo"], "answer": "Metagross" },
+    { "id": "champ-010", "difficulty": 2, "prompt": "Who is Lillie's brother in Sun and Moon?", "choices": ["Gladion", "Hau", "Kukui", "Guzma"], "answer": "Gladion" },
+
+    { "id": "champ-011", "difficulty": 3, "prompt": "Steven Stone's family runs which company?", "choices": ["Devon Corporation", "Silph Co.", "The Aether Foundation", "Macro Cosmos"], "answer": "Devon Corporation" },
+    { "id": "champ-012", "difficulty": 3, "prompt": "Which Sinnoh rival is always in a hurry?", "choices": ["Barry", "Cheren", "Silver", "Hugh"], "answer": "Barry" },
+    { "id": "champ-013", "difficulty": 3, "prompt": "Hau is the grandson of which Alolan kahuna?", "choices": ["Hala", "Olivia", "Nanu", "Hapu"], "answer": "Hala" },
+    { "id": "champ-014", "difficulty": 3, "prompt": "Which Paldea trainer, obsessed with battling, is the player's first friend?", "choices": ["Nemona", "Penny", "Arven", "Geeta"], "answer": "Nemona" },
+    { "id": "champ-015", "difficulty": 3, "prompt": "Which Ruby and Sapphire character catches a Ralts with the player's help and later battles them?", "choices": ["Wally", "Brendan", "Roxanne", "Tate"], "answer": "Wally" },
+
+    { "id": "champ-016", "difficulty": 4, "prompt": "Which Pokémon is Iris's ace in Pokémon Black 2 and White 2?", "choices": ["Haxorus", "Dragonite", "Hydreigon", "Salamence"], "answer": "Haxorus" },
+    { "id": "champ-017", "difficulty": 4, "prompt": "Which Pokémon is Alder's ace?", "choices": ["Volcarona", "Accelgor", "Bouffalant", "Vanilluxe"], "answer": "Volcarona" },
+    { "id": "champ-018", "difficulty": 4, "prompt": "Which Unova rival becomes a Gym Leader in Black 2 and White 2?", "choices": ["Cheren", "Bianca", "Hugh", "N"], "answer": "Cheren" },
+    { "id": "champ-019", "difficulty": 4, "prompt": "Which Pokémon is Kalos Champion Diantha's ace?", "choices": ["Gardevoir", "Hawlucha", "Tyrantrum", "Aurorus"], "answer": "Gardevoir" },
+    { "id": "champ-020", "difficulty": 4, "prompt": "Who is the Champion of Unova in Pokémon Black and White?", "choices": ["Alder", "Iris", "Drayden", "Cheren"], "answer": "Alder" },
+
+    { "id": "champ-021", "difficulty": 5, "prompt": "Silver's father is which villain leader?", "choices": ["Giovanni", "Archie", "Cyrus", "Ghetsis"], "answer": "Giovanni" },
+    { "id": "champ-022", "difficulty": 5, "prompt": "Which Johto Gym Leader is Lance's cousin?", "choices": ["Clair", "Jasmine", "Whitney", "Pryce"], "answer": "Clair" },
+    { "id": "champ-023", "difficulty": 5, "prompt": "Kalos Champion Diantha is also famous as what?", "choices": ["An actress", "A pop singer", "A fashion model", "A professor"], "answer": "An actress" },
+    { "id": "champ-024", "difficulty": 5, "prompt": "Who becomes Unova's Champion in Pokémon Black 2 and White 2?", "choices": ["Iris", "Alder", "Cheren", "Hugh"], "answer": "Iris" },
+    { "id": "champ-025", "difficulty": 5, "prompt": "Who is the Champion of Hoenn in Pokémon Emerald?", "choices": ["Wallace", "Steven Stone", "Juan", "Drake"], "answer": "Wallace" }
+  ]
+}

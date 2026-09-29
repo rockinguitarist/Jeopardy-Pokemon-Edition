@@ -1,0 +1,36 @@
+{
+  "id": "mythicals",
+  "name": "Mythicals",
+  "finalEligible": true,
+  "questions": [
+    { "id": "myth-001", "difficulty": 1, "prompt": "What type is Mew?", "choices": ["Psychic", "Fairy", "Normal", "Ghost"], "answer": "Psychic" },
+    { "id": "myth-002", "difficulty": 1, "prompt": "Which Mythical Pokémon is said to have created the Pokémon world?", "choices": ["Arceus", "Mew", "Celebi", "Jirachi"], "answer": "Arceus" },
+    { "id": "myth-003", "difficulty": 1, "prompt": "Which Mythical Pokémon is said to grant wishes every 1,000 years?", "choices": ["Jirachi", "Manaphy", "Celebi", "Victini"], "answer": "Jirachi" },
+    { "id": "myth-004", "difficulty": 1, "prompt": "Which Mythical Pokémon can travel through time?", "choices": ["Celebi", "Mew", "Jirachi", "Deoxys"], "answer": "Celebi" },
+    { "id": "myth-005", "difficulty": 1, "prompt": "Which Mythical Pokémon is a Dark type that causes nightmares?", "choices": ["Darkrai", "Marshadow", "Hoopa", "Zeraora"], "answer": "Darkrai" },
+
+    { "id": "myth-006", "difficulty": 2, "prompt": "What are Victini's types?", "choices": ["Psychic/Fire", "Fire/Fighting", "Psychic/Steel", "Fire/Ghost"], "answer": "Psychic/Fire" },
+    { "id": "myth-007", "difficulty": 2, "prompt": "Which Mythical Pokémon has a Land Forme and a Sky Forme?", "choices": ["Shaymin", "Meloetta", "Hoopa", "Deoxys"], "answer": "Shaymin" },
+    { "id": "myth-008", "difficulty": 2, "prompt": "How many forms does Deoxys have?", "choices": ["Four", "Two", "Three", "Five"], "answer": "Four", "explanation": "Normal, Attack, Defense and Speed." },
+    { "id": "myth-009", "difficulty": 2, "prompt": "Which Mythical Pokémon is a Steel/Psychic type?", "choices": ["Jirachi", "Genesect", "Magearna", "Melmetal"], "answer": "Jirachi" },
+    { "id": "myth-010", "difficulty": 2, "prompt": "What type is Manaphy?", "choices": ["Water", "Ice", "Fairy", "Dragon"], "answer": "Water" },
+
+    { "id": "myth-011", "difficulty": 3, "prompt": "What are Keldeo's types?", "choices": ["Water/Fighting", "Water/Steel", "Fighting/Grass", "Water/Rock"], "answer": "Water/Fighting" },
+    { "id": "myth-012", "difficulty": 3, "prompt": "Meloetta has an Aria Forme and which other Forme?", "choices": ["Pirouette", "Ballad", "Waltz", "Solo"], "answer": "Pirouette" },
+    { "id": "myth-013", "difficulty": 3, "prompt": "What are Genesect's types?", "choices": ["Bug/Steel", "Bug/Electric", "Steel/Poison", "Bug/Fighting"], "answer": "Bug/Steel" },
+    { "id": "myth-014", "difficulty": 3, "prompt": "Which Pokémon can Manaphy produce by breeding with Ditto?", "choices": ["Phione", "Finneon", "Lumineon", "Buizel"], "answer": "Phione" },
+    { "id": "myth-015", "difficulty": 3, "prompt": "Diancie is a mutation of which Pokémon?", "choices": ["Carbink", "Sableye", "Minior", "Nosepass"], "answer": "Carbink" },
+
+    { "id": "myth-016", "difficulty": 4, "prompt": "What are Volcanion's types?", "choices": ["Fire/Water", "Fire/Steel", "Water/Steel", "Fire/Ground"], "answer": "Fire/Water" },
+    { "id": "myth-017", "difficulty": 4, "prompt": "What are Marshadow's types?", "choices": ["Fighting/Ghost", "Fighting/Dark", "Ghost/Fairy", "Fighting/Psychic"], "answer": "Fighting/Ghost" },
+    { "id": "myth-018", "difficulty": 4, "prompt": "What are Magearna's types?", "choices": ["Steel/Fairy", "Steel/Psychic", "Fairy/Psychic", "Steel/Normal"], "answer": "Steel/Fairy" },
+    { "id": "myth-019", "difficulty": 4, "prompt": "What are Hoopa's types in its Confined form?", "choices": ["Psychic/Ghost", "Psychic/Dark", "Ghost/Dark", "Psychic/Fairy"], "answer": "Psychic/Ghost" },
+    { "id": "myth-020", "difficulty": 4, "prompt": "Meltan and Melmetal were first introduced through which game?", "choices": ["Pokémon GO", "Pokémon Café Mix", "Pokémon Masters", "Pokémon Quest"], "answer": "Pokémon GO" },
+
+    { "id": "myth-021", "difficulty": 5, "prompt": "Pecharunt is connected to which trio?", "choices": ["The Loyal Three", "The Swords of Justice", "The Tao Trio", "The Lake Guardians"], "answer": "The Loyal Three" },
+    { "id": "myth-022", "difficulty": 5, "prompt": "What are Meloetta's types in its Pirouette Forme?", "choices": ["Normal/Fighting", "Normal/Psychic", "Fighting/Psychic", "Normal/Dark"], "answer": "Normal/Fighting" },
+    { "id": "myth-023", "difficulty": 5, "prompt": "What is Zeraora's signature move?", "choices": ["Plasma Fists", "Thunder Punch", "Fusion Bolt", "Volt Tackle"], "answer": "Plasma Fists" },
+    { "id": "myth-024", "difficulty": 5, "prompt": "What is Marshadow's signature move?", "choices": ["Spectral Thief", "Shadow Sneak", "Sucker Punch", "Phantom Force"], "answer": "Spectral Thief" },
+    { "id": "myth-025", "difficulty": 5, "prompt": "Which Mythical Pokémon is a Poison/Ghost type?", "choices": ["Pecharunt", "Marshadow", "Hoopa", "Darkrai"], "answer": "Pecharunt" }
+  ]
+}

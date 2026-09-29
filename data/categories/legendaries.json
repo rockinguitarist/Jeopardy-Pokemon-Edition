@@ -1,0 +1,36 @@
+{
+  "id": "legendaries",
+  "name": "Legendaries",
+  "finalEligible": true,
+  "questions": [
+    { "id": "legend-001", "difficulty": 1, "prompt": "Which Mythical Pokémon was Mewtwo cloned from?", "choices": ["Mew", "Celebi", "Jirachi", "Arceus"], "answer": "Mew", "media": null },
+    { "id": "legend-002", "difficulty": 1, "prompt": "What type is Kyogre?", "choices": ["Water", "Ground", "Dragon", "Ice"], "answer": "Water", "media": null },
+    { "id": "legend-003", "difficulty": 1, "prompt": "What are Rayquaza's types?", "choices": ["Dragon/Flying", "Dragon/Water", "Dragon/Ground", "Dragon/Fire"], "answer": "Dragon/Flying", "media": null },
+    { "id": "legend-004", "difficulty": 1, "prompt": "Which legendary bird is an Ice type?", "choices": ["Articuno", "Zapdos", "Moltres", "Lugia"], "answer": "Articuno", "explanation": "Articuno is Ice/Flying.", "media": null },
+    { "id": "legend-005", "difficulty": 1, "prompt": "Which Legendary is on the cover of Pokémon Sword?", "choices": ["Zacian", "Zamazenta", "Eternatus", "Calyrex"], "answer": "Zacian", "media": null },
+
+    { "id": "legend-006", "difficulty": 2, "prompt": "Which Legendary is the pure Ground type of the weather trio?", "choices": ["Groudon", "Kyogre", "Rayquaza", "Regirock"], "answer": "Groudon", "media": null },
+    { "id": "legend-007", "difficulty": 2, "prompt": "Which of the Legendary beasts of Johto is a Fire type?", "choices": ["Entei", "Raikou", "Suicune", "Ho-Oh"], "answer": "Entei", "media": null },
+    { "id": "legend-008", "difficulty": 2, "prompt": "What type is Registeel?", "choices": ["Steel", "Rock", "Ice", "Psychic"], "answer": "Steel", "media": null },
+    { "id": "legend-009", "difficulty": 2, "prompt": "Which Legendary is said to control time?", "choices": ["Dialga", "Palkia", "Giratina", "Arceus"], "answer": "Dialga", "media": null },
+    { "id": "legend-010", "difficulty": 2, "prompt": "In which generation did Lugia debut?", "choices": ["Generation 2", "Generation 1", "Generation 3", "Generation 4"], "answer": "Generation 2", "media": null },
+
+    { "id": "legend-011", "difficulty": 3, "prompt": "Which Legendary is said to control space?", "choices": ["Palkia", "Dialga", "Giratina", "Arceus"], "answer": "Palkia", "media": null },
+    { "id": "legend-012", "difficulty": 3, "prompt": "Which Legendary is a Dragon/Ice type?", "choices": ["Kyurem", "Reshiram", "Zekrom", "Palkia"], "answer": "Kyurem", "media": null },
+    { "id": "legend-013", "difficulty": 3, "prompt": "Which Legendary has the Ability Teravolt?", "choices": ["Zekrom", "Reshiram", "Xerneas", "Yveltal"], "answer": "Zekrom", "explanation": "Reshiram has Turboblaze. Both abilities ignore the target's Ability.", "media": null },
+    { "id": "legend-014", "difficulty": 3, "prompt": "What are Yveltal's types?", "choices": ["Dark/Flying", "Dark/Dragon", "Flying/Fairy", "Dark/Fairy"], "answer": "Dark/Flying", "media": null },
+    { "id": "legend-015", "difficulty": 3, "prompt": "What are Tapu Koko's types?", "choices": ["Electric/Fairy", "Electric/Flying", "Fairy/Fighting", "Electric/Steel"], "answer": "Electric/Fairy", "media": null },
+
+    { "id": "legend-016", "difficulty": 4, "prompt": "What is Regigigas's signature Ability?", "choices": ["Slow Start", "Truant", "Defeatist", "Klutz"], "answer": "Slow Start", "explanation": "Slow Start halves its Attack and Speed for the first five turns.", "media": null },
+    { "id": "legend-017", "difficulty": 4, "prompt": "What are Heatran's types?", "choices": ["Fire/Steel", "Fire/Rock", "Fire/Ground", "Steel/Rock"], "answer": "Fire/Steel", "media": null },
+    { "id": "legend-018", "difficulty": 4, "prompt": "Which Legendary is the dream-bringing counterpart of the nightmare-causing Darkrai?", "choices": ["Cresselia", "Uxie", "Mesprit", "Azelf"], "answer": "Cresselia", "media": null },
+    { "id": "legend-019", "difficulty": 4, "prompt": "What are Tapu Fini's types?", "choices": ["Water/Fairy", "Water/Grass", "Fairy/Steel", "Water/Psychic"], "answer": "Water/Fairy", "media": null },
+    { "id": "legend-020", "difficulty": 4, "prompt": "Which Legendary has the Ability Prism Armor?", "choices": ["Necrozma", "Solgaleo", "Lunala", "Cosmog"], "answer": "Necrozma", "media": null },
+
+    { "id": "legend-021", "difficulty": 5, "prompt": "Which Legendary has a base Speed of 200?", "choices": ["Regieleki", "Regidrago", "Zacian", "Calyrex"], "answer": "Regieleki", "media": null },
+    { "id": "legend-022", "difficulty": 5, "prompt": "What are Eternatus's types?", "choices": ["Poison/Dragon", "Dragon/Dark", "Dragon/Ghost", "Poison/Steel"], "answer": "Poison/Dragon", "media": null },
+    { "id": "legend-023", "difficulty": 5, "prompt": "Which of these steeds can Calyrex fuse with?", "choices": ["Glastrier", "Regidrago", "Urshifu", "Enamorus"], "answer": "Glastrier", "explanation": "Calyrex rides Glastrier (Ice Rider) or Spectrier (Shadow Rider).", "media": null },
+    { "id": "legend-024", "difficulty": 5, "prompt": "What are Zacian's types in its Crowned Sword form?", "choices": ["Fairy/Steel", "Fairy/Fighting", "Steel/Fighting", "Fairy/Dragon"], "answer": "Fairy/Steel", "explanation": "Zacian in its Hero of Many Battles form is pure Fairy.", "media": null },
+    { "id": "legend-025", "difficulty": 5, "prompt": "Which Legendary has the Ability Beads of Ruin?", "choices": ["Chi-Yu", "Ting-Lu", "Chien-Pao", "Wo-Chien"], "answer": "Chi-Yu", "explanation": "Ting-Lu has Vessel of Ruin, Chien-Pao Sword of Ruin, Wo-Chien Tablets of Ruin.", "media": null }
+  ]
+}

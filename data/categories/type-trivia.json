@@ -1,0 +1,36 @@
+{
+  "id": "type-trivia",
+  "name": "Type Trivia",
+  "finalEligible": false,
+  "questions": [
+    { "id": "type-001", "difficulty": 1, "prompt": "Which type is super effective against Water?", "choices": ["Electric", "Fire", "Rock", "Ground"], "answer": "Electric", "media": null },
+    { "id": "type-002", "difficulty": 1, "prompt": "Fire moves are super effective against which type?", "choices": ["Grass", "Water", "Rock", "Dragon"], "answer": "Grass", "media": null },
+    { "id": "type-003", "difficulty": 1, "prompt": "What type is Pikachu?", "choices": ["Electric", "Normal", "Fairy", "Fighting"], "answer": "Electric", "media": null },
+    { "id": "type-004", "difficulty": 1, "prompt": "Which type is immune to Electric moves?", "choices": ["Ground", "Rock", "Steel", "Water"], "answer": "Ground", "media": null },
+    { "id": "type-005", "difficulty": 1, "prompt": "Charizard is Fire and which other type?", "choices": ["Flying", "Dragon", "Fighting", "Rock"], "answer": "Flying", "explanation": "Charizard is not a Dragon type, though Mega Charizard X is.", "media": null },
+
+    { "id": "type-006", "difficulty": 2, "prompt": "Which attacking type has no effect on Ghost Pokémon?", "choices": ["Normal", "Psychic", "Dark", "Poison"], "answer": "Normal", "media": null },
+    { "id": "type-007", "difficulty": 2, "prompt": "Which of these is super effective against Dragon?", "choices": ["Ice", "Fire", "Water", "Grass"], "answer": "Ice", "explanation": "Dragon is weak to Ice, Dragon and Fairy.", "media": null },
+    { "id": "type-008", "difficulty": 2, "prompt": "Steel Pokémon are immune to which type of move?", "choices": ["Poison", "Fire", "Fighting", "Ground"], "answer": "Poison", "media": null },
+    { "id": "type-009", "difficulty": 2, "prompt": "How many Pokémon types are there, not counting Stellar?", "choices": ["18", "15", "17", "19"], "answer": "18", "media": null },
+    { "id": "type-010", "difficulty": 2, "prompt": "Which type is immune to Psychic moves?", "choices": ["Dark", "Steel", "Fairy", "Normal"], "answer": "Dark", "media": null },
+
+    { "id": "type-011", "difficulty": 3, "prompt": "Fairy moves are super effective against which type?", "choices": ["Dragon", "Fire", "Steel", "Poison"], "answer": "Dragon", "explanation": "Fairy also beats Fighting and Dark. Fire, Steel and Poison resist it.", "media": null },
+    { "id": "type-012", "difficulty": 3, "prompt": "Which Pokémon takes 4x damage from Ice moves?", "choices": ["Garchomp", "Charizard", "Gyarados", "Lapras"], "answer": "Garchomp", "explanation": "Dragon/Ground is doubly weak to Ice.", "media": null },
+    { "id": "type-013", "difficulty": 3, "prompt": "Which Pokémon takes 4x damage from Fire moves?", "choices": ["Parasect", "Scyther", "Bulbasaur", "Vileplume"], "answer": "Parasect", "explanation": "Bug/Grass is doubly weak to Fire.", "media": null },
+    { "id": "type-014", "difficulty": 3, "prompt": "Dark moves are super effective against Psychic and which other type?", "choices": ["Ghost", "Fighting", "Fairy", "Dark"], "answer": "Ghost", "media": null },
+    { "id": "type-015", "difficulty": 3, "prompt": "Which of these types did NOT exist in Generation 1?", "choices": ["Steel", "Dragon", "Ghost", "Ice"], "answer": "Steel", "explanation": "Steel and Dark arrived in Generation 2, Fairy in Generation 6.", "media": null },
+
+    { "id": "type-016", "difficulty": 4, "prompt": "Which type is immune to Dragon moves?", "choices": ["Fairy", "Steel", "Fire", "Ice"], "answer": "Fairy", "media": null },
+    { "id": "type-017", "difficulty": 4, "prompt": "Which Pokémon takes 4x damage from Water moves?", "choices": ["Camerupt", "Charizard", "Steelix", "Gengar"], "answer": "Camerupt", "explanation": "Fire/Ground is doubly weak to Water.", "media": null },
+    { "id": "type-018", "difficulty": 4, "prompt": "Which Pokémon takes 4x damage from Fighting moves?", "choices": ["Tyranitar", "Snorlax", "Lucario", "Gyarados"], "answer": "Tyranitar", "explanation": "Rock/Dark is doubly weak to Fighting.", "media": null },
+    { "id": "type-019", "difficulty": 4, "prompt": "Bug moves are super effective against Grass, Dark and which other type?", "choices": ["Psychic", "Fighting", "Fairy", "Ghost"], "answer": "Psychic", "media": null },
+    { "id": "type-020", "difficulty": 4, "prompt": "Which of these types is super effective against Fairy?", "choices": ["Poison", "Fire", "Ground", "Ghost"], "answer": "Poison", "explanation": "Fairy is weak only to Poison and Steel.", "media": null },
+
+    { "id": "type-021", "difficulty": 5, "prompt": "Which Pokémon takes 4x damage from Fairy moves?", "choices": ["Scrafty", "Lucario", "Zoroark", "Salamence"], "answer": "Scrafty", "explanation": "Dark/Fighting is doubly weak to Fairy.", "media": null },
+    { "id": "type-022", "difficulty": 5, "prompt": "Which Pokémon is immune to both Poison and Ground moves?", "choices": ["Skarmory", "Aggron", "Scizor", "Talonflame"], "answer": "Skarmory", "explanation": "Steel gives the Poison immunity and Flying gives the Ground immunity.", "media": null },
+    { "id": "type-023", "difficulty": 5, "prompt": "Flying moves are super effective against how many types?", "choices": ["3", "2", "4", "5"], "answer": "3", "explanation": "Fighting, Bug and Grass.", "media": null },
+    { "id": "type-024", "difficulty": 5, "prompt": "Which defending type resists the most attacking types?", "choices": ["Steel", "Ghost", "Normal", "Fairy"], "answer": "Steel", "media": null },
+    { "id": "type-025", "difficulty": 5, "prompt": "Freeze-Dry is an Ice move that is super effective against which type?", "choices": ["Water", "Fire", "Steel", "Ice"], "answer": "Water", "media": null }
+  ]
+}

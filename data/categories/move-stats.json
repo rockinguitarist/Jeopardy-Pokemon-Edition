@@ -1,0 +1,356 @@
+{
+  "id": "move-stats",
+  "name": "Move Stats",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "move-001",
+      "difficulty": 1,
+      "prompt": "What is the base PP of Solar Beam?",
+      "choices": [
+        "20",
+        "10",
+        "15",
+        "5"
+      ],
+      "answer": "10",
+      "explanation": "Requires a turn to charge before attacking.",
+      "media": null
+    },
+    {
+      "id": "move-002",
+      "difficulty": 1,
+      "prompt": "What is the base power of Ice Punch?",
+      "choices": [
+        "35",
+        "75",
+        "155",
+        "195"
+      ],
+      "answer": "75",
+      "explanation": "Has a chance to freeze the target.",
+      "media": null
+    },
+    {
+      "id": "move-003",
+      "difficulty": 1,
+      "prompt": "What is the base PP of Detect?",
+      "choices": [
+        "15",
+        "10",
+        "20",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "Prevents any moves from hitting the user this turn.",
+      "media": null
+    },
+    {
+      "id": "move-004",
+      "difficulty": 1,
+      "prompt": "What is the base PP of Thunder Punch?",
+      "choices": [
+        "20",
+        "5",
+        "15",
+        "10"
+      ],
+      "answer": "15",
+      "explanation": "Has a chance to paralyze the target.",
+      "media": null
+    },
+    {
+      "id": "move-005",
+      "difficulty": 1,
+      "prompt": "What is the base power of Cut?",
+      "choices": [
+        "90",
+        "170",
+        "50",
+        "130"
+      ],
+      "answer": "50",
+      "explanation": "Inflicts regular damage with no additional effect.",
+      "media": null
+    },
+    {
+      "id": "move-006",
+      "difficulty": 2,
+      "prompt": "What is the base PP of Fury Swipes?",
+      "choices": [
+        "15",
+        "10",
+        "20",
+        "5"
+      ],
+      "answer": "15",
+      "explanation": "Hits 2-5 times in one turn.",
+      "media": null
+    },
+    {
+      "id": "move-007",
+      "difficulty": 2,
+      "prompt": "What is the base PP of Seismic Toss?",
+      "choices": [
+        "15",
+        "25",
+        "10",
+        "20"
+      ],
+      "answer": "20",
+      "explanation": "Inflicts damage equal to the user’s level.",
+      "media": null
+    },
+    {
+      "id": "move-008",
+      "difficulty": 2,
+      "prompt": "What is the accuracy of Steel Beam?",
+      "choices": [
+        "85%",
+        "90%",
+        "100%",
+        "95%"
+      ],
+      "answer": "95%",
+      "explanation": "Inflicts damage, and the user takes damage equal to half of its max HP, rounded up.",
+      "media": null
+    },
+    {
+      "id": "move-009",
+      "difficulty": 2,
+      "prompt": "What type is the move Steel Beam?",
+      "choices": [
+        "Steel",
+        "Dragon",
+        "Fire",
+        "Fairy"
+      ],
+      "answer": "Steel",
+      "explanation": "Inflicts damage, and the user takes damage equal to half of its max HP, rounded up.",
+      "media": null
+    },
+    {
+      "id": "move-010",
+      "difficulty": 2,
+      "prompt": "What is the base PP of Aqua Tail?",
+      "choices": [
+        "5",
+        "20",
+        "15",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "Inflicts regular damage with no additional effect.",
+      "media": null
+    },
+    {
+      "id": "move-011",
+      "difficulty": 3,
+      "prompt": "What type is the move Poison Fang?",
+      "choices": [
+        "Poison",
+        "Water",
+        "Dark",
+        "Dragon"
+      ],
+      "answer": "Poison",
+      "explanation": "Has a chance to badly poison the target.",
+      "media": null
+    },
+    {
+      "id": "move-012",
+      "difficulty": 3,
+      "prompt": "What type is the move Poison Tail?",
+      "choices": [
+        "Poison",
+        "Normal",
+        "Electric",
+        "Fire"
+      ],
+      "answer": "Poison",
+      "explanation": "Has an increased chance for a critical hit and a chance to poison the target.",
+      "media": null
+    },
+    {
+      "id": "move-013",
+      "difficulty": 3,
+      "prompt": "What is the base power of Psycho Cut?",
+      "choices": [
+        "110",
+        "90",
+        "10",
+        "70"
+      ],
+      "answer": "70",
+      "explanation": "Has an increased chance for a critical hit.",
+      "media": null
+    },
+    {
+      "id": "move-014",
+      "difficulty": 3,
+      "prompt": "What is the base power of Aura Sphere?",
+      "choices": [
+        "120",
+        "100",
+        "80",
+        "20"
+      ],
+      "answer": "80",
+      "explanation": "Never misses.",
+      "media": null
+    },
+    {
+      "id": "move-015",
+      "difficulty": 3,
+      "prompt": "What is the base power of Double Slap?",
+      "choices": [
+        "75",
+        "35",
+        "55",
+        "15"
+      ],
+      "answer": "15",
+      "explanation": "Hits 2-5 times in one turn.",
+      "media": null
+    },
+    {
+      "id": "move-016",
+      "difficulty": 4,
+      "prompt": "What is the base power of Aqua Cutter?",
+      "choices": [
+        "100",
+        "25",
+        "70",
+        "40"
+      ],
+      "answer": "70",
+      "media": null
+    },
+    {
+      "id": "move-017",
+      "difficulty": 4,
+      "prompt": "What type is the move Spider Web?",
+      "choices": [
+        "Bug",
+        "Fairy",
+        "Ice",
+        "Fighting"
+      ],
+      "answer": "Bug",
+      "explanation": "Prevents the target from leaving battle.",
+      "media": null
+    },
+    {
+      "id": "move-018",
+      "difficulty": 4,
+      "prompt": "What is the base power of Mirror Shot?",
+      "choices": [
+        "35",
+        "65",
+        "95",
+        "20"
+      ],
+      "answer": "65",
+      "explanation": "Has a chance to lower the target’s accuracy by one stage.",
+      "media": null
+    },
+    {
+      "id": "move-019",
+      "difficulty": 4,
+      "prompt": "What is the base PP of Horn Drill?",
+      "choices": [
+        "15",
+        "10",
+        "5",
+        "20"
+      ],
+      "answer": "5",
+      "explanation": "Causes a one-hit KO.",
+      "media": null
+    },
+    {
+      "id": "move-020",
+      "difficulty": 4,
+      "prompt": "What is the base PP of Magnetic Flux?",
+      "choices": [
+        "25",
+        "20",
+        "10",
+        "15"
+      ],
+      "answer": "20",
+      "explanation": "Raises the Defense and Special Defense of all friendly Pokémon with Plus or Minus by one stage.",
+      "media": null
+    },
+    {
+      "id": "move-021",
+      "difficulty": 5,
+      "prompt": "What is the base power of Hyperspace Hole?",
+      "choices": [
+        "100",
+        "80",
+        "60",
+        "70"
+      ],
+      "answer": "80",
+      "explanation": "Ignores and destroys protection effects.",
+      "media": null
+    },
+    {
+      "id": "move-022",
+      "difficulty": 5,
+      "prompt": "What is the accuracy of Accelerock?",
+      "choices": [
+        "100%",
+        "85%",
+        "90%",
+        "95%"
+      ],
+      "answer": "100%",
+      "explanation": "Inflicts regular damage with no additional effect.",
+      "media": null
+    },
+    {
+      "id": "move-023",
+      "difficulty": 5,
+      "prompt": "What is the base PP of Toxic Thread?",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "answer": "20",
+      "explanation": "Poisons the target and lowers its Speed by one stage.",
+      "media": null
+    },
+    {
+      "id": "move-024",
+      "difficulty": 5,
+      "prompt": "What is the base PP of Meteor Assault?",
+      "choices": [
+        "10",
+        "15",
+        "5",
+        "20"
+      ],
+      "answer": "5",
+      "explanation": "User foregoes its next turn to recharge.",
+      "media": null
+    },
+    {
+      "id": "move-025",
+      "difficulty": 5,
+      "prompt": "What type is the move Glaciate?",
+      "choices": [
+        "Ice",
+        "Fire",
+        "Grass",
+        "Dark"
+      ],
+      "answer": "Ice",
+      "explanation": "Lowers the target’s Speed by one stage.",
+      "media": null
+    }
+  ]
+}

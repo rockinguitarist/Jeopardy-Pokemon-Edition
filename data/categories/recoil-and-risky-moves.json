@@ -1,0 +1,357 @@
+{
+  "id": "recoil-and-risky-moves",
+  "name": "Recoil and Risky Moves",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "risk-001",
+      "difficulty": 1,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Submission",
+        "Rolling Kick",
+        "Flying Press",
+        "Triple Arrows"
+      ],
+      "answer": "Submission",
+      "explanation": "User receives 1/4 the damage it inflicts in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-002",
+      "difficulty": 1,
+      "prompt": "Which of these moves makes the user faint?",
+      "choices": [
+        "Explosion",
+        "Mega Punch",
+        "Slash",
+        "Stomp"
+      ],
+      "answer": "Explosion",
+      "explanation": "User faints.",
+      "media": null
+    },
+    {
+      "id": "risk-003",
+      "difficulty": 1,
+      "prompt": "How much of the damage it deals does Submission take back as recoil?",
+      "choices": [
+        "1/8",
+        "1/4",
+        "1/3",
+        "1/2"
+      ],
+      "answer": "1/4",
+      "explanation": "User receives 1/4 the damage it inflicts in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-004",
+      "difficulty": 1,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Jump Kick",
+        "Cross Chop",
+        "Flying Press",
+        "Brick Break"
+      ],
+      "answer": "Jump Kick",
+      "explanation": "If the user misses, it takes half the damage it would have inflicted in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-005",
+      "difficulty": 1,
+      "prompt": "Which of these moves makes the user faint?",
+      "choices": [
+        "Self-Destruct",
+        "Pulverizing Pancake",
+        "Stomp",
+        "Mega Kick"
+      ],
+      "answer": "Self-Destruct",
+      "explanation": "User faints.",
+      "media": null
+    },
+    {
+      "id": "risk-006",
+      "difficulty": 2,
+      "prompt": "Which of these moves forces the user to recharge on the next turn?",
+      "choices": [
+        "Blast Burn",
+        "Blue Flare",
+        "Burning Jealousy",
+        "Armor Cannon"
+      ],
+      "answer": "Blast Burn",
+      "explanation": "User foregoes its next turn to recharge.",
+      "media": null
+    },
+    {
+      "id": "risk-007",
+      "difficulty": 2,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Volt Tackle",
+        "Double Shock",
+        "Supercell Slam",
+        "Plasma Fists"
+      ],
+      "answer": "Volt Tackle",
+      "explanation": "User takes 1/3 the damage inflicted in recoil. Has a chance to paralyze the target.",
+      "media": null
+    },
+    {
+      "id": "risk-008",
+      "difficulty": 2,
+      "prompt": "How much of the damage it deals does Volt Tackle take back as recoil?",
+      "choices": [
+        "1/8",
+        "1/4",
+        "1/3",
+        "1/2"
+      ],
+      "answer": "1/3",
+      "explanation": "User takes 1/3 the damage inflicted in recoil. Has a chance to paralyze the target.",
+      "media": null
+    },
+    {
+      "id": "risk-009",
+      "difficulty": 2,
+      "prompt": "Which of these moves makes the user faint?",
+      "choices": [
+        "Memento",
+        "Knock Off",
+        "Jaw Lock",
+        "Brutal Swing"
+      ],
+      "answer": "Memento",
+      "explanation": "Lowers the target’s Attack and Special Attack by two stages. User faints.",
+      "media": null
+    },
+    {
+      "id": "risk-010",
+      "difficulty": 2,
+      "prompt": "Which of these moves forces the user to recharge on the next turn?",
+      "choices": [
+        "Frenzy Plant",
+        "Magical Leaf",
+        "Chloroblast",
+        "Solar Beam"
+      ],
+      "answer": "Frenzy Plant",
+      "explanation": "User foregoes its next turn to recharge.",
+      "media": null
+    },
+    {
+      "id": "risk-011",
+      "difficulty": 3,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Brave Bird",
+        "Beak Blast",
+        "Drill Peck",
+        "Sky Drop"
+      ],
+      "answer": "Brave Bird",
+      "explanation": "User receives 1/3 the damage inflicted in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-012",
+      "difficulty": 3,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Head Smash",
+        "Stone Edge",
+        "Rock Tomb",
+        "Rock Slide"
+      ],
+      "answer": "Head Smash",
+      "explanation": "User receives 1/2 the damage inflicted in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-013",
+      "difficulty": 3,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Wood Hammer",
+        "Power Whip",
+        "Sappy Seed",
+        "Seed Flare"
+      ],
+      "answer": "Wood Hammer",
+      "explanation": "User receives 1/3 the damage inflicted in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-014",
+      "difficulty": 3,
+      "prompt": "Which of these moves forces the user to recharge on the next turn?",
+      "choices": [
+        "Rock Wrecker",
+        "Rock Slide",
+        "Stone Edge",
+        "Splintered Stormshards"
+      ],
+      "answer": "Rock Wrecker",
+      "explanation": "User foregoes its next turn to recharge.",
+      "media": null
+    },
+    {
+      "id": "risk-015",
+      "difficulty": 3,
+      "prompt": "Which of these moves makes the user faint?",
+      "choices": [
+        "Lunar Dance",
+        "Zen Headbutt",
+        "Psychic Fangs",
+        "Hyperspace Hole"
+      ],
+      "answer": "Lunar Dance",
+      "explanation": "User faints, and its replacement is fully healed.",
+      "media": null
+    },
+    {
+      "id": "risk-016",
+      "difficulty": 4,
+      "prompt": "Which of these moves makes the user faint?",
+      "choices": [
+        "Final Gambit",
+        "Secret Sword",
+        "Aura Sphere",
+        "Focus Blast"
+      ],
+      "answer": "Final Gambit",
+      "explanation": "Inflicts damage equal to the user’s remaining HP. User faints.",
+      "media": null
+    },
+    {
+      "id": "risk-017",
+      "difficulty": 4,
+      "prompt": "How much of the damage it deals does Wild Charge take back as recoil?",
+      "choices": [
+        "1/8",
+        "1/4",
+        "1/3",
+        "1/2"
+      ],
+      "answer": "1/4",
+      "explanation": "User receives 1/4 the damage it inflicts in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-018",
+      "difficulty": 4,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Wild Charge",
+        "Fusion Bolt",
+        "Plasma Fists",
+        "Zing Zap"
+      ],
+      "answer": "Wild Charge",
+      "explanation": "User receives 1/4 the damage it inflicts in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-019",
+      "difficulty": 4,
+      "prompt": "How much of the damage it deals does Head Charge take back as recoil?",
+      "choices": [
+        "1/8",
+        "1/4",
+        "1/3",
+        "1/2"
+      ],
+      "answer": "1/4",
+      "explanation": "User receives 1/4 the damage it inflicts in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-020",
+      "difficulty": 4,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Head Charge",
+        "Egg Bomb",
+        "Hyper Drill",
+        "Mega Kick"
+      ],
+      "answer": "Head Charge",
+      "explanation": "User receives 1/4 the damage it inflicts in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-021",
+      "difficulty": 5,
+      "prompt": "How much of the damage it deals does Light of Ruin take back as recoil?",
+      "choices": [
+        "1/8",
+        "1/4",
+        "1/3",
+        "1/2"
+      ],
+      "answer": "1/2",
+      "explanation": "User receives 1/2 the damage inflicted in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-022",
+      "difficulty": 5,
+      "prompt": "Which of these moves damages the user as recoil or a crash?",
+      "choices": [
+        "Light of Ruin",
+        "Sparkly Swirl",
+        "Dazzling Gleam",
+        "Moonblast"
+      ],
+      "answer": "Light of Ruin",
+      "explanation": "User receives 1/2 the damage inflicted in recoil.",
+      "media": null
+    },
+    {
+      "id": "risk-023",
+      "difficulty": 5,
+      "prompt": "Which of these moves forces the user to recharge on the next turn?",
+      "choices": [
+        "Prismatic Laser",
+        "Genesis Supernova",
+        "Light That Burns the Sky",
+        "Glitzy Glow"
+      ],
+      "answer": "Prismatic Laser",
+      "explanation": "User foregoes its next turn to recharge.",
+      "media": null
+    },
+    {
+      "id": "risk-024",
+      "difficulty": 5,
+      "prompt": "Which of these moves makes the user faint?",
+      "choices": [
+        "Misty Explosion",
+        "Alluring Voice",
+        "Springtide Storm",
+        "Strange Steam"
+      ],
+      "answer": "Misty Explosion",
+      "explanation": "If Misty Terrain is active and the user is grounded, this move has its power increased by 50%.",
+      "media": null
+    },
+    {
+      "id": "risk-025",
+      "difficulty": 5,
+      "prompt": "Which of these moves forces the user to recharge on the next turn?",
+      "choices": [
+        "Meteor Assault",
+        "Triple Arrows",
+        "Thunderous Kick",
+        "Dynamic Punch"
+      ],
+      "answer": "Meteor Assault",
+      "explanation": "User foregoes its next turn to recharge.",
+      "media": null
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "id": "dual-type-matchups",
+  "name": "Dual Type Matchups",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "dtm-001",
+      "difficulty": 1,
+      "prompt": "How much damage does an Ice-type move deal to Cradily?",
+      "choices": [
+        "2×",
+        "1×",
+        "4×",
+        "½×"
+      ],
+      "answer": "2×",
+      "explanation": "Cradily is Rock/Grass. Ice is 1× against Rock and 2× against Grass.",
+      "media": null
+    },
+    {
+      "id": "dtm-002",
+      "difficulty": 1,
+      "prompt": "How much damage does a Grass-type move deal to Walrein?",
+      "choices": [
+        "2×",
+        "1×",
+        "4×",
+        "½×"
+      ],
+      "answer": "2×",
+      "explanation": "Walrein is Ice/Water. Grass is 1× against Ice and 2× against Water.",
+      "media": null
+    },
+    {
+      "id": "dtm-003",
+      "difficulty": 1,
+      "prompt": "How much damage does a Fire-type move deal to Jynx?",
+      "choices": [
+        "2×",
+        "4×",
+        "1×",
+        "½×"
+      ],
+      "answer": "2×",
+      "explanation": "Jynx is Ice/Psychic. Fire is 2× against Ice and 1× against Psychic.",
+      "media": null
+    },
+    {
+      "id": "dtm-004",
+      "difficulty": 1,
+      "prompt": "How much damage does a Fire-type move deal to Steelix?",
+      "choices": [
+        "2×",
+        "1×",
+        "4×",
+        "½×"
+      ],
+      "answer": "2×",
+      "explanation": "Steelix is Steel/Ground. Fire is 2× against Steel and 1× against Ground.",
+      "media": null
+    },
+    {
+      "id": "dtm-005",
+      "difficulty": 1,
+      "prompt": "How much damage does a Fire-type move deal to Ninjask?",
+      "choices": [
+        "2×",
+        "1×",
+        "4×",
+        "½×"
+      ],
+      "answer": "2×",
+      "explanation": "Ninjask is Bug/Flying. Fire is 2× against Bug and 1× against Flying.",
+      "media": null
+    },
+    {
+      "id": "dtm-006",
+      "difficulty": 2,
+      "prompt": "How much damage does a Water-type move deal to Tropius?",
+      "choices": [
+        "½×",
+        "¼×",
+        "1×",
+        "2×"
+      ],
+      "answer": "½×",
+      "explanation": "Tropius is Grass/Flying. Water is ½× against Grass and 1× against Flying.",
+      "media": null
+    },
+    {
+      "id": "dtm-007",
+      "difficulty": 2,
+      "prompt": "How much damage does a Normal-type move deal to Lunatone?",
+      "choices": [
+        "½×",
+        "¼×",
+        "1×",
+        "0×"
+      ],
+      "answer": "½×",
+      "explanation": "Lunatone is Rock/Psychic. Normal is ½× against Rock and 1× against Psychic.",
+      "media": null
+    },
+    {
+      "id": "dtm-008",
+      "difficulty": 2,
+      "prompt": "How much damage does a Steel-type move deal to Zapdos?",
+      "choices": [
+        "½×",
+        "¼×",
+        "1×",
+        "0×"
+      ],
+      "answer": "½×",
+      "explanation": "Zapdos is Electric/Flying. Steel is ½× against Electric and 1× against Flying.",
+      "media": null
+    },
+    {
+      "id": "dtm-009",
+      "difficulty": 2,
+      "prompt": "How much damage does a Bug-type move deal to Scizor?",
+      "choices": [
+        "½×",
+        "¼×",
+        "1×",
+        "2×"
+      ],
+      "answer": "½×",
+      "explanation": "Scizor is Bug/Steel. Bug is 1× against Bug and ½× against Steel.",
+      "media": null
+    },
+    {
+      "id": "dtm-010",
+      "difficulty": 2,
+      "prompt": "How much damage does a Fighting-type move deal to Rayquaza?",
+      "choices": [
+        "½×",
+        "1×",
+        "¼×",
+        "2×"
+      ],
+      "answer": "½×",
+      "explanation": "Rayquaza is Dragon/Flying. Fighting is 1× against Dragon and ½× against Flying.",
+      "media": null
+    },
+    {
+      "id": "dtm-011",
+      "difficulty": 3,
+      "prompt": "How much damage does an Ice-type move deal to Abomasnow?",
+      "choices": [
+        "1×",
+        "2×",
+        "½×",
+        "4×"
+      ],
+      "answer": "1×",
+      "explanation": "Abomasnow is Grass/Ice. Ice is 2× against Grass and ½× against Ice.",
+      "media": null
+    },
+    {
+      "id": "dtm-012",
+      "difficulty": 3,
+      "prompt": "How much damage does a Fire-type move deal to Flapple?",
+      "choices": [
+        "1×",
+        "2×",
+        "½×",
+        "4×"
+      ],
+      "answer": "1×",
+      "explanation": "Flapple is Grass/Dragon. Fire is 2× against Grass and ½× against Dragon.",
+      "media": null
+    },
+    {
+      "id": "dtm-013",
+      "difficulty": 3,
+      "prompt": "How much damage does a Steel-type move deal to Stakataka?",
+      "choices": [
+        "1×",
+        "2×",
+        "½×",
+        "¼×"
+      ],
+      "answer": "1×",
+      "explanation": "Stakataka is Rock/Steel. Steel is 2× against Rock and ½× against Steel.",
+      "media": null
+    },
+    {
+      "id": "dtm-014",
+      "difficulty": 3,
+      "prompt": "How much damage does an Ice-type move deal to Mamoswine?",
+      "choices": [
+        "1×",
+        "2×",
+        "½×",
+        "¼×"
+      ],
+      "answer": "1×",
+      "explanation": "Mamoswine is Ice/Ground. Ice is ½× against Ice and 2× against Ground.",
+      "media": null
+    },
+    {
+      "id": "dtm-015",
+      "difficulty": 3,
+      "prompt": "How much damage does a Rock-type move deal to Heracross?",
+      "choices": [
+        "1×",
+        "2×",
+        "½×",
+        "¼×"
+      ],
+      "answer": "1×",
+      "explanation": "Heracross is Bug/Fighting. Rock is 2× against Bug and ½× against Fighting.",
+      "media": null
+    },
+    {
+      "id": "dtm-016",
+      "difficulty": 4,
+      "prompt": "How much damage does a Rock-type move deal to Ninjask?",
+      "choices": [
+        "4×",
+        "2×",
+        "1×",
+        "½×"
+      ],
+      "answer": "4×",
+      "explanation": "Ninjask is Bug/Flying. Rock is 2× against Bug and 2× against Flying.",
+      "media": null
+    },
+    {
+      "id": "dtm-017",
+      "difficulty": 4,
+      "prompt": "How much damage does a Fighting-type move deal to Gastly?",
+      "choices": [
+        "0×",
+        "¼×",
+        "½×",
+        "1×"
+      ],
+      "answer": "0×",
+      "explanation": "Gastly is Ghost/Poison. Fighting is 0× against Ghost and ½× against Poison.",
+      "media": null
+    },
+    {
+      "id": "dtm-018",
+      "difficulty": 4,
+      "prompt": "How much damage does a Fighting-type move deal to Obstagoon?",
+      "choices": [
+        "4×",
+        "2×",
+        "1×",
+        "½×"
+      ],
+      "answer": "4×",
+      "explanation": "Obstagoon is Dark/Normal. Fighting is 2× against Dark and 2× against Normal.",
+      "media": null
+    },
+    {
+      "id": "dtm-019",
+      "difficulty": 4,
+      "prompt": "How much damage does a Dragon-type move deal to Igglybuff?",
+      "choices": [
+        "0×",
+        "¼×",
+        "½×",
+        "1×"
+      ],
+      "answer": "0×",
+      "explanation": "Igglybuff is Normal/Fairy. Dragon is 1× against Normal and 0× against Fairy.",
+      "media": null
+    },
+    {
+      "id": "dtm-020",
+      "difficulty": 4,
+      "prompt": "How much damage does a Grass-type move deal to Drednaw?",
+      "choices": [
+        "4×",
+        "2×",
+        "1×",
+        "½×"
+      ],
+      "answer": "4×",
+      "explanation": "Drednaw is Water/Rock. Grass is 2× against Water and 2× against Rock.",
+      "media": null
+    },
+    {
+      "id": "dtm-021",
+      "difficulty": 5,
+      "prompt": "How much damage does a Fire-type move deal to Drednaw?",
+      "choices": [
+        "¼×",
+        "0×",
+        "½×",
+        "1×"
+      ],
+      "answer": "¼×",
+      "explanation": "Drednaw is Water/Rock. Fire is ½× against Water and ½× against Rock.",
+      "media": null
+    },
+    {
+      "id": "dtm-022",
+      "difficulty": 5,
+      "prompt": "How much damage does a Bug-type move deal to Toxicroak?",
+      "choices": [
+        "¼×",
+        "½×",
+        "0×",
+        "1×"
+      ],
+      "answer": "¼×",
+      "explanation": "Toxicroak is Poison/Fighting. Bug is ½× against Poison and ½× against Fighting.",
+      "media": null
+    },
+    {
+      "id": "dtm-023",
+      "difficulty": 5,
+      "prompt": "How much damage does a Bug-type move deal to Tinkatuff?",
+      "choices": [
+        "¼×",
+        "½×",
+        "0×",
+        "1×"
+      ],
+      "answer": "¼×",
+      "explanation": "Tinkatuff is Fairy/Steel. Bug is ½× against Fairy and ½× against Steel.",
+      "media": null
+    },
+    {
+      "id": "dtm-024",
+      "difficulty": 5,
+      "prompt": "How much damage does a Normal-type move deal to Lairon?",
+      "choices": [
+        "¼×",
+        "0×",
+        "½×",
+        "1×"
+      ],
+      "answer": "¼×",
+      "explanation": "Lairon is Steel/Rock. Normal is ½× against Steel and ½× against Rock.",
+      "media": null
+    },
+    {
+      "id": "dtm-025",
+      "difficulty": 5,
+      "prompt": "How much damage does a Fire-type move deal to Kingdra?",
+      "choices": [
+        "¼×",
+        "½×",
+        "0×",
+        "1×"
+      ],
+      "answer": "¼×",
+      "explanation": "Kingdra is Water/Dragon. Fire is ½× against Water and ½× against Dragon.",
+      "media": null
+    }
+  ]
+}

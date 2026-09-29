@@ -1,0 +1,432 @@
+{
+  "id": "whos-that-pokemon",
+  "name": "Who's That Pokémon?",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "silh-001",
+      "difficulty": 1,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Gyarados",
+        "Ditto",
+        "Tentacruel",
+        "Jynx"
+      ],
+      "answer": "Gyarados",
+      "media": {
+        "type": "image",
+        "src": "sprites/130.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-002",
+      "difficulty": 1,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Arcanine",
+        "Zapdos",
+        "Dragonite",
+        "Lapras"
+      ],
+      "answer": "Arcanine",
+      "media": {
+        "type": "image",
+        "src": "sprites/59.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-003",
+      "difficulty": 1,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Hitmonchan",
+        "Cloyster",
+        "Dugtrio",
+        "Alakazam"
+      ],
+      "answer": "Hitmonchan",
+      "media": {
+        "type": "image",
+        "src": "sprites/107.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-004",
+      "difficulty": 1,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Golduck",
+        "Kingler",
+        "Dewgong",
+        "Alakazam"
+      ],
+      "answer": "Golduck",
+      "media": {
+        "type": "image",
+        "src": "sprites/55.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-005",
+      "difficulty": 1,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Omastar",
+        "Seaking",
+        "Ninetales",
+        "Hypno"
+      ],
+      "answer": "Omastar",
+      "media": {
+        "type": "image",
+        "src": "sprites/139.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-006",
+      "difficulty": 2,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Feraligatr",
+        "Suicune",
+        "Politoed",
+        "Slowking"
+      ],
+      "answer": "Feraligatr",
+      "media": {
+        "type": "image",
+        "src": "sprites/160.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-007",
+      "difficulty": 2,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Solrock",
+        "Lunatone",
+        "Cradily",
+        "Armaldo"
+      ],
+      "answer": "Solrock",
+      "media": {
+        "type": "image",
+        "src": "sprites/338.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-008",
+      "difficulty": 2,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Chimecho",
+        "Grumpig",
+        "Sigilyph",
+        "Gothitelle"
+      ],
+      "answer": "Chimecho",
+      "media": {
+        "type": "image",
+        "src": "sprites/358.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-009",
+      "difficulty": 2,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Flygon",
+        "Claydol",
+        "Gliscor",
+        "Sandaconda"
+      ],
+      "answer": "Flygon",
+      "media": {
+        "type": "image",
+        "src": "sprites/330.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-010",
+      "difficulty": 2,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Blaziken",
+        "Numel",
+        "Delphox",
+        "Darmanitan"
+      ],
+      "answer": "Blaziken",
+      "media": {
+        "type": "image",
+        "src": "sprites/257.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-011",
+      "difficulty": 3,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Maractus",
+        "Simisage",
+        "Ferrothorn",
+        "Amoonguss"
+      ],
+      "answer": "Maractus",
+      "media": {
+        "type": "image",
+        "src": "sprites/556.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-012",
+      "difficulty": 3,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Zekrom",
+        "Reshiram",
+        "Kyurem",
+        "Haxorus"
+      ],
+      "answer": "Zekrom",
+      "media": {
+        "type": "image",
+        "src": "sprites/644.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-013",
+      "difficulty": 3,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Durant",
+        "Galvantula",
+        "Leavanny",
+        "Escavalier"
+      ],
+      "answer": "Durant",
+      "media": {
+        "type": "image",
+        "src": "sprites/632.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-014",
+      "difficulty": 3,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Azelf",
+        "Uxie",
+        "Cresselia",
+        "Mesprit"
+      ],
+      "answer": "Azelf",
+      "media": {
+        "type": "image",
+        "src": "sprites/482.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-015",
+      "difficulty": 3,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Liepard",
+        "Scrafty",
+        "Zoroark",
+        "Bisharp"
+      ],
+      "answer": "Liepard",
+      "media": {
+        "type": "image",
+        "src": "sprites/510.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-016",
+      "difficulty": 4,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Pyroar",
+        "Talonflame",
+        "Delphox",
+        "Volcanion"
+      ],
+      "answer": "Pyroar",
+      "media": {
+        "type": "image",
+        "src": "sprites/668.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-017",
+      "difficulty": 4,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Lunala",
+        "Solgaleo",
+        "Tapu Lele",
+        "Necrozma"
+      ],
+      "answer": "Lunala",
+      "media": {
+        "type": "image",
+        "src": "sprites/792.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-018",
+      "difficulty": 4,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Togedemaru",
+        "Tapu Koko",
+        "Xurkitree",
+        "Zeraora"
+      ],
+      "answer": "Togedemaru",
+      "media": {
+        "type": "image",
+        "src": "sprites/777.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-019",
+      "difficulty": 4,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Toxapex",
+        "Naganadel",
+        "Salazzle",
+        "Seviper"
+      ],
+      "answer": "Toxapex",
+      "media": {
+        "type": "image",
+        "src": "sprites/748.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-020",
+      "difficulty": 4,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Noivern",
+        "Flamigo",
+        "Corviknight",
+        "Bombirdier"
+      ],
+      "answer": "Noivern",
+      "media": {
+        "type": "image",
+        "src": "sprites/715.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-021",
+      "difficulty": 5,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Leafeon",
+        "Abomasnow",
+        "Tangrowth",
+        "Roserade"
+      ],
+      "answer": "Leafeon",
+      "media": {
+        "type": "image",
+        "src": "sprites/470.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-022",
+      "difficulty": 5,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Squawkabilly",
+        "Maushold",
+        "Terapagos",
+        "Oinkologne"
+      ],
+      "answer": "Squawkabilly",
+      "media": {
+        "type": "image",
+        "src": "sprites/931.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-023",
+      "difficulty": 5,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Wugtrio",
+        "Veluza",
+        "Palafin",
+        "Walking Wake"
+      ],
+      "answer": "Wugtrio",
+      "media": {
+        "type": "image",
+        "src": "sprites/961.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-024",
+      "difficulty": 5,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Espeon",
+        "Xatu",
+        "Unown",
+        "Lugia"
+      ],
+      "answer": "Espeon",
+      "media": {
+        "type": "image",
+        "src": "sprites/196.png",
+        "silhouette": true
+      }
+    },
+    {
+      "id": "silh-025",
+      "difficulty": 5,
+      "prompt": "Who's that Pokémon?",
+      "choices": [
+        "Sylveon",
+        "Florges",
+        "Slurpuff",
+        "Aromatisse"
+      ],
+      "answer": "Sylveon",
+      "media": {
+        "type": "image",
+        "src": "sprites/700.png",
+        "silhouette": true
+      }
+    }
+  ]
+}

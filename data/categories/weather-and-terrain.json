@@ -1,0 +1,36 @@
+{
+  "id": "weather-and-terrain",
+  "name": "Weather and Terrain",
+  "finalEligible": false,
+  "questions": [
+    { "id": "wx-001", "difficulty": 1, "prompt": "Which move summons rain?", "choices": ["Rain Dance", "Sunny Day", "Sandstorm", "Snowscape"], "answer": "Rain Dance" },
+    { "id": "wx-002", "difficulty": 1, "prompt": "Which Ability summons rain when its owner enters battle?", "choices": ["Drizzle", "Drought", "Sand Stream", "Snow Warning"], "answer": "Drizzle" },
+    { "id": "wx-003", "difficulty": 1, "prompt": "Which type's moves are boosted in harsh sunlight?", "choices": ["Fire", "Water", "Grass", "Rock"], "answer": "Fire" },
+    { "id": "wx-004", "difficulty": 1, "prompt": "Which Ability summons harsh sunlight?", "choices": ["Drought", "Drizzle", "Sand Stream", "Snow Warning"], "answer": "Drought" },
+    { "id": "wx-005", "difficulty": 1, "prompt": "Tyranitar's Ability Sand Stream summons which weather?", "choices": ["A sandstorm", "Rain", "Harsh sunlight", "Snow"], "answer": "A sandstorm" },
+
+    { "id": "wx-006", "difficulty": 2, "prompt": "Which of these types takes no damage from a sandstorm?", "choices": ["Steel", "Fire", "Electric", "Fairy"], "answer": "Steel", "explanation": "Rock, Ground and Steel types are immune to sandstorm damage." },
+    { "id": "wx-007", "difficulty": 2, "prompt": "Which of these types takes no damage from hail?", "choices": ["Ice", "Water", "Steel", "Rock"], "answer": "Ice" },
+    { "id": "wx-008", "difficulty": 2, "prompt": "What happens to Water-type moves in harsh sunlight?", "choices": ["They are weakened", "They are boosted", "They always miss", "They gain priority"], "answer": "They are weakened" },
+    { "id": "wx-009", "difficulty": 2, "prompt": "In snow, which stat of Ice-type Pokémon is boosted by 50%?", "choices": ["Defense", "Special Defense", "Speed", "Attack"], "answer": "Defense" },
+    { "id": "wx-010", "difficulty": 2, "prompt": "Which Ability doubles a Pokémon's Speed in the rain?", "choices": ["Swift Swim", "Chlorophyll", "Sand Rush", "Slush Rush"], "answer": "Swift Swim" },
+
+    { "id": "wx-011", "difficulty": 3, "prompt": "Which Ability doubles a Pokémon's Speed in harsh sunlight?", "choices": ["Chlorophyll", "Swift Swim", "Solar Power", "Leaf Guard"], "answer": "Chlorophyll" },
+    { "id": "wx-012", "difficulty": 3, "prompt": "Which Ability doubles a Pokémon's Speed in a sandstorm?", "choices": ["Sand Rush", "Sand Force", "Sand Veil", "Sand Stream"], "answer": "Sand Rush" },
+    { "id": "wx-013", "difficulty": 3, "prompt": "Which of these moves never misses in the rain?", "choices": ["Thunder", "Blizzard", "Fire Blast", "Solar Beam"], "answer": "Thunder" },
+    { "id": "wx-014", "difficulty": 3, "prompt": "Which of these moves never misses in hail or snow?", "choices": ["Blizzard", "Thunder", "Fire Blast", "Focus Blast"], "answer": "Blizzard" },
+    { "id": "wx-015", "difficulty": 3, "prompt": "Which terrain gradually heals Pokémon that are on the ground?", "choices": ["Grassy Terrain", "Electric Terrain", "Misty Terrain", "Psychic Terrain"], "answer": "Grassy Terrain" },
+
+    { "id": "wx-016", "difficulty": 4, "prompt": "Which terrain halves the damage of Dragon-type moves against grounded Pokémon?", "choices": ["Misty Terrain", "Grassy Terrain", "Electric Terrain", "Psychic Terrain"], "answer": "Misty Terrain" },
+    { "id": "wx-017", "difficulty": 4, "prompt": "Which terrain stops grounded Pokémon from being hit by priority moves?", "choices": ["Psychic Terrain", "Misty Terrain", "Grassy Terrain", "Electric Terrain"], "answer": "Psychic Terrain" },
+    { "id": "wx-018", "difficulty": 4, "prompt": "Which Ability summons Grassy Terrain when its owner enters battle?", "choices": ["Grassy Surge", "Electric Surge", "Misty Surge", "Psychic Surge"], "answer": "Grassy Surge" },
+    { "id": "wx-019", "difficulty": 4, "prompt": "Which Guardian deity of Alola sets Psychic Terrain?", "choices": ["Tapu Lele", "Tapu Koko", "Tapu Bulu", "Tapu Fini"], "answer": "Tapu Lele" },
+    { "id": "wx-020", "difficulty": 4, "prompt": "Alolan Raichu's Ability Surge Surfer doubles its Speed on which terrain?", "choices": ["Electric Terrain", "Grassy Terrain", "Misty Terrain", "Psychic Terrain"], "answer": "Electric Terrain" },
+
+    { "id": "wx-021", "difficulty": 5, "prompt": "Which Ability starts a sandstorm when its owner is hit by a move?", "choices": ["Sand Spit", "Sand Stream", "Sand Force", "Sand Veil"], "answer": "Sand Spit" },
+    { "id": "wx-022", "difficulty": 5, "prompt": "Which Ability starts Grassy Terrain when its owner is hit by a move?", "choices": ["Seed Sower", "Grassy Surge", "Harvest", "Cotton Down"], "answer": "Seed Sower" },
+    { "id": "wx-023", "difficulty": 5, "prompt": "Which Ability summons heavy rain that fizzles out Fire-type moves?", "choices": ["Primordial Sea", "Drizzle", "Rain Dish", "Water Veil"], "answer": "Primordial Sea" },
+    { "id": "wx-024", "difficulty": 5, "prompt": "Which Ability summons extremely harsh sunlight that fizzles out Water-type moves?", "choices": ["Desolate Land", "Drought", "Solar Power", "Flower Gift"], "answer": "Desolate Land" },
+    { "id": "wx-025", "difficulty": 5, "prompt": "Which Ability of Miraidon summons Electric Terrain?", "choices": ["Hadron Engine", "Orichalcum Pulse", "Quark Drive", "Protosynthesis"], "answer": "Hadron Engine" }
+  ]
+}

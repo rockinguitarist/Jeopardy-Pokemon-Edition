@@ -1,0 +1,357 @@
+{
+  "id": "higher-or-lower",
+  "name": "Higher or Lower",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "hol-001",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has a base Special Attack higher than Dodrio (60)?",
+      "choices": [
+        "Gengar",
+        "Sudowoodo",
+        "Shuckle",
+        "Shedinja"
+      ],
+      "answer": "Gengar",
+      "explanation": "Gengar: 130. Sudowoodo: 30, Shuckle: 10, Shedinja: 30.",
+      "media": null
+    },
+    {
+      "id": "hol-002",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has a base Special Attack lower than Spinda (60)?",
+      "choices": [
+        "Smeargle",
+        "Latios",
+        "Moltres",
+        "Kyogre"
+      ],
+      "answer": "Smeargle",
+      "explanation": "Smeargle: 20. Latios: 130, Moltres: 125, Kyogre: 150.",
+      "media": null
+    },
+    {
+      "id": "hol-003",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon is heavier than Poliwrath (54 kg)?",
+      "choices": [
+        "Suicune",
+        "Lanturn",
+        "Ninetales",
+        "Delibird"
+      ],
+      "answer": "Suicune",
+      "explanation": "Suicune: 187 kg. Lanturn: 22.5 kg, Ninetales: 19.9 kg, Delibird: 16 kg.",
+      "media": null
+    },
+    {
+      "id": "hol-004",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon is shorter than Cacturne (1.3 m)?",
+      "choices": [
+        "Sableye",
+        "Rayquaza",
+        "Wailord",
+        "Ho-Oh"
+      ],
+      "answer": "Sableye",
+      "explanation": "Sableye: 0.5 m. Rayquaza: 7 m, Wailord: 14.5 m, Ho-Oh: 3.8 m.",
+      "media": null
+    },
+    {
+      "id": "hol-005",
+      "difficulty": 1,
+      "prompt": "Which of these Pokémon has a base Attack lower than Politoed (75)?",
+      "choices": [
+        "Smeargle",
+        "Rayquaza",
+        "Deoxys",
+        "Groudon"
+      ],
+      "answer": "Smeargle",
+      "explanation": "Smeargle: 20. Rayquaza: 150, Deoxys: 150, Groudon: 150.",
+      "media": null
+    },
+    {
+      "id": "hol-006",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon is lighter than Regice (175 kg)?",
+      "choices": [
+        "Tropius",
+        "Hariyama",
+        "Golem",
+        "Glalie"
+      ],
+      "answer": "Tropius",
+      "explanation": "Tropius: 100 kg. Hariyama: 253.8 kg, Golem: 300 kg, Glalie: 256.5 kg.",
+      "media": null
+    },
+    {
+      "id": "hol-007",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon is shorter than Whiscash (0.9 m)?",
+      "choices": [
+        "Chimecho",
+        "Xatu",
+        "Camerupt",
+        "Zapdos"
+      ],
+      "answer": "Chimecho",
+      "explanation": "Chimecho: 0.6 m. Xatu: 1.5 m, Camerupt: 1.9 m, Zapdos: 1.6 m.",
+      "media": null
+    },
+    {
+      "id": "hol-008",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon has a base Special Defense higher than Hitmontop (110)?",
+      "choices": [
+        "Regice",
+        "Shiftry",
+        "Kabutops",
+        "Weezing"
+      ],
+      "answer": "Regice",
+      "explanation": "Regice: 200. Shiftry: 60, Kabutops: 70, Weezing: 70.",
+      "media": null
+    },
+    {
+      "id": "hol-009",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon is taller than Sandslash (1 m)?",
+      "choices": [
+        "Skarmory",
+        "Dugtrio",
+        "Jirachi",
+        "Shuckle"
+      ],
+      "answer": "Skarmory",
+      "explanation": "Skarmory: 1.7 m. Dugtrio: 0.7 m, Jirachi: 0.3 m, Shuckle: 0.6 m.",
+      "media": null
+    },
+    {
+      "id": "hol-010",
+      "difficulty": 2,
+      "prompt": "Which of these Pokémon is lighter than Meganium (100.5 kg)?",
+      "choices": [
+        "Cradily",
+        "Walrein",
+        "Lapras",
+        "Gyarados"
+      ],
+      "answer": "Cradily",
+      "explanation": "Cradily: 60.4 kg. Walrein: 150.6 kg, Lapras: 220 kg, Gyarados: 235 kg.",
+      "media": null
+    },
+    {
+      "id": "hol-011",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has a base Special Defense higher than Bronzong (116)?",
+      "choices": [
+        "Goodra",
+        "Gholdengo",
+        "Primeape",
+        "Xerneas"
+      ],
+      "answer": "Goodra",
+      "explanation": "Goodra: 150. Gholdengo: 91, Primeape: 70, Xerneas: 98.",
+      "media": null
+    },
+    {
+      "id": "hol-012",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has a base Attack higher than Raboot (86)?",
+      "choices": [
+        "Archen",
+        "Drizzile",
+        "Eldegoss",
+        "Dottler"
+      ],
+      "answer": "Archen",
+      "explanation": "Archen: 112. Drizzile: 60, Eldegoss: 50, Dottler: 35.",
+      "media": null
+    },
+    {
+      "id": "hol-013",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has a base Special Defense lower than Miltank (70)?",
+      "choices": [
+        "Klawf",
+        "Shuckle",
+        "Cramorant",
+        "Iron Moth"
+      ],
+      "answer": "Klawf",
+      "explanation": "Klawf: 55. Shuckle: 230, Cramorant: 95, Iron Moth: 110.",
+      "media": null
+    },
+    {
+      "id": "hol-014",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon is shorter than Pidgeot (1.5 m)?",
+      "choices": [
+        "Lucario",
+        "Dratini",
+        "Reshiram",
+        "Raikou"
+      ],
+      "answer": "Lucario",
+      "explanation": "Lucario: 1.2 m. Dratini: 1.8 m, Reshiram: 3.2 m, Raikou: 1.9 m.",
+      "media": null
+    },
+    {
+      "id": "hol-015",
+      "difficulty": 3,
+      "prompt": "Which of these Pokémon has a base Special Defense lower than Blipbug (45)?",
+      "choices": [
+        "Timburr",
+        "Regice",
+        "Tropius",
+        "Granbull"
+      ],
+      "answer": "Timburr",
+      "explanation": "Timburr: 35. Regice: 200, Tropius: 87, Granbull: 60.",
+      "media": null
+    },
+    {
+      "id": "hol-016",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon is taller than Farfetch’d (0.8 m)?",
+      "choices": [
+        "Cranidos",
+        "Wingull",
+        "Flittle",
+        "Shelmet"
+      ],
+      "answer": "Cranidos",
+      "explanation": "Cranidos: 0.9 m. Wingull: 0.6 m, Flittle: 0.2 m, Shelmet: 0.4 m.",
+      "media": null
+    },
+    {
+      "id": "hol-017",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has a base Speed higher than Porygon2 (60)?",
+      "choices": [
+        "Hitmontop",
+        "Lickitung",
+        "Conkeldurr",
+        "Deino"
+      ],
+      "answer": "Hitmontop",
+      "explanation": "Hitmontop: 70. Lickitung: 30, Conkeldurr: 45, Deino: 38.",
+      "media": null
+    },
+    {
+      "id": "hol-018",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has a base Special Attack higher than Emboar (100)?",
+      "choices": [
+        "Goodra",
+        "Pinsir",
+        "Charjabug",
+        "Zangoose"
+      ],
+      "answer": "Goodra",
+      "explanation": "Goodra: 110. Pinsir: 55, Charjabug: 55, Zangoose: 60.",
+      "media": null
+    },
+    {
+      "id": "hol-019",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has a base Speed higher than Wo-Chien (70)?",
+      "choices": [
+        "Phione",
+        "Fidough",
+        "Banette",
+        "Dhelmise"
+      ],
+      "answer": "Phione",
+      "explanation": "Phione: 80. Fidough: 65, Banette: 65, Dhelmise: 40.",
+      "media": null
+    },
+    {
+      "id": "hol-020",
+      "difficulty": 4,
+      "prompt": "Which of these Pokémon has a base Defense higher than Scatterbug (40)?",
+      "choices": [
+        "Archen",
+        "Pawmi",
+        "Kadabra",
+        "Sentret"
+      ],
+      "answer": "Archen",
+      "explanation": "Archen: 45. Pawmi: 20, Kadabra: 30, Sentret: 34.",
+      "media": null
+    },
+    {
+      "id": "hol-021",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has a base HP higher than Arctozolt (90)?",
+      "choices": [
+        "Quagsire",
+        "Capsakid",
+        "Wugtrio",
+        "Naganadel"
+      ],
+      "answer": "Quagsire",
+      "explanation": "Quagsire: 95. Capsakid: 50, Wugtrio: 35, Naganadel: 73.",
+      "media": null
+    },
+    {
+      "id": "hol-022",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has a base Special Defense lower than Bibarel (60)?",
+      "choices": [
+        "Yanmega",
+        "Spiritomb",
+        "Sandy Shocks",
+        "Dugtrio"
+      ],
+      "answer": "Yanmega",
+      "explanation": "Yanmega: 56. Spiritomb: 108, Sandy Shocks: 85, Dugtrio: 70.",
+      "media": null
+    },
+    {
+      "id": "hol-023",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has a base HP higher than Sharpedo (70)?",
+      "choices": [
+        "Naganadel",
+        "Dragalge",
+        "Spearow",
+        "Clamperl"
+      ],
+      "answer": "Naganadel",
+      "explanation": "Naganadel: 73. Dragalge: 65, Spearow: 40, Clamperl: 35.",
+      "media": null
+    },
+    {
+      "id": "hol-024",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has a base Attack lower than Pawmot (115)?",
+      "choices": [
+        "Necrozma",
+        "Rillaboom",
+        "Gallade",
+        "Sneasler"
+      ],
+      "answer": "Necrozma",
+      "explanation": "Necrozma: 107. Rillaboom: 125, Gallade: 125, Sneasler: 130.",
+      "media": null
+    },
+    {
+      "id": "hol-025",
+      "difficulty": 5,
+      "prompt": "Which of these Pokémon has a base Speed lower than Magmortar (83)?",
+      "choices": [
+        "Arbok",
+        "Staraptor",
+        "Delphox",
+        "Drizzile"
+      ],
+      "answer": "Arbok",
+      "explanation": "Arbok: 80. Staraptor: 100, Delphox: 104, Drizzile: 90.",
+      "media": null
+    }
+  ]
+}

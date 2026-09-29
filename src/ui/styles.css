@@ -1,0 +1,228 @@
+:root {
+  --blue: #0b1f8f;
+  --blue-dark: #061266;
+  --gold: #ffcc00;
+  --ink: #fff;
+  --right: #1f9d55;
+  --wrong: #d64545;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  background: var(--blue-dark);
+  color: var(--ink);
+}
+button { font: inherit; cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.5; }
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+.screen { max-width: 900px; margin: 0 auto; padding: 24px; text-align: center; width: 100%; }
+.muted { opacity: 0.75; }
+.gold { color: var(--gold); }
+.neg { color: #ff8f8f; }
+
+.title h1 { font-size: 3.5rem; margin: 40px 0 0; color: var(--gold); letter-spacing: 2px; }
+.title h2 { margin: 0 0 16px; font-weight: 400; }
+.settings { margin: 32px auto 0; display: grid; gap: 10px; max-width: 360px; text-align: left; }
+.settings h3 { margin: 0; }
+.settings input[type='number'] { width: 70px; }
+
+button.big {
+  background: var(--gold); color: #222; border: 0; border-radius: 8px;
+  padding: 14px 32px; font-size: 1.25rem; font-weight: 700; margin: 16px 8px;
+}
+button.small {
+  background: transparent; color: var(--ink); border: 1px solid rgba(255,255,255,.5);
+  border-radius: 6px; padding: 6px 14px; margin: 4px;
+}
+
+.scoreboard {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 20px; background: #000a52; border-bottom: 2px solid var(--gold);
+}
+.scoreboard .round { color: var(--gold); font-weight: 700; }
+.player { margin-left: 16px; padding: 4px 10px; border-radius: 6px; }
+.player.active { background: rgba(255,204,0,.2); }
+
+.reveal { list-style: none; padding: 0; display: grid; gap: 8px; font-size: 1.3rem; }
+.reveal li { background: var(--blue); padding: 10px; border-radius: 6px; }
+
+.board {
+  display: grid; gap: 6px; padding: 12px; flex: 1; max-width: 1200px; width: 100%; margin: 0 auto;
+}
+.cat-name {
+  background: var(--blue); display: flex; align-items: center; justify-content: center;
+  text-align: center; padding: 14px 6px; font-weight: 700; text-transform: uppercase; min-height: 80px;
+}
+.cell {
+  background: var(--blue); color: var(--gold); border: 0; border-radius: 4px;
+  font-size: clamp(1.4rem, 3vw, 2.4rem); font-weight: 800; min-height: 90px;
+  text-shadow: 2px 2px 0 #000;
+}
+.cell:not(:disabled):hover { background: #1834c9; }
+.cell:disabled { opacity: 1; background: #06126a; }
+
+.question .q-heading { color: var(--gold); font-weight: 700; margin-bottom: 8px; }
+.prompt { font-size: 1.8rem; margin: 16px 0 24px; }
+.timer { font-size: 1.6rem; font-weight: 700; }
+.timer.low { color: #ff8f8f; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.choice {
+  background: var(--blue); color: var(--ink); border: 2px solid transparent; border-radius: 8px;
+  padding: 18px; font-size: 1.2rem;
+}
+.choice:not(:disabled):hover { border-color: var(--gold); }
+.choice:disabled { opacity: 1; }
+.choice.right { background: var(--right); }
+.choice.wrong { background: var(--wrong); }
+.verdict { font-size: 1.4rem; font-weight: 700; }
+.verdict.correct { color: #7dffa8; }
+.verdict.wrong { color: #ff8f8f; }
+.pass { margin-top: 20px; }
+
+.wager input { font-size: 1.6rem; width: 160px; text-align: center; padding: 6px; }
+.final-cat { font-size: 2.4rem; font-weight: 800; color: var(--gold); }
+.final-score { font-size: 1.6rem; }
+.media { max-width: 240px; }
+
+@media (max-width: 600px) {
+  .choices { grid-template-columns: 1fr; }
+}
+
+/* ---------- Polish ---------- */
+
+/* Screens ease in. */
+.screen { animation: rise 0.35s ease-out both; }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Board reveal: category names drop in, then the tiles flip in one by one. */
+.drop-in { animation: drop 0.5s ease-out both; }
+@keyframes drop {
+  from { opacity: 0; transform: translateY(-24px); }
+  to { opacity: 1; transform: none; }
+}
+.flip-in { animation: flip 0.45s ease-out both; }
+@keyframes flip {
+  from { opacity: 0; transform: perspective(500px) rotateX(-90deg); }
+  to { opacity: 1; transform: none; }
+}
+.cell { transition: background 0.15s, transform 0.12s; }
+.cell:not(:disabled):hover { transform: scale(1.04); }
+.cell:not(:disabled):active { transform: scale(0.97); }
+button.big, button.small { transition: transform 0.12s, filter 0.12s; }
+button.big:not(:disabled):hover { transform: translateY(-2px); filter: brightness(1.08); }
+button.big:not(:disabled):active { transform: translateY(0); }
+
+/* Daily Double title pulses in gold. */
+.dd-title {
+  font-size: 3.2rem; margin: 30px 0 10px;
+  background: linear-gradient(90deg, #ffcc00, #fff6b0, #ffcc00);
+  background-size: 200% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: zoom 0.6s ease-out both, shimmer 2s linear infinite;
+}
+@keyframes zoom { from { transform: scale(0.4); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+/* Answer choices slide in; the reveal highlights the right one and shakes a wrong pick. */
+.choice { animation: rise 0.3s ease-out both; position: relative; }
+.choice kbd, button.pass kbd {
+  display: inline-block; min-width: 1.5em; margin-right: 10px; padding: 1px 6px;
+  border-radius: 4px; background: rgba(255,255,255,.15); font-size: 0.8em; font-family: inherit;
+}
+.choice.right { animation: glow 0.9s ease-out both; }
+.choice.wrong { animation: shake 0.45s ease-out both; }
+@keyframes glow {
+  0% { box-shadow: 0 0 0 0 rgba(125, 255, 168, .9); transform: scale(1); }
+  40% { box-shadow: 0 0 0 14px rgba(125, 255, 168, 0); transform: scale(1.04); }
+  100% { box-shadow: none; transform: none; }
+}
+@keyframes shake {
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+  100% { transform: none; }
+}
+.verdict { animation: zoom 0.35s ease-out both; }
+
+/* Score changes flash. */
+.score { display: inline-block; transition: color 0.2s; }
+.score.up { color: #7dffa8; animation: bump 0.5s ease-out; }
+.score.down { color: #ff8f8f; animation: bump 0.5s ease-out; }
+@keyframes bump { 40% { transform: scale(1.25); } }
+button.icon { background: transparent; border: 0; font-size: 1.2rem; margin-left: 14px; padding: 2px 6px; }
+
+/* Timer bar drains over the whole time limit. */
+.timer-wrap { max-width: 500px; margin: 0 auto 8px; }
+.timer-bar { height: 8px; background: rgba(255,255,255,.15); border-radius: 4px; overflow: hidden; }
+.timer-bar span {
+  display: block; height: 100%; background: var(--gold); transform-origin: left;
+  animation: drain linear forwards;
+}
+@keyframes drain {
+  0% { transform: scaleX(1); background: var(--gold); }
+  70% { background: var(--gold); }
+  100% { transform: scaleX(0); background: var(--wrong); }
+}
+.timer.low { animation: bump 0.5s ease-out infinite; }
+
+/* Sprites are small pixel art. A silhouette is revealed when the question is answered. */
+.sprite { width: 180px; height: 180px; image-rendering: pixelated; object-fit: contain; }
+.sprite.silhouette { filter: brightness(0); }
+.sprite:not(.silhouette) { transition: filter 0.6s ease-out; }
+.sprite.reveal { animation: zoom 0.4s ease-out both; }
+audio { margin: 6px 0 14px; }
+
+/* Leaderboard and confetti. */
+.leaderboard { margin: 18px auto 8px; border-collapse: collapse; min-width: 260px; }
+.leaderboard caption { color: var(--gold); font-weight: 700; padding-bottom: 6px; }
+.leaderboard td { padding: 4px 14px; }
+.leaderboard tr.you { background: rgba(255, 204, 0, .2); font-weight: 700; }
+.big-note { font-size: 1.6rem; animation: zoom 0.5s ease-out both; }
+.confetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 10; }
+.confetti span {
+  position: absolute; top: -20px; width: 10px; height: 16px; opacity: 0;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  0% { opacity: 1; translate: 0 0; rotate: 0deg; }
+  100% { opacity: 1; translate: 40px 105vh; rotate: 720deg; }
+}
+
+kbd { font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- Multiplayer ---------- */
+.players-setup { margin: 18px auto 6px; max-width: 420px; }
+.players-setup h3 { margin: 0 0 8px; }
+.segmented { display: inline-flex; border: 1px solid rgba(255,255,255,.5); border-radius: 8px; overflow: hidden; }
+.segmented button { background: transparent; color: var(--ink); border: 0; padding: 8px 20px; font-size: 1.1rem; }
+.segmented button.on { background: var(--gold); color: #222; font-weight: 700; }
+.names { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 6px; }
+.names input { padding: 8px; font-size: 1rem; text-align: center; border-radius: 6px; border: 1px solid rgba(255,255,255,.4); background: #000a52; color: var(--ink); }
+.rule { display: block; margin-top: 8px; }
+.rule select { font: inherit; padding: 4px; }
+.small-note { font-size: 0.85rem; margin: 6px 0 0; }
+.scoreboard .players { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px; }
+.turn-banner { text-align: center; margin: 10px 0 0; font-size: 1.15rem; color: var(--gold); animation: rise 0.3s ease-out both; }
+.gate-name { font-size: 3rem; font-weight: 800; margin: 24px 0 4px; }
+.reveal-table { margin: 18px auto; border-collapse: collapse; min-width: 420px; }
+.reveal-table th { color: var(--gold); text-align: left; padding: 6px 14px; }
+.reveal-table td { padding: 8px 14px; text-align: left; }
+.reveal-table tr.correct td:nth-child(4) { color: #7dffa8; }
+.reveal-table tr.wrong td:nth-child(4), .reveal-table tr.pass td:nth-child(4) { color: #ff8f8f; }
+
+/* ---------- Steals ---------- */
+.steal-banner {
+  margin: 4px auto 10px; padding: 8px 14px; max-width: 560px; border-radius: 8px;
+  background: rgba(255, 204, 0, .18); border: 1px solid var(--gold); color: var(--gold);
+  animation: zoom 0.35s ease-out both;
+}
+.choice.eliminated { opacity: 0.35; text-decoration: line-through; }
+.attempt-log { list-style: none; padding: 0; margin: 6px 0 12px; opacity: 0.85; }
+.attempt-log li { padding: 2px 0; }

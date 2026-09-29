@@ -1,0 +1,332 @@
+{
+  "id": "poke-balls",
+  "name": "Poké Balls",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "ball-001",
+      "difficulty": 1,
+      "prompt": "What does the Master Ball do?",
+      "choices": [
+        "Catches a wild Pokémon every time.",
+        "Tries to catch a wild Pokémon.  Success rate is 5× for Ultra Beasts and 0.1× for all other Pokémon.",
+        "Tries to catch a wild Pokémon in the Great Marsh or Safari Zone.  Success rate is 1.5×.",
+        "Success rate based off of fraction target Pokémon is of user’s Pokémon. Made from Red Apricorn."
+      ],
+      "answer": "Catches a wild Pokémon every time.",
+      "media": null
+    },
+    {
+      "id": "ball-002",
+      "difficulty": 1,
+      "prompt": "Which Poké Ball does this describe? \"Tries to catch a wild Pokémon.  Success rate is 2×.\"",
+      "choices": [
+        "Ultra Ball",
+        "Level Ball",
+        "Net Ball",
+        "Fast Ball"
+      ],
+      "answer": "Ultra Ball",
+      "media": null
+    },
+    {
+      "id": "ball-003",
+      "difficulty": 1,
+      "prompt": "Which Poké Ball does this describe? \"Catches a wild Pokémon every time.\"",
+      "choices": [
+        "Master Ball",
+        "Friend Ball",
+        "Love Ball",
+        "Park Ball"
+      ],
+      "answer": "Master Ball",
+      "media": null
+    },
+    {
+      "id": "ball-004",
+      "difficulty": 1,
+      "prompt": "Which Poké Ball does this describe? \"Tries to catch a wild Pokémon.  Success rate is 1.5×.\"",
+      "choices": [
+        "Great Ball",
+        "Safari Ball",
+        "Ultra Ball",
+        "Heal Ball"
+      ],
+      "answer": "Great Ball",
+      "media": null
+    },
+    {
+      "id": "ball-005",
+      "difficulty": 1,
+      "prompt": "What does the Ultra Ball do?",
+      "choices": [
+        "Tries to catch a wild Pokémon.  Success rate is 2×.",
+        "Catches Pokémon found in the Dream World.",
+        "Tries to catch a wild Pokémon.  Caught Pokémon are immediately healed.",
+        "Tries to catch a wild Pokémon.  Success rate is 3.5× at night and in caves."
+      ],
+      "answer": "Tries to catch a wild Pokémon.  Success rate is 2×.",
+      "media": null
+    },
+    {
+      "id": "ball-006",
+      "difficulty": 2,
+      "prompt": "Which Poké Ball does this describe? \"Tries to catch a wild Pokémon.  Success rate is 3.9× for level 1 Pokémon, and drops steadily to 1× at level 30.\"",
+      "choices": [
+        "Nest Ball",
+        "Friend Ball",
+        "Moon Ball",
+        "Timer Ball"
+      ],
+      "answer": "Nest Ball",
+      "media": null
+    },
+    {
+      "id": "ball-007",
+      "difficulty": 2,
+      "prompt": "What does the Net Ball do?",
+      "choices": [
+        "Tries to catch a wild Pokémon.  Success rate is 3× for water and bug Pokémon.",
+        "Tries to catch a wild Pokémon.  Success rate is 5× for Ultra Beasts and 0.1× for all other Pokémon.",
+        "Tries to catch a wild Pokémon in the Great Marsh or Safari Zone.  Success rate is 1.5×.",
+        "Tries to catch a wild Pokémon. Success rate is 3.5× when underwater, fishing, or surfing."
+      ],
+      "answer": "Tries to catch a wild Pokémon.  Success rate is 3× for water and bug Pokémon.",
+      "media": null
+    },
+    {
+      "id": "ball-008",
+      "difficulty": 2,
+      "prompt": "What does the Safari Ball do?",
+      "choices": [
+        "Tries to catch a wild Pokémon in the Great Marsh or Safari Zone.  Success rate is 1.5×.",
+        "Tries to catch a wild Pokémon.  Success rate is 1.5×.",
+        "Tries to catch a wild Pokémon.  Caught Pokémon are immediately healed.",
+        "Tries to catch a wild Pokémon. Success rate increases by 0.1× (Gen V: 0.3×) every turn, to a max of 4×."
+      ],
+      "answer": "Tries to catch a wild Pokémon in the Great Marsh or Safari Zone.  Success rate is 1.5×.",
+      "media": null
+    },
+    {
+      "id": "ball-009",
+      "difficulty": 2,
+      "prompt": "What does the Luxury Ball do?",
+      "choices": [
+        "Tries to catch a wild Pokémon.  Caught Pokémon start with 200 happiness.",
+        "Tries to catch a wild Pokémon.  Success rate is 5× for Ultra Beasts and 0.1× for all other Pokémon.",
+        "Tries to catch a wild Pokémon.  Success rate is 3.5× at night and in caves.",
+        "4× effectiveness on familes of Pokémon with a Moon Stone evolution. Made from Ylw Apricorn."
+      ],
+      "answer": "Tries to catch a wild Pokémon.  Caught Pokémon start with 200 happiness.",
+      "media": null
+    },
+    {
+      "id": "ball-010",
+      "difficulty": 2,
+      "prompt": "Which Poké Ball does this describe? \"Tries to catch a wild Pokémon.  Success rate is 3× for water and bug Pokémon.\"",
+      "choices": [
+        "Net Ball",
+        "Moon Ball",
+        "Timer Ball",
+        "Ultra Ball"
+      ],
+      "answer": "Net Ball",
+      "media": null
+    },
+    {
+      "id": "ball-011",
+      "difficulty": 3,
+      "prompt": "What does the Dusk Ball do?",
+      "choices": [
+        "Tries to catch a wild Pokémon.  Success rate is 3.5× at night and in caves.",
+        "3× effectiveness while fishing. Made from Blu Apricorn.",
+        "8× effectiveness on opposite sex, same species targets of the Active Pokémon. Made from Pnk Apricorn.",
+        "Tries to catch a wild Pokémon.  Success rate is 3.9× for level 1 Pokémon, and drops steadily to 1× at level 30."
+      ],
+      "answer": "Tries to catch a wild Pokémon.  Success rate is 3.5× at night and in caves.",
+      "media": null
+    },
+    {
+      "id": "ball-012",
+      "difficulty": 3,
+      "prompt": "Which Poké Ball does this describe? \"Tries to catch a wild Pokémon. Success rate is 4× (Gen V: 5×), but only on the first turn.\"",
+      "choices": [
+        "Quick Ball",
+        "Park Ball",
+        "Love Ball",
+        "Ultra Ball"
+      ],
+      "answer": "Quick Ball",
+      "media": null
+    },
+    {
+      "id": "ball-013",
+      "difficulty": 3,
+      "prompt": "What does the Quick Ball do?",
+      "choices": [
+        "Tries to catch a wild Pokémon. Success rate is 4× (Gen V: 5×), but only on the first turn.",
+        "Tries to catch a wild Pokémon.  Success rate is 3.9× for level 1 Pokémon, and drops steadily to 1× at level 30.",
+        "Tries to catch a wild Pokémon.  Success rate is 3× for water and bug Pokémon.",
+        "Tries to catch a wild Pokémon.  Success rate is 1.5×."
+      ],
+      "answer": "Tries to catch a wild Pokémon. Success rate is 4× (Gen V: 5×), but only on the first turn.",
+      "media": null
+    },
+    {
+      "id": "ball-014",
+      "difficulty": 3,
+      "prompt": "Which Poké Ball does this describe? \"4× effectiveness on familes of Pokémon with a Moon Stone evolution. Made from Ylw Apricorn.\"",
+      "choices": [
+        "Moon Ball",
+        "Fast Ball",
+        "Luxury Ball",
+        "Heal Ball"
+      ],
+      "answer": "Moon Ball",
+      "media": null
+    },
+    {
+      "id": "ball-015",
+      "difficulty": 3,
+      "prompt": "Which Poké Ball does this describe? \"Tries to catch a wild Pokémon.  Success rate is 3.5× at night and in caves.\"",
+      "choices": [
+        "Dusk Ball",
+        "Great Ball",
+        "Beast Ball",
+        "Heavy Ball"
+      ],
+      "answer": "Dusk Ball",
+      "media": null
+    },
+    {
+      "id": "ball-016",
+      "difficulty": 4,
+      "prompt": "What does the Sport Ball do?",
+      "choices": [
+        "Tries to catch a Pokémon in the Bug-Catching contest in National Park. (Gen II: Park Ball)",
+        "Tries to catch a wild Pokémon.  Success rate is 2×.",
+        "Tries to catch a wild Pokémon. Success rate increases by 0.1× (Gen V: 0.3×) every turn, to a max of 4×.",
+        "Tries to catch a wild Pokémon.  Success rate is 3.5× at night and in caves."
+      ],
+      "answer": "Tries to catch a Pokémon in the Bug-Catching contest in National Park. (Gen II: Park Ball)",
+      "media": null
+    },
+    {
+      "id": "ball-017",
+      "difficulty": 4,
+      "prompt": "What does the Friend Ball do?",
+      "choices": [
+        "Caught Pokémon start with 200 happiness. Made from Grn Apricorn.",
+        "Catches a wild Pokémon every time.",
+        "Tries to catch a wild Pokémon.  Success rate is 1.5×.",
+        "Tries to catch a wild Pokémon.  Success rate is 2×."
+      ],
+      "answer": "Caught Pokémon start with 200 happiness. Made from Grn Apricorn.",
+      "media": null
+    },
+    {
+      "id": "ball-018",
+      "difficulty": 4,
+      "prompt": "Which Poké Ball does this describe? \"Caught Pokémon start with 200 happiness. Made from Grn Apricorn.\"",
+      "choices": [
+        "Friend Ball",
+        "Moon Ball",
+        "Heal Ball",
+        "Ultra Ball"
+      ],
+      "answer": "Friend Ball",
+      "media": null
+    },
+    {
+      "id": "ball-019",
+      "difficulty": 4,
+      "prompt": "Which Poké Ball does this describe? \"8× effectiveness on opposite sex, same species targets of the Active Pokémon. Made from Pnk Apricorn.\"",
+      "choices": [
+        "Love Ball",
+        "Fast Ball",
+        "Repeat Ball",
+        "Beast Ball"
+      ],
+      "answer": "Love Ball",
+      "media": null
+    },
+    {
+      "id": "ball-020",
+      "difficulty": 4,
+      "prompt": "Which Poké Ball does this describe? \"4× effectiveness on Pokémon with 100 or greater base speed. (Gen II: Roaming or Fleeing Pokémon). Made from Wht Apricorn.\"",
+      "choices": [
+        "Fast Ball",
+        "Moon Ball",
+        "Heavy Ball",
+        "Friend Ball"
+      ],
+      "answer": "Fast Ball",
+      "media": null
+    },
+    {
+      "id": "ball-021",
+      "difficulty": 5,
+      "prompt": "What does the Beast Ball do?",
+      "choices": [
+        "Tries to catch a wild Pokémon.  Success rate is 5× for Ultra Beasts and 0.1× for all other Pokémon.",
+        "Tries to catch a wild Pokémon.  Success rate is 3× for previously-caught Pokémon.",
+        "Caught Pokémon start with 200 happiness. Made from Grn Apricorn.",
+        "Tries to catch a wild Pokémon. Success rate is 4× (Gen V: 5×), but only on the first turn."
+      ],
+      "answer": "Tries to catch a wild Pokémon.  Success rate is 5× for Ultra Beasts and 0.1× for all other Pokémon.",
+      "media": null
+    },
+    {
+      "id": "ball-022",
+      "difficulty": 5,
+      "prompt": "Which Poké Ball does this describe? \"Tries to catch a wild Pokémon.  Success rate is 5× for Ultra Beasts and 0.1× for all other Pokémon.\"",
+      "choices": [
+        "Beast Ball",
+        "Great Ball",
+        "Dream Ball",
+        "Luxury Ball"
+      ],
+      "answer": "Beast Ball",
+      "media": null
+    },
+    {
+      "id": "ball-023",
+      "difficulty": 5,
+      "prompt": "What does the Park Ball do?",
+      "choices": [
+        "Catches Pokémon in the Pal Park every time.",
+        "Tries to catch a wild Pokémon.  Caught Pokémon start with 200 happiness.",
+        "Tries to catch a wild Pokémon.  Caught Pokémon are immediately healed.",
+        "Tries to catch a wild Pokémon.  Success rate is 3.9× for level 1 Pokémon, and drops steadily to 1× at level 30."
+      ],
+      "answer": "Catches Pokémon in the Pal Park every time.",
+      "media": null
+    },
+    {
+      "id": "ball-024",
+      "difficulty": 5,
+      "prompt": "What does the Dream Ball do?",
+      "choices": [
+        "Catches Pokémon found in the Dream World.",
+        "Tries to catch a wild Pokémon.  Caught Pokémon start with 200 happiness.",
+        "Tries to catch a wild Pokémon.  Success rate is 3× for water and bug Pokémon.",
+        "Tries to catch a wild Pokémon.  Success rate is 5× for Ultra Beasts and 0.1× for all other Pokémon."
+      ],
+      "answer": "Catches Pokémon found in the Dream World.",
+      "media": null
+    },
+    {
+      "id": "ball-025",
+      "difficulty": 5,
+      "prompt": "Which Poké Ball does this describe? \"Catches Pokémon in the Pal Park every time.\"",
+      "choices": [
+        "Park Ball",
+        "Beast Ball",
+        "Safari Ball",
+        "Level Ball"
+      ],
+      "answer": "Park Ball",
+      "media": null
+    }
+  ]
+}

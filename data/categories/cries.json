@@ -1,0 +1,407 @@
+{
+  "id": "cries",
+  "name": "Cries",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "cry-001",
+      "difficulty": 1,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Persian",
+        "Venomoth",
+        "Dewgong",
+        "Machamp"
+      ],
+      "answer": "Persian",
+      "media": {
+        "type": "audio",
+        "src": "cries/53.ogg"
+      }
+    },
+    {
+      "id": "cry-002",
+      "difficulty": 1,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Hitmonlee",
+        "Kabutops",
+        "Electrode",
+        "Golem"
+      ],
+      "answer": "Hitmonlee",
+      "media": {
+        "type": "audio",
+        "src": "cries/106.ogg"
+      }
+    },
+    {
+      "id": "cry-003",
+      "difficulty": 1,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Vaporeon",
+        "Mew",
+        "Nidoking",
+        "Rapidash"
+      ],
+      "answer": "Vaporeon",
+      "media": {
+        "type": "audio",
+        "src": "cries/134.ogg"
+      }
+    },
+    {
+      "id": "cry-004",
+      "difficulty": 1,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Butterfree",
+        "Beedrill",
+        "Moltres",
+        "Victreebel"
+      ],
+      "answer": "Butterfree",
+      "media": {
+        "type": "audio",
+        "src": "cries/12.ogg"
+      }
+    },
+    {
+      "id": "cry-005",
+      "difficulty": 1,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Electrode",
+        "Marowak",
+        "Gengar",
+        "Butterfree"
+      ],
+      "answer": "Electrode",
+      "media": {
+        "type": "audio",
+        "src": "cries/101.ogg"
+      }
+    },
+    {
+      "id": "cry-006",
+      "difficulty": 2,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Solrock",
+        "Lunatone",
+        "Armaldo",
+        "Regirock"
+      ],
+      "answer": "Solrock",
+      "media": {
+        "type": "audio",
+        "src": "cries/338.ogg"
+      }
+    },
+    {
+      "id": "cry-007",
+      "difficulty": 2,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Breloom",
+        "Shiftry",
+        "Tropius",
+        "Cacturne"
+      ],
+      "answer": "Breloom",
+      "media": {
+        "type": "audio",
+        "src": "cries/286.ogg"
+      }
+    },
+    {
+      "id": "cry-008",
+      "difficulty": 2,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Jirachi",
+        "Metagross",
+        "Registeel",
+        "Aggron"
+      ],
+      "answer": "Jirachi",
+      "media": {
+        "type": "audio",
+        "src": "cries/385.ogg"
+      }
+    },
+    {
+      "id": "cry-009",
+      "difficulty": 2,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Sunflora",
+        "Jumpluff",
+        "Meganium",
+        "Bayleef"
+      ],
+      "answer": "Sunflora",
+      "media": {
+        "type": "audio",
+        "src": "cries/192.ogg"
+      }
+    },
+    {
+      "id": "cry-010",
+      "difficulty": 2,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Kingdra",
+        "Politoed",
+        "Mantine",
+        "Slowking"
+      ],
+      "answer": "Kingdra",
+      "media": {
+        "type": "audio",
+        "src": "cries/230.ogg"
+      }
+    },
+    {
+      "id": "cry-011",
+      "difficulty": 3,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Giratina",
+        "Drifblim",
+        "Dusknoir",
+        "Mismagius"
+      ],
+      "answer": "Giratina",
+      "media": {
+        "type": "audio",
+        "src": "cries/487.ogg"
+      }
+    },
+    {
+      "id": "cry-012",
+      "difficulty": 3,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Emolga",
+        "Eelektross",
+        "Pachirisu",
+        "Minun"
+      ],
+      "answer": "Emolga",
+      "media": {
+        "type": "audio",
+        "src": "cries/587.ogg"
+      }
+    },
+    {
+      "id": "cry-013",
+      "difficulty": 3,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Leavanny",
+        "Accelgor",
+        "Galvantula",
+        "Scolipede"
+      ],
+      "answer": "Leavanny",
+      "media": {
+        "type": "audio",
+        "src": "cries/542.ogg"
+      }
+    },
+    {
+      "id": "cry-014",
+      "difficulty": 3,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Ambipom",
+        "Porygon-Z",
+        "Purugly",
+        "Staraptor"
+      ],
+      "answer": "Ambipom",
+      "media": {
+        "type": "audio",
+        "src": "cries/424.ogg"
+      }
+    },
+    {
+      "id": "cry-015",
+      "difficulty": 3,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Liepard",
+        "Scrafty",
+        "Zweilous",
+        "Bisharp"
+      ],
+      "answer": "Liepard",
+      "media": {
+        "type": "audio",
+        "src": "cries/510.ogg"
+      }
+    },
+    {
+      "id": "cry-016",
+      "difficulty": 4,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Marshadow",
+        "Crabominable",
+        "Passimian",
+        "Iron Hands"
+      ],
+      "answer": "Marshadow",
+      "media": {
+        "type": "audio",
+        "src": "cries/802.ogg"
+      }
+    },
+    {
+      "id": "cry-017",
+      "difficulty": 4,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Palossand",
+        "Mimikyu",
+        "Dhelmise",
+        "Sandygast"
+      ],
+      "answer": "Palossand",
+      "media": {
+        "type": "audio",
+        "src": "cries/770.ogg"
+      }
+    },
+    {
+      "id": "cry-018",
+      "difficulty": 4,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Hoopa",
+        "Meowstic",
+        "Victini",
+        "Uxie"
+      ],
+      "answer": "Hoopa",
+      "media": {
+        "type": "audio",
+        "src": "cries/720.ogg"
+      }
+    },
+    {
+      "id": "cry-019",
+      "difficulty": 4,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Trevenant",
+        "Gourgeist",
+        "Spiritomb",
+        "Cofagrigus"
+      ],
+      "answer": "Trevenant",
+      "media": {
+        "type": "audio",
+        "src": "cries/709.ogg"
+      }
+    },
+    {
+      "id": "cry-020",
+      "difficulty": 4,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Toxapex",
+        "Salazzle",
+        "Naganadel",
+        "Skuntank"
+      ],
+      "answer": "Toxapex",
+      "media": {
+        "type": "audio",
+        "src": "cries/748.ogg"
+      }
+    },
+    {
+      "id": "cry-021",
+      "difficulty": 5,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Lokix",
+        "Rabsca",
+        "Spidops",
+        "Slither Wing"
+      ],
+      "answer": "Lokix",
+      "media": {
+        "type": "audio",
+        "src": "cries/920.ogg"
+      }
+    },
+    {
+      "id": "cry-022",
+      "difficulty": 5,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Annihilape",
+        "Iron Hands",
+        "Koraidon",
+        "Sneasler"
+      ],
+      "answer": "Annihilape",
+      "media": {
+        "type": "audio",
+        "src": "cries/979.ogg"
+      }
+    },
+    {
+      "id": "cry-023",
+      "difficulty": 5,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Farigiraf",
+        "Maushold",
+        "Oinkologne",
+        "Dudunsparce"
+      ],
+      "answer": "Farigiraf",
+      "media": {
+        "type": "audio",
+        "src": "cries/981.ogg"
+      }
+    },
+    {
+      "id": "cry-024",
+      "difficulty": 5,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Toxtricity",
+        "Dracozolt",
+        "Arctozolt",
+        "Morpeko"
+      ],
+      "answer": "Toxtricity",
+      "media": {
+        "type": "audio",
+        "src": "cries/849.ogg"
+      }
+    },
+    {
+      "id": "cry-025",
+      "difficulty": 5,
+      "prompt": "Whose cry is this?",
+      "choices": [
+        "Impidimp",
+        "Nickit",
+        "Morgrem",
+        "Grimmsnarl"
+      ],
+      "answer": "Impidimp",
+      "media": {
+        "type": "audio",
+        "src": "cries/859.ogg"
+      }
+    }
+  ]
+}

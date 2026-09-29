@@ -1,0 +1,332 @@
+{
+  "id": "evolution-methods",
+  "name": "Evolution Methods",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "evom-001",
+      "difficulty": 1,
+      "prompt": "How does Charmeleon evolve into Charizard?",
+      "choices": [
+        "Level 36",
+        "Level 24",
+        "Level 12",
+        "Level 60"
+      ],
+      "answer": "Level 36",
+      "media": null
+    },
+    {
+      "id": "evom-002",
+      "difficulty": 1,
+      "prompt": "How does Jigglypuff evolve into Wigglytuff?",
+      "choices": [
+        "Moon Stone",
+        "Leaf Stone",
+        "Shiny Stone",
+        "Water Stone"
+      ],
+      "answer": "Moon Stone",
+      "media": null
+    },
+    {
+      "id": "evom-003",
+      "difficulty": 1,
+      "prompt": "How does Pidgeotto evolve into Pidgeot?",
+      "choices": [
+        "Level 36",
+        "Level 60",
+        "Level 48",
+        "Level 12"
+      ],
+      "answer": "Level 36",
+      "media": null
+    },
+    {
+      "id": "evom-004",
+      "difficulty": 1,
+      "prompt": "How does Drowzee evolve into Hypno?",
+      "choices": [
+        "Level 26",
+        "Level 14",
+        "Level 62",
+        "Level 50"
+      ],
+      "answer": "Level 26",
+      "media": null
+    },
+    {
+      "id": "evom-005",
+      "difficulty": 1,
+      "prompt": "How does Oddish evolve into Gloom?",
+      "choices": [
+        "Level 21",
+        "Level 33",
+        "Level 57",
+        "Level 9"
+      ],
+      "answer": "Level 21",
+      "media": null
+    },
+    {
+      "id": "evom-006",
+      "difficulty": 2,
+      "prompt": "How does Surskit evolve into Masquerain?",
+      "choices": [
+        "Level 22",
+        "Level 46",
+        "Level 6",
+        "Level 38"
+      ],
+      "answer": "Level 22",
+      "media": null
+    },
+    {
+      "id": "evom-007",
+      "difficulty": 2,
+      "prompt": "How does Marshtomp evolve into Swampert?",
+      "choices": [
+        "Level 36",
+        "Level 12",
+        "Level 52",
+        "Level 60"
+      ],
+      "answer": "Level 36",
+      "media": null
+    },
+    {
+      "id": "evom-008",
+      "difficulty": 2,
+      "prompt": "How does Treecko evolve into Grovyle?",
+      "choices": [
+        "Level 16",
+        "Level 32",
+        "Level 24",
+        "Level 40"
+      ],
+      "answer": "Level 16",
+      "media": null
+    },
+    {
+      "id": "evom-009",
+      "difficulty": 2,
+      "prompt": "How does Hoppip evolve into Skiploom?",
+      "choices": [
+        "Level 18",
+        "Level 34",
+        "Level 10",
+        "Level 42"
+      ],
+      "answer": "Level 18",
+      "media": null
+    },
+    {
+      "id": "evom-010",
+      "difficulty": 2,
+      "prompt": "How does Natu evolve into Xatu?",
+      "choices": [
+        "Level 25",
+        "Level 49",
+        "Level 9",
+        "Level 1"
+      ],
+      "answer": "Level 25",
+      "media": null
+    },
+    {
+      "id": "evom-011",
+      "difficulty": 3,
+      "prompt": "How does Frogadier evolve into Greninja?",
+      "choices": [
+        "Level 36",
+        "Level 26",
+        "Level 31",
+        "Level 21"
+      ],
+      "answer": "Level 36",
+      "media": null
+    },
+    {
+      "id": "evom-012",
+      "difficulty": 3,
+      "prompt": "How does Gothorita evolve into Gothitelle?",
+      "choices": [
+        "Level 41",
+        "Level 26",
+        "Level 31",
+        "Level 56"
+      ],
+      "answer": "Level 41",
+      "media": null
+    },
+    {
+      "id": "evom-013",
+      "difficulty": 3,
+      "prompt": "How does Combee evolve into Vespiquen?",
+      "choices": [
+        "Level 21",
+        "Level 36",
+        "Level 6",
+        "Level 31"
+      ],
+      "answer": "Level 21",
+      "media": null
+    },
+    {
+      "id": "evom-014",
+      "difficulty": 3,
+      "prompt": "How does Drifloon evolve into Drifblim?",
+      "choices": [
+        "Level 28",
+        "Level 33",
+        "Level 13",
+        "Level 18"
+      ],
+      "answer": "Level 28",
+      "media": null
+    },
+    {
+      "id": "evom-015",
+      "difficulty": 3,
+      "prompt": "How does Gothita evolve into Gothorita?",
+      "choices": [
+        "Level 32",
+        "Level 47",
+        "Level 27",
+        "Level 37"
+      ],
+      "answer": "Level 32",
+      "media": null
+    },
+    {
+      "id": "evom-016",
+      "difficulty": 4,
+      "prompt": "How does Drizzile evolve into Inteleon?",
+      "choices": [
+        "Level 35",
+        "Level 29",
+        "Level 44",
+        "Level 26"
+      ],
+      "answer": "Level 35",
+      "media": null
+    },
+    {
+      "id": "evom-017",
+      "difficulty": 4,
+      "prompt": "How does Nickit evolve into Thievul?",
+      "choices": [
+        "Level 18",
+        "Level 12",
+        "Level 24",
+        "Level 21"
+      ],
+      "answer": "Level 18",
+      "media": null
+    },
+    {
+      "id": "evom-018",
+      "difficulty": 4,
+      "prompt": "How does Carkol evolve into Coalossal?",
+      "choices": [
+        "Level 34",
+        "Level 25",
+        "Level 40",
+        "Level 37"
+      ],
+      "answer": "Level 34",
+      "media": null
+    },
+    {
+      "id": "evom-019",
+      "difficulty": 4,
+      "prompt": "How does Cosmoem evolve into Lunala?",
+      "choices": [
+        "Level 53",
+        "Level 56",
+        "Level 44",
+        "Level 62"
+      ],
+      "answer": "Level 53",
+      "media": null
+    },
+    {
+      "id": "evom-020",
+      "difficulty": 4,
+      "prompt": "How does Torracat evolve into Incineroar?",
+      "choices": [
+        "Level 34",
+        "Level 31",
+        "Level 25",
+        "Level 37"
+      ],
+      "answer": "Level 34",
+      "media": null
+    },
+    {
+      "id": "evom-021",
+      "difficulty": 5,
+      "prompt": "How does Girafarig evolve into Farigiraf?",
+      "choices": [
+        "Level up knowing Twin Beam",
+        "Level up knowing Double Hit",
+        "Level up knowing Dragon Cheer",
+        "Level up knowing Rollout"
+      ],
+      "answer": "Level up knowing Twin Beam",
+      "media": null
+    },
+    {
+      "id": "evom-022",
+      "difficulty": 5,
+      "prompt": "How does Dipplin evolve into Hydrapple?",
+      "choices": [
+        "Level up knowing Dragon Cheer",
+        "Level up knowing Ancient Power",
+        "Level up knowing Rollout",
+        "Level up knowing Twin Beam"
+      ],
+      "answer": "Level up knowing Dragon Cheer",
+      "media": null
+    },
+    {
+      "id": "evom-023",
+      "difficulty": 5,
+      "prompt": "How does Steenee evolve into Tsareena?",
+      "choices": [
+        "Level up knowing Stomp",
+        "Level up knowing Double Hit",
+        "Level up knowing Mimic",
+        "Level up knowing Ancient Power"
+      ],
+      "answer": "Level up knowing Stomp",
+      "media": null
+    },
+    {
+      "id": "evom-024",
+      "difficulty": 5,
+      "prompt": "How does Lickitung evolve into Lickilicky?",
+      "choices": [
+        "Level up knowing Rollout",
+        "Level up knowing Dragon Pulse",
+        "Level up knowing Ancient Power",
+        "Level up knowing Stomp"
+      ],
+      "answer": "Level up knowing Rollout",
+      "media": null
+    },
+    {
+      "id": "evom-025",
+      "difficulty": 5,
+      "prompt": "How does Yanma evolve into Yanmega?",
+      "choices": [
+        "Level up knowing Ancient Power",
+        "Level up knowing Mimic",
+        "Level up knowing Dragon Cheer",
+        "Level up knowing Dragon Pulse"
+      ],
+      "answer": "Level up knowing Ancient Power",
+      "media": null
+    }
+  ]
+}

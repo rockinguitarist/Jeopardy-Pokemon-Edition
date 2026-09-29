@@ -1,0 +1,357 @@
+{
+  "id": "pokedex-numbers",
+  "name": "Pokédex Numbers",
+  "finalEligible": true,
+  "questions": [
+    {
+      "id": "dexno-001",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is National Pokédex #038?",
+      "choices": [
+        "Ninetales",
+        "Kabutops",
+        "Raichu",
+        "Rapidash"
+      ],
+      "answer": "Ninetales",
+      "explanation": "Ninetales is #038, from Generation 1.",
+      "media": null
+    },
+    {
+      "id": "dexno-002",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is National Pokédex #094?",
+      "choices": [
+        "Gengar",
+        "Ditto",
+        "Mew",
+        "Venusaur"
+      ],
+      "answer": "Gengar",
+      "explanation": "Gengar is #094, from Generation 1.",
+      "media": null
+    },
+    {
+      "id": "dexno-003",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is National Pokédex #142?",
+      "choices": [
+        "Aerodactyl",
+        "Seaking",
+        "Electrode",
+        "Cloyster"
+      ],
+      "answer": "Aerodactyl",
+      "explanation": "Aerodactyl is #142, from Generation 1.",
+      "media": null
+    },
+    {
+      "id": "dexno-004",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is National Pokédex #091?",
+      "choices": [
+        "Cloyster",
+        "Dodrio",
+        "Kangaskhan",
+        "Persian"
+      ],
+      "answer": "Cloyster",
+      "explanation": "Cloyster is #091, from Generation 1.",
+      "media": null
+    },
+    {
+      "id": "dexno-005",
+      "difficulty": 1,
+      "prompt": "Which Pokémon is National Pokédex #031?",
+      "choices": [
+        "Nidoqueen",
+        "Mewtwo",
+        "Muk",
+        "Golem"
+      ],
+      "answer": "Nidoqueen",
+      "explanation": "Nidoqueen is #031, from Generation 1.",
+      "media": null
+    },
+    {
+      "id": "dexno-006",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is National Pokédex #243?",
+      "choices": [
+        "Raikou",
+        "Beautifly",
+        "Minun",
+        "Chimecho"
+      ],
+      "answer": "Raikou",
+      "explanation": "Raikou is #243, from Generation 2.",
+      "media": null
+    },
+    {
+      "id": "dexno-007",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is National Pokédex #254?",
+      "choices": [
+        "Sceptile",
+        "Zangoose",
+        "Houndoom",
+        "Luvdisc"
+      ],
+      "answer": "Sceptile",
+      "explanation": "Sceptile is #254, from Generation 3.",
+      "media": null
+    },
+    {
+      "id": "dexno-008",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is National Pokédex #368?",
+      "choices": [
+        "Gorebyss",
+        "Scizor",
+        "Regice",
+        "Illumise"
+      ],
+      "answer": "Gorebyss",
+      "explanation": "Gorebyss is #368, from Generation 3.",
+      "media": null
+    },
+    {
+      "id": "dexno-009",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is National Pokédex #230?",
+      "choices": [
+        "Kingdra",
+        "Donphan",
+        "Armaldo",
+        "Sceptile"
+      ],
+      "answer": "Kingdra",
+      "explanation": "Kingdra is #230, from Generation 2.",
+      "media": null
+    },
+    {
+      "id": "dexno-010",
+      "difficulty": 2,
+      "prompt": "Which Pokémon is National Pokédex #272?",
+      "choices": [
+        "Ludicolo",
+        "Groudon",
+        "Jumpluff",
+        "Swalot"
+      ],
+      "answer": "Ludicolo",
+      "explanation": "Ludicolo is #272, from Generation 3.",
+      "media": null
+    },
+    {
+      "id": "dexno-011",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is National Pokédex #474?",
+      "choices": [
+        "Porygon-Z",
+        "Dusknoir",
+        "Froslass",
+        "Togekiss"
+      ],
+      "answer": "Porygon-Z",
+      "explanation": "Porygon-Z is #474, from Generation 4.",
+      "media": null
+    },
+    {
+      "id": "dexno-012",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is National Pokédex #445?",
+      "choices": [
+        "Garchomp",
+        "Gabite",
+        "Riolu",
+        "Hippowdon"
+      ],
+      "answer": "Garchomp",
+      "explanation": "Garchomp is #445, from Generation 4.",
+      "media": null
+    },
+    {
+      "id": "dexno-013",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is National Pokédex #400?",
+      "choices": [
+        "Bibarel",
+        "Luxray",
+        "Staraptor",
+        "Bidoof"
+      ],
+      "answer": "Bibarel",
+      "explanation": "Bibarel is #400, from Generation 4.",
+      "media": null
+    },
+    {
+      "id": "dexno-014",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is National Pokédex #477?",
+      "choices": [
+        "Dusknoir",
+        "Probopass",
+        "Mamoswine",
+        "Glaceon"
+      ],
+      "answer": "Dusknoir",
+      "explanation": "Dusknoir is #477, from Generation 4.",
+      "media": null
+    },
+    {
+      "id": "dexno-015",
+      "difficulty": 3,
+      "prompt": "Which Pokémon is National Pokédex #637?",
+      "choices": [
+        "Volcarona",
+        "Zweilous",
+        "Virizion",
+        "Hydreigon"
+      ],
+      "answer": "Volcarona",
+      "explanation": "Volcarona is #637, from Generation 5.",
+      "media": null
+    },
+    {
+      "id": "dexno-016",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is National Pokédex #785?",
+      "choices": [
+        "Tapu Koko",
+        "Tapu Fini",
+        "Jangmo-o",
+        "Kommo-o"
+      ],
+      "answer": "Tapu Koko",
+      "explanation": "Tapu Koko is #785, from Generation 7.",
+      "media": null
+    },
+    {
+      "id": "dexno-017",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is National Pokédex #711?",
+      "choices": [
+        "Gourgeist",
+        "Phantump",
+        "Noivern",
+        "Klefki"
+      ],
+      "answer": "Gourgeist",
+      "explanation": "Gourgeist is #711, from Generation 6.",
+      "media": null
+    },
+    {
+      "id": "dexno-018",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is National Pokédex #775?",
+      "choices": [
+        "Komala",
+        "Minior",
+        "Togedemaru",
+        "Mimikyu"
+      ],
+      "answer": "Komala",
+      "explanation": "Komala is #775, from Generation 7.",
+      "media": null
+    },
+    {
+      "id": "dexno-019",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is National Pokédex #660?",
+      "choices": [
+        "Diggersby",
+        "Frogadier",
+        "Fletchling",
+        "Fletchinder"
+      ],
+      "answer": "Diggersby",
+      "explanation": "Diggersby is #660, from Generation 6.",
+      "media": null
+    },
+    {
+      "id": "dexno-020",
+      "difficulty": 4,
+      "prompt": "Which Pokémon is National Pokédex #766?",
+      "choices": [
+        "Passimian",
+        "Wimpod",
+        "Oranguru",
+        "Golisopod"
+      ],
+      "answer": "Passimian",
+      "explanation": "Passimian is #766, from Generation 7.",
+      "media": null
+    },
+    {
+      "id": "dexno-021",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is National Pokédex #903?",
+      "choices": [
+        "Sneasler",
+        "Basculegion",
+        "Enamorus",
+        "Overqwil"
+      ],
+      "answer": "Sneasler",
+      "explanation": "Sneasler is #903, from Generation 8.",
+      "media": null
+    },
+    {
+      "id": "dexno-022",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is National Pokédex #872?",
+      "choices": [
+        "Snom",
+        "Pincurchin",
+        "Falinks",
+        "Stonjourner"
+      ],
+      "answer": "Snom",
+      "explanation": "Snom is #872, from Generation 8.",
+      "media": null
+    },
+    {
+      "id": "dexno-023",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is National Pokédex #1021?",
+      "choices": [
+        "Raging Bolt",
+        "Iron Crown",
+        "Iron Boulder",
+        "Hydrapple"
+      ],
+      "answer": "Raging Bolt",
+      "explanation": "Raging Bolt is #1021, from Generation 9.",
+      "media": null
+    },
+    {
+      "id": "dexno-024",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is National Pokédex #987?",
+      "choices": [
+        "Flutter Mane",
+        "Scream Tail",
+        "Slither Wing",
+        "Brute Bonnet"
+      ],
+      "answer": "Flutter Mane",
+      "explanation": "Flutter Mane is #987, from Generation 9.",
+      "media": null
+    },
+    {
+      "id": "dexno-025",
+      "difficulty": 5,
+      "prompt": "Which Pokémon is National Pokédex #1024?",
+      "choices": [
+        "Terapagos",
+        "Iron Boulder",
+        "Iron Crown",
+        "Pecharunt"
+      ],
+      "answer": "Terapagos",
+      "explanation": "Terapagos is #1024, from Generation 9.",
+      "media": null
+    }
+  ]
+}

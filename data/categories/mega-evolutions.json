@@ -1,0 +1,36 @@
+{
+  "id": "mega-evolutions",
+  "name": "Mega Evolutions",
+  "finalEligible": false,
+  "questions": [
+    { "id": "mega-001", "difficulty": 1, "prompt": "Which region introduced Mega Evolution?", "choices": ["Kalos", "Alola", "Galar", "Hoenn"], "answer": "Kalos" },
+    { "id": "mega-002", "difficulty": 1, "prompt": "What are Mega Charizard X's types?", "choices": ["Fire/Dragon", "Fire/Flying", "Fire/Fighting", "Fire/Dark"], "answer": "Fire/Dragon" },
+    { "id": "mega-003", "difficulty": 1, "prompt": "Which of these Pokémon has two different Mega Evolutions?", "choices": ["Charizard", "Venusaur", "Blastoise", "Gengar"], "answer": "Charizard", "explanation": "Charizard and Mewtwo each have an X and a Y form." },
+    { "id": "mega-004", "difficulty": 1, "prompt": "Along with a Mega Stone, which item is needed to Mega Evolve?", "choices": ["A Key Stone", "A Z-Crystal", "A Dynamax Band", "A Tera Orb"], "answer": "A Key Stone" },
+    { "id": "mega-005", "difficulty": 1, "prompt": "What does Mega Blastoise gain on its back?", "choices": ["An extra large cannon", "Wings", "A second shell", "Spikes"], "answer": "An extra large cannon" },
+
+    { "id": "mega-006", "difficulty": 2, "prompt": "Which move must Rayquaza know to Mega Evolve without a Mega Stone?", "choices": ["Dragon Ascent", "Dragon Pulse", "Outrage", "Dragon Dance"], "answer": "Dragon Ascent" },
+    { "id": "mega-007", "difficulty": 2, "prompt": "What are Mega Charizard Y's types?", "choices": ["Fire/Flying", "Fire/Dragon", "Fire/Steel", "Dragon/Flying"], "answer": "Fire/Flying" },
+    { "id": "mega-008", "difficulty": 2, "prompt": "What are Mega Gyarados's types?", "choices": ["Water/Dark", "Water/Dragon", "Water/Flying", "Dark/Flying"], "answer": "Water/Dark" },
+    { "id": "mega-009", "difficulty": 2, "prompt": "Which of these Pokémon becomes a Bug/Flying type when it Mega Evolves?", "choices": ["Pinsir", "Scizor", "Heracross", "Beedrill"], "answer": "Pinsir" },
+    { "id": "mega-010", "difficulty": 2, "prompt": "What are Mega Mewtwo X's types?", "choices": ["Psychic/Fighting", "Psychic/Dark", "Psychic/Steel", "Psychic/Fairy"], "answer": "Psychic/Fighting" },
+
+    { "id": "mega-011", "difficulty": 3, "prompt": "Which Ability does Mega Salamence have?", "choices": ["Aerilate", "Pixilate", "Refrigerate", "Galvanize"], "answer": "Aerilate" },
+    { "id": "mega-012", "difficulty": 3, "prompt": "Which Ability does Mega Kangaskhan have?", "choices": ["Parental Bond", "Serene Grace", "Sheer Force", "Multiscale"], "answer": "Parental Bond" },
+    { "id": "mega-013", "difficulty": 3, "prompt": "Which Ability does Mega Gardevoir have?", "choices": ["Pixilate", "Aerilate", "Magic Bounce", "Trace"], "answer": "Pixilate" },
+    { "id": "mega-014", "difficulty": 3, "prompt": "Which Ability does Mega Blaziken have?", "choices": ["Speed Boost", "Blaze", "Iron Fist", "Moxie"], "answer": "Speed Boost" },
+    { "id": "mega-015", "difficulty": 3, "prompt": "Which Ability does Mega Lucario have?", "choices": ["Adaptability", "Steadfast", "Inner Focus", "Justified"], "answer": "Adaptability" },
+
+    { "id": "mega-016", "difficulty": 4, "prompt": "Which Ability does Mega Mawile have?", "choices": ["Huge Power", "Pure Power", "Intimidate", "Sheer Force"], "answer": "Huge Power" },
+    { "id": "mega-017", "difficulty": 4, "prompt": "Which Ability does Mega Metagross have?", "choices": ["Tough Claws", "Iron Fist", "Clear Body", "Light Metal"], "answer": "Tough Claws" },
+    { "id": "mega-018", "difficulty": 4, "prompt": "Which Ability does Mega Absol have?", "choices": ["Magic Bounce", "Pressure", "Super Luck", "Justified"], "answer": "Magic Bounce" },
+    { "id": "mega-019", "difficulty": 4, "prompt": "Which type does Aggron lose when it Mega Evolves?", "choices": ["Rock", "Steel", "Ground", "Fighting"], "answer": "Rock", "explanation": "Mega Aggron is a pure Steel type." },
+    { "id": "mega-020", "difficulty": 4, "prompt": "Which Ability does Mega Heracross have?", "choices": ["Skill Link", "Guts", "Swarm", "Moxie"], "answer": "Skill Link" },
+
+    { "id": "mega-021", "difficulty": 5, "prompt": "Which Ability does Mega Camerupt have?", "choices": ["Sheer Force", "Solid Rock", "Magma Armor", "Sand Force"], "answer": "Sheer Force" },
+    { "id": "mega-022", "difficulty": 5, "prompt": "Which Ability does Mega Pidgeot have?", "choices": ["No Guard", "Keen Eye", "Tangled Feet", "Big Pecks"], "answer": "No Guard" },
+    { "id": "mega-023", "difficulty": 5, "prompt": "Which Ability does Mega Scizor have?", "choices": ["Technician", "Swarm", "Light Metal", "Skill Link"], "answer": "Technician" },
+    { "id": "mega-024", "difficulty": 5, "prompt": "Which Ability does Mega Manectric have?", "choices": ["Intimidate", "Static", "Lightning Rod", "Minus"], "answer": "Intimidate" },
+    { "id": "mega-025", "difficulty": 5, "prompt": "Which Ability does Mega Sharpedo have?", "choices": ["Strong Jaw", "Rough Skin", "Speed Boost", "Swift Swim"], "answer": "Strong Jaw" }
+  ]
+}

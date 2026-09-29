@@ -1,0 +1,36 @@
+{
+  "id": "name-origins",
+  "name": "Name Origins",
+  "finalEligible": true,
+  "questions": [
+    { "id": "name-001", "difficulty": 1, "prompt": "The word \"Pokémon\" is short for which two words?", "choices": ["Pocket Monsters", "Power Monsters", "Poké Monsters", "Portable Monsters"], "answer": "Pocket Monsters", "explanation": "In Japan the series is called Pocket Monsters." },
+    { "id": "name-002", "difficulty": 1, "prompt": "Charizard's name blends \"char\" with which word?", "choices": ["Lizard", "Wizard", "Gizzard", "Blizzard"], "answer": "Lizard" },
+    { "id": "name-003", "difficulty": 1, "prompt": "Squirtle's name combines \"squirt\" with which animal?", "choices": ["Turtle", "Tortoise", "Terrapin", "Toad"], "answer": "Turtle" },
+    { "id": "name-004", "difficulty": 1, "prompt": "Snorlax's name blends \"snore\" with which word?", "choices": ["Relax", "Lax", "Relapse", "Release"], "answer": "Relax" },
+    { "id": "name-005", "difficulty": 1, "prompt": "In the name Pikachu, \"chu\" imitates what sound?", "choices": ["A mouse's squeak", "Thunder", "A ringing bell", "A cat's purr"], "answer": "A mouse's squeak", "explanation": "\"Pika\" is the Japanese sound for a spark or flash." },
+
+    { "id": "name-006", "difficulty": 2, "prompt": "Magikarp's name blends \"magic\" with which fish?", "choices": ["Carp", "Cod", "Bass", "Perch"], "answer": "Carp" },
+    { "id": "name-007", "difficulty": 2, "prompt": "Charmander's name blends \"char\" with which animal?", "choices": ["Salamander", "Newt", "Gecko", "Iguana"], "answer": "Salamander" },
+    { "id": "name-008", "difficulty": 2, "prompt": "Ekans is which word spelled backwards?", "choices": ["Snake", "Snail", "Skunk", "Shrew"], "answer": "Snake" },
+    { "id": "name-009", "difficulty": 2, "prompt": "Arbok is which word spelled backwards?", "choices": ["Kobra", "Basilisk", "Anaconda", "Viper"], "answer": "Kobra", "explanation": "\"Kobra\" is a spelling of cobra." },
+    { "id": "name-010", "difficulty": 2, "prompt": "Machamp's name blends \"macho\" with which word?", "choices": ["Champ", "Chimp", "Camp", "Chump"], "answer": "Champ" },
+
+    { "id": "name-011", "difficulty": 3, "prompt": "Onix's name is a play on which stone?", "choices": ["Onyx", "Opal", "Obsidian", "Olivine"], "answer": "Onyx" },
+    { "id": "name-012", "difficulty": 3, "prompt": "Abra and Kadabra together are named after which magic word?", "choices": ["Abracadabra", "Hocus pocus", "Open sesame", "Shazam"], "answer": "Abracadabra" },
+    { "id": "name-013", "difficulty": 3, "prompt": "Lunatone's name starts with the Latin word \"luna\". What does it mean?", "choices": ["Moon", "Star", "Stone", "Night"], "answer": "Moon" },
+    { "id": "name-014", "difficulty": 3, "prompt": "Ursaring's name starts with the Latin word \"ursa\". What does it mean?", "choices": ["Bear", "Wolf", "Lion", "Boar"], "answer": "Bear" },
+    { "id": "name-015", "difficulty": 3, "prompt": "The \"Esp\" in Espeon stands for what?", "choices": ["Extrasensory perception", "Electric static pulse", "Elemental spirit power", "Ethereal sight projection"], "answer": "Extrasensory perception" },
+
+    { "id": "name-016", "difficulty": 4, "prompt": "Hitmonlee and Hitmonchan are named after which two martial arts stars?", "choices": ["Bruce Lee and Jackie Chan", "Jet Li and Jackie Chan", "Bruce Lee and Chuck Norris", "Jet Li and Bruce Lee"], "answer": "Bruce Lee and Jackie Chan" },
+    { "id": "name-017", "difficulty": 4, "prompt": "Umbreon's name comes from the Latin word \"umbra\". What does it mean?", "choices": ["Shadow", "Moon", "Night", "Dusk"], "answer": "Shadow" },
+    { "id": "name-018", "difficulty": 4, "prompt": "Glaceon's name starts with \"glace\", the French word for what?", "choices": ["Ice", "Glass", "Snow", "Frost"], "answer": "Ice" },
+    { "id": "name-019", "difficulty": 4, "prompt": "Gengar's name comes from which German word for a ghostly double?", "choices": ["Doppelgänger", "Poltergeist", "Wanderer", "Schatten"], "answer": "Doppelgänger" },
+    { "id": "name-020", "difficulty": 4, "prompt": "Vulpix's name comes from the Latin \"vulpes\". What does it mean?", "choices": ["Fox", "Vulture", "Wolf", "Weasel"], "answer": "Fox" },
+
+    { "id": "name-021", "difficulty": 5, "prompt": "Ho-Oh's name comes from the Japanese name for which mythical bird?", "choices": ["The Hōō, a Japanese phoenix", "The Yatagarasu", "The Garuda", "The Thunderbird"], "answer": "The Hōō, a Japanese phoenix" },
+    { "id": "name-022", "difficulty": 5, "prompt": "Eevee's name is said to come from the letters \"E.V.\", short for which word?", "choices": ["Evolution", "Evasion", "Everything", "Evergreen"], "answer": "Evolution" },
+    { "id": "name-023", "difficulty": 5, "prompt": "Kangaskhan's name combines \"kangaroo\" with which historical ruler?", "choices": ["Genghis Khan", "Attila the Hun", "Alexander the Great", "Napoleon"], "answer": "Genghis Khan" },
+    { "id": "name-024", "difficulty": 5, "prompt": "Empoleon's name combines \"emperor\" with which historical figure?", "choices": ["Napoleon", "Charlemagne", "Louis XIV", "Julius Caesar"], "answer": "Napoleon" },
+    { "id": "name-025", "difficulty": 5, "prompt": "Deoxys is named after which molecule?", "choices": ["DNA (deoxyribonucleic acid)", "ATP", "Hemoglobin", "Chlorophyll"], "answer": "DNA (deoxyribonucleic acid)" }
+  ]
+}

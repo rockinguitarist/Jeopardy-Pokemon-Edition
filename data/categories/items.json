@@ -1,0 +1,332 @@
+{
+  "id": "items",
+  "name": "Items",
+  "finalEligible": false,
+  "questions": [
+    {
+      "id": "item-001",
+      "difficulty": 1,
+      "prompt": "Which item does this describe? \"Restores 50 HP, but lowers happiness.\"",
+      "choices": [
+        "Energy Powder",
+        "Full Restore",
+        "Fresh Water",
+        "Hyper Potion"
+      ],
+      "answer": "Energy Powder",
+      "media": null
+    },
+    {
+      "id": "item-002",
+      "difficulty": 1,
+      "prompt": "Which item does this describe? \"Revives with half HP.\"",
+      "choices": [
+        "Revive",
+        "Max Revive",
+        "Sacred Ash",
+        "Revival Herb"
+      ],
+      "answer": "Revive",
+      "media": null
+    },
+    {
+      "id": "item-003",
+      "difficulty": 1,
+      "prompt": "Which item does this describe? \"Evolves a Lampent into Chandelure, a Misdreavus into Mismagius, or a Murkrow into Honchkrow.\"",
+      "choices": [
+        "Dusk Stone",
+        "Ice Stone",
+        "Thunder Stone",
+        "Moon Stone"
+      ],
+      "answer": "Dusk Stone",
+      "media": null
+    },
+    {
+      "id": "item-004",
+      "difficulty": 1,
+      "prompt": "Which item does this describe? \"Revives all fainted Pokémon with full HP.\"",
+      "choices": [
+        "Sacred Ash",
+        "Revival Herb",
+        "Revive",
+        "Max Revive"
+      ],
+      "answer": "Sacred Ash",
+      "media": null
+    },
+    {
+      "id": "item-005",
+      "difficulty": 1,
+      "prompt": "Which item does this describe? \"Restores 20 HP.\"",
+      "choices": [
+        "Berry Juice",
+        "Super Potion",
+        "Max Potion",
+        "Hyper Potion"
+      ],
+      "answer": "Berry Juice",
+      "media": null
+    },
+    {
+      "id": "item-006",
+      "difficulty": 2,
+      "prompt": "Which item does this describe? \"Held: Increases the holder’s evasion by 1/9 (11 1/9%).\"",
+      "choices": [
+        "Bright Powder",
+        "Expert Belt",
+        "Grip Claw",
+        "Leftovers"
+      ],
+      "answer": "Bright Powder",
+      "media": null
+    },
+    {
+      "id": "item-007",
+      "difficulty": 2,
+      "prompt": "Which item does this describe? \"Held: Both turns of a two-turn charge move happen at once. Consumed upon use.\"",
+      "choices": [
+        "Power Herb",
+        "Damp Rock",
+        "Psychic Seed",
+        "Expert Belt"
+      ],
+      "answer": "Power Herb",
+      "media": null
+    },
+    {
+      "id": "item-008",
+      "difficulty": 2,
+      "prompt": "Which item does this describe? \"Held: Holder has 0.5× weight.\"",
+      "choices": [
+        "Float Stone",
+        "Focus Band",
+        "Razor Fang",
+        "Metronome"
+      ],
+      "answer": "Float Stone",
+      "media": null
+    },
+    {
+      "id": "item-009",
+      "difficulty": 2,
+      "prompt": "Which item does this describe? \"Raises Attack effort and happiness.\"",
+      "choices": [
+        "Protein",
+        "Resist Feather",
+        "Zinc",
+        "HP Up"
+      ],
+      "answer": "Protein",
+      "media": null
+    },
+    {
+      "id": "item-010",
+      "difficulty": 2,
+      "prompt": "Which item does this describe? \"Held: If the holder is hit by a damaging Ice move, raises its Attack by one stage.\"",
+      "choices": [
+        "Snowball",
+        "Protective Pads",
+        "Luminous Moss",
+        "Quick Claw"
+      ],
+      "answer": "Snowball",
+      "media": null
+    },
+    {
+      "id": "item-011",
+      "difficulty": 3,
+      "prompt": "Which item does this describe? \"Held: Consumed at 1/4 max HP to boost accuracy of next move by 20%. (Gen IV: Perfect accuracy)\"",
+      "choices": [
+        "Micle Berry",
+        "Apicot Berry",
+        "Lansat Berry",
+        "Custap Berry"
+      ],
+      "answer": "Micle Berry",
+      "media": null
+    },
+    {
+      "id": "item-012",
+      "difficulty": 3,
+      "prompt": "Which item does this describe? \"Held: Psychic-Type moves from holder do 20% more damage. Breeding: Mr. Mime begets a Mime Jr. Egg.\"",
+      "choices": [
+        "Odd Incense",
+        "Poison Barb",
+        "Silver Powder",
+        "Black Glasses"
+      ],
+      "answer": "Odd Incense",
+      "media": null
+    },
+    {
+      "id": "item-013",
+      "difficulty": 3,
+      "prompt": "Which item does this describe? \"Held: Increases Attack by 50%, but restricts the holder to only one move.\"",
+      "choices": [
+        "Choice Band",
+        "Choice Scarf",
+        "Choice Specs",
+        "Sky Plate"
+      ],
+      "answer": "Choice Band",
+      "media": null
+    },
+    {
+      "id": "item-014",
+      "difficulty": 3,
+      "prompt": "Which item does this describe? \"Held: Half the experience from a battle is split between Pokémon holding this item.\"",
+      "choices": [
+        "Exp. Share",
+        "Luck Incense",
+        "Cleanse Tag",
+        "Pure Incense"
+      ],
+      "answer": "Exp. Share",
+      "media": null
+    },
+    {
+      "id": "item-015",
+      "difficulty": 3,
+      "prompt": "Which item does this describe? \"Prevents wild encounters of level lower than your party’s lead Pokémon.\"",
+      "choices": [
+        "Cleanse Tag",
+        "Pure Incense",
+        "Amulet Coin",
+        "Everstone"
+      ],
+      "answer": "Cleanse Tag",
+      "media": null
+    },
+    {
+      "id": "item-016",
+      "difficulty": 4,
+      "prompt": "Which item does this describe? \"Drops HP Effort Values by 10 and raises happiness.\"",
+      "choices": [
+        "Pomeg Berry",
+        "Kelpsy Berry",
+        "Grepa Berry",
+        "Hondew Berry"
+      ],
+      "answer": "Pomeg Berry",
+      "media": null
+    },
+    {
+      "id": "item-017",
+      "difficulty": 4,
+      "prompt": "Which item does this describe? \"Doubles Clamperl’s Special Defense. Traded on a Clamperl: Holder evolves into Gorebyss.\"",
+      "choices": [
+        "Deep Sea Scale",
+        "Lustrous Orb",
+        "Douse Drive",
+        "Light Ball"
+      ],
+      "answer": "Deep Sea Scale",
+      "media": null
+    },
+    {
+      "id": "item-018",
+      "difficulty": 4,
+      "prompt": "Which item does this describe? \"Held: Consumed when struck by a super-effective Ground-type attack to halve the damage.\"",
+      "choices": [
+        "Shuca Berry",
+        "Roseli Berry",
+        "Tanga Berry",
+        "Yache Berry"
+      ],
+      "answer": "Shuca Berry",
+      "media": null
+    },
+    {
+      "id": "item-019",
+      "difficulty": 4,
+      "prompt": "Which item does this describe? \"Held: Ice-Type moves from holder do 20% more damage. Changes Arceus’s and Judgment’s type to Ice.\"",
+      "choices": [
+        "Icicle Plate",
+        "Insect Plate",
+        "Flame Plate",
+        "Draco Plate"
+      ],
+      "answer": "Icicle Plate",
+      "media": null
+    },
+    {
+      "id": "item-020",
+      "difficulty": 4,
+      "prompt": "Which item does this describe? \"Held: Grass-Type moves from holder do 20% more damage. Changes Arceus’s and Judgment’s type to Grass.\"",
+      "choices": [
+        "Meadow Plate",
+        "Earth Plate",
+        "Draco Plate",
+        "Mind Plate"
+      ],
+      "answer": "Meadow Plate",
+      "media": null
+    },
+    {
+      "id": "item-021",
+      "difficulty": 5,
+      "prompt": "Which item does this describe? \"Held: When the holder uses a damaging Dark-type move, the move has 1.5× power and this item is consumed.\"",
+      "choices": [
+        "Dark Gem",
+        "Fairy Gem",
+        "Electric Gem",
+        "Ghost Gem"
+      ],
+      "answer": "Dark Gem",
+      "media": null
+    },
+    {
+      "id": "item-022",
+      "difficulty": 5,
+      "prompt": "Which item does this describe? \"Held: When the holder uses a damaging Fighting-type move, the move has 1.5× power and this item is consumed.\"",
+      "choices": [
+        "Fighting Gem",
+        "Poison Gem",
+        "Bug Gem",
+        "Steel Gem"
+      ],
+      "answer": "Fighting Gem",
+      "media": null
+    },
+    {
+      "id": "item-023",
+      "difficulty": 5,
+      "prompt": "Which item does this describe? \"Traded on a Spritzee: Holder evolves into Aromatisse.\"",
+      "choices": [
+        "Sachet",
+        "Protector",
+        "Linking Cord",
+        "Electirizer"
+      ],
+      "answer": "Sachet",
+      "media": null
+    },
+    {
+      "id": "item-024",
+      "difficulty": 5,
+      "prompt": "Which item does this describe? \"Traded on a Seadra: Holder evolves into Kingdra.\"",
+      "choices": [
+        "Dragon Scale",
+        "Magmarizer",
+        "Linking Cord",
+        "Electirizer"
+      ],
+      "answer": "Dragon Scale",
+      "media": null
+    },
+    {
+      "id": "item-025",
+      "difficulty": 5,
+      "prompt": "Which item does this describe? \"Held: When the holder uses a damaging Rock-type move, the move has 1.5× power and this item is consumed.\"",
+      "choices": [
+        "Rock Gem",
+        "Flying Gem",
+        "Bug Gem",
+        "Fire Gem"
+      ],
+      "answer": "Rock Gem",
+      "media": null
+    }
+  ]
+}

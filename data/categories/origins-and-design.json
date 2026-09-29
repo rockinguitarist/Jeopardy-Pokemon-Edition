@@ -1,0 +1,36 @@
+{
+  "id": "origins-and-design",
+  "name": "Origins and Design",
+  "finalEligible": true,
+  "questions": [
+    { "id": "design-001", "difficulty": 1, "prompt": "Charizard is based on which mythical creature?", "choices": ["A dragon", "A phoenix", "A griffin", "A sphinx"], "answer": "A dragon" },
+    { "id": "design-002", "difficulty": 1, "prompt": "What does Alakazam hold in its hands?", "choices": ["Spoons", "Wands", "Cards", "Orbs"], "answer": "Spoons" },
+    { "id": "design-003", "difficulty": 1, "prompt": "Ninetales is inspired by which Japanese spirit?", "choices": ["Kitsune, the fox spirit", "Tengu, the mountain goblin", "Kappa, the river imp", "Oni, the ogre"], "answer": "Kitsune, the fox spirit" },
+    { "id": "design-004", "difficulty": 1, "prompt": "According to its Pokédex entries, Cubone wears the skull of its late what?", "choices": ["Mother", "Father", "Sibling", "Trainer"], "answer": "Mother" },
+    { "id": "design-005", "difficulty": 1, "prompt": "Mimikyu disguises itself as which Pokémon?", "choices": ["Pikachu", "Eevee", "Jigglypuff", "Togepi"], "answer": "Pikachu" },
+
+    { "id": "design-006", "difficulty": 2, "prompt": "What does Farfetch'd carry?", "choices": ["A leek", "A carrot", "A sword", "A feather"], "answer": "A leek" },
+    { "id": "design-007", "difficulty": 2, "prompt": "Magikarp and Gyarados echo a Chinese legend of a carp climbing what to become a dragon?", "choices": ["A waterfall", "A mountain", "A pagoda", "A rainbow"], "answer": "A waterfall" },
+    { "id": "design-008", "difficulty": 2, "prompt": "Lapras resembles which legendary lake creature?", "choices": ["The Loch Ness Monster", "The Jersey Devil", "Mothman", "The Chupacabra"], "answer": "The Loch Ness Monster" },
+    { "id": "design-009", "difficulty": 2, "prompt": "Zapdos is inspired by which mythical bird?", "choices": ["The Thunderbird", "The Roc", "The Garuda", "The Simurgh"], "answer": "The Thunderbird" },
+    { "id": "design-010", "difficulty": 2, "prompt": "Throh's outfit is based on which martial art?", "choices": ["Judo", "Karate", "Kendo", "Aikido"], "answer": "Judo" },
+
+    { "id": "design-011", "difficulty": 3, "prompt": "Deoxys' design is inspired by which molecule?", "choices": ["DNA", "RNA", "ATP", "Hemoglobin"], "answer": "DNA" },
+    { "id": "design-012", "difficulty": 3, "prompt": "Meltan's design is based on which object?", "choices": ["A hex nut", "A screw", "A gear", "A washer"], "answer": "A hex nut" },
+    { "id": "design-013", "difficulty": 3, "prompt": "Sawk's outfit is based on which martial art?", "choices": ["Karate", "Judo", "Kendo", "Sumo"], "answer": "Karate" },
+    { "id": "design-014", "difficulty": 3, "prompt": "Zangoose and Seviper are inspired by the rivalry between which two animals?", "choices": ["The mongoose and the snake", "The cat and the mouse", "The lion and the hyena", "The fox and the hound"], "answer": "The mongoose and the snake" },
+    { "id": "design-015", "difficulty": 3, "prompt": "Cofagrigus is modelled on which Egyptian object?", "choices": ["A sarcophagus", "A canopic jar", "An obelisk", "A scarab amulet"], "answer": "A sarcophagus" },
+
+    { "id": "design-016", "difficulty": 4, "prompt": "Golett and Golurk are inspired by which creature from Jewish folklore?", "choices": ["The golem", "The dybbuk", "Lilith", "Leviathan"], "answer": "The golem" },
+    { "id": "design-017", "difficulty": 4, "prompt": "According to its Pokédex entry, what is Yamask's mask?", "choices": ["The face it had when it was human", "A gift from its Trainer", "A shell it grows", "A stolen treasure"], "answer": "The face it had when it was human" },
+    { "id": "design-018", "difficulty": 4, "prompt": "According to its Pokédex entry, Banette is born from what?", "choices": ["A discarded doll", "A cursed painting", "A broken mirror", "A forgotten kite"], "answer": "A discarded doll" },
+    { "id": "design-019", "difficulty": 4, "prompt": "Kartana's paper-thin design is based on which Japanese art?", "choices": ["Origami", "Pottery", "Calligraphy", "Woodblock printing"], "answer": "Origami" },
+    { "id": "design-020", "difficulty": 4, "prompt": "The chambers of Regirock, Regice and Registeel are opened using puzzles based on what?", "choices": ["Braille", "Morse code", "Hieroglyphs", "Semaphore flags"], "answer": "Braille" },
+
+    { "id": "design-021", "difficulty": 5, "prompt": "Magearna is modelled on which kind of traditional Japanese object?", "choices": ["A karakuri mechanical doll", "A kokeshi doll", "A maneki-neko", "A daruma doll"], "answer": "A karakuri mechanical doll" },
+    { "id": "design-022", "difficulty": 5, "prompt": "Pikachu's designer, Atsuko Nishida, drew on a squirrel and which food?", "choices": ["Daifuku", "Dorayaki", "Onigiri", "Taiyaki"], "answer": "Daifuku", "explanation": "Daifuku is a soft rice cake with a sweet filling." },
+    { "id": "design-023", "difficulty": 5, "prompt": "Hoopa's design draws on which mythological being?", "choices": ["A djinn", "A golem", "A minotaur", "A naga"], "answer": "A djinn" },
+    { "id": "design-024", "difficulty": 5, "prompt": "Xatu's design resembles which carved object?", "choices": ["A totem pole", "A moai statue", "A torii gate", "An obelisk"], "answer": "A totem pole" },
+    { "id": "design-025", "difficulty": 5, "prompt": "Celesteela's design draws on which Japanese folk tale?", "choices": ["The Tale of the Bamboo Cutter", "Momotaro", "Urashima Taro", "Issun-boshi"], "answer": "The Tale of the Bamboo Cutter" }
+  ]
+}
